@@ -106,8 +106,7 @@ Necesitas Python 3, [Pillow](https://python-pillow.org/) y [sjasmplus](https://g
 
 ## Versiones
 
-- **v1.2:** se traduce la entradilla que sube en la pantalla de título.
-- **v1.1:** el cargador escribe sus mensajes con la fuente del MSX. En la v1.0 usaba la ROM de kanji, y en un MSX2 europeo (por ejemplo, un Philips NMS 8255) los mensajes salían como barras. Se traducen también los rótulos de la presentación.
+- **v1.2:** el cargador escribe sus mensajes con la fuente del MSX. En la v1.0 usaba la ROM de kanji, y en un MSX2 europeo (por ejemplo, un Philips NMS 8255) los mensajes salían como barras. Se traducen también los rótulos de la presentación y la entradilla que sube en la pantalla de título.
 - **v1.0:** primera versión.
 
 ## Créditos
