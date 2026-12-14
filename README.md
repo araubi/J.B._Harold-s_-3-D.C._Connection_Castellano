@@ -6,7 +6,7 @@ El repositorio **no contiene ningún disco**, ni original ni traducido. Contiene
 
 ## Capturas
 
-Versión traducida (v1.1) en openMSX, con un Sony HB-F900.
+Versión traducida (v1.2) en openMSX, con un Sony HB-F900.
 
 | | |
 |---|---|
@@ -14,8 +14,10 @@ Versión traducida (v1.1) en openMSX, con un Sony HB-F900.
 | Título (en inglés en el original) | Nelson Melville, en el Monumento a Lincoln |
 | ![Mapa de Georgetown](capturas/03_mapa.png) | ![Estado de la pesquisa](capturas/04_estado.png) |
 | Mapa de Georgetown | Estado de la pesquisa |
-| ![Rótulos de la presentación](capturas/06_presentacion.png) | ![Confesión final](capturas/05_final.png) |
-| Rótulos de la presentación | Confesión final |
+| ![Rótulos de la presentación](capturas/06_presentacion.png) | ![Entradilla del título](capturas/07_entradilla.png) |
+| Rótulos de la presentación | Entradilla de la pantalla de título |
+| ![Confesión final](capturas/05_final.png) | |
+| Confesión final | |
 
 ## Los discos necesarios
 
@@ -23,7 +25,7 @@ Los parches parten de los tres discos japoneses de 720 KB (737.280 bytes) con es
 
 | Disco | SHA-1 del original | SHA-1 traducido |
 |---|---|---|
-| 1 de 3 | `9b2919c1c7725458305f8120975d94c2f6524d19` | `5d0a82346cfe97ebd3aaa66479bf9fb38dbe87ac` |
+| 1 de 3 | `9b2919c1c7725458305f8120975d94c2f6524d19` | `bb3d165a74e4e2d622afd5c0e43f336367198609` |
 | 2 de 3 | `6a6e5caaf72d3f9285bf5adc11e90ab7242f22c7` | `d1c60d4f1b48562fa2a8b97261d6dd2b083f3b9c` |
 | 3 de 3 | `c2bf5d6aff3b5b676fccdd010eedd67a4a2523ff` | `d1c4e307b49019da7cecc3b409e20789882dc8eb` |
 
@@ -31,7 +33,7 @@ Hay otros volcados del juego con pistas cambiadas de sitio o con el arranque mod
 
 ## Cómo aplicar los parches
 
-1. Descarga los tres parches de la [Release v1.1](https://github.com/araubi/J.B._Harold-s_-3-D.C._Connection_Castellano/releases/latest) o de la carpeta `parche/`.
+1. Descarga los tres parches de la [Release v1.2](https://github.com/araubi/J.B._Harold-s_-3-D.C._Connection_Castellano/releases/latest) o de la carpeta `parche/`.
 2. Aplica `DCConnection_ES_Disco1.ips` al disco 1, `DCConnection_ES_Disco2.ips` al disco 2 y `DCConnection_ES_Disco3.ips` al disco 3. Sirven [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), [Floating IPS](https://github.com/Alcaro/Flips) o el script incluido, que comprueba las sumas antes y después:
 
         python3 herramientas/aplica_ips.py disco1.dsk parche/DCConnection_ES_Disco1.ips DC_ES_1.dsk
@@ -55,8 +57,9 @@ El formato IPS no comprueba el disco de partida. Si usas otra herramienta, compa
 - Las cinco pantallas de caras («¿Quién mató a Edwards?», «¿A quién hay que investigar?»…) y la pantalla «Estado de la pesquisa».
 - Los mensajes del sistema (cambio de disco, guardar y cargar) y los del cargador de los tres discos.
 - Los rótulos de la presentación: «Te amo… Eternamente… Pero…».
+- La entradilla que sube en la pantalla de título: «¡Ah! Washington…».
 
-El título y el mapa ya están en inglés en el original y no cambian.
+El logotipo del título y el mapa ya están en inglés en el original y no cambian.
 
 ## Guías
 
@@ -83,6 +86,7 @@ El título y el mapa ya están en inglés en el original y no cambian.
 - `fuentes/es/motor/dc_fin.asm`: la rutina de texto del desenlace (disco 1).
 - `fuentes/es/caras/glifos.json`: las letras de las pantallas de caras.
 - `fuentes/es/presenta/*.png`: los rótulos de la presentación en castellano.
+- `fuentes/es/trad/entradilla.txt`: la entradilla de la pantalla de título.
 - `fuentes/tools/`: los programas que sacan el texto japonés y montan los discos traducidos.
 - `docs/`: guía y notas técnicas.
 
@@ -102,6 +106,7 @@ Necesitas Python 3, [Pillow](https://python-pillow.org/) y [sjasmplus](https://g
 
 ## Versiones
 
+- **v1.2:** se traduce la entradilla que sube en la pantalla de título.
 - **v1.1:** el cargador escribe sus mensajes con la fuente del MSX. En la v1.0 usaba la ROM de kanji, y en un MSX2 europeo (por ejemplo, un Philips NMS 8255) los mensajes salían como barras. Se traducen también los rótulos de la presentación.
 - **v1.0:** primera versión.
 

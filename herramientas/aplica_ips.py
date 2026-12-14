@@ -4,7 +4,7 @@
 import sys, hashlib
 # SHA-1 de los discos japoneses de partida y de los traducidos (v1.0)
 SUMAS = {
-    '9b2919c1c7725458305f8120975d94c2f6524d19': ('disco 1', '5d0a82346cfe97ebd3aaa66479bf9fb38dbe87ac'),
+    '9b2919c1c7725458305f8120975d94c2f6524d19': ('disco 1', 'bb3d165a74e4e2d622afd5c0e43f336367198609'),
     '6a6e5caaf72d3f9285bf5adc11e90ab7242f22c7': ('disco 2', 'd1c60d4f1b48562fa2a8b97261d6dd2b083f3b9c'),
     'c2bf5d6aff3b5b676fccdd010eedd67a4a2523ff': ('disco 3', 'd1c4e307b49019da7cecc3b409e20789882dc8eb'),
 }

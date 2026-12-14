@@ -1,0 +1,18 @@
+# Entradilla de la pantalla de título (disco 1, imagen comprimida en el sector 153 + F6Eh, 312x178).
+# Una línea por renglón, en tres párrafos de 5, 4 y 3 renglones, como el original (las líneas vacías solo separan). Letras: las de la propia imagen, más á é í ó ú q j z (dibujadas a mano).
+# La primera línea es el título, con la letra grande.
+¡Ah! Washington
+Washington D.C., centro del enorme poder que mueve el mundo.
+El distrito sigue en calma, aunque está lleno
+de ambiciones feas y de luchas por el poder.
+En un rincón, el cementerio de Arlington, lleno de soldados,
+y allí estaba J.B. Harold. Hay un nuevo caso de asesinato.
+
+Walter Edwards, jefe de policía de Libertytown,
+apareció muerto de un tiro ante la tumba de Kennedy.
+Detuvieron a su hijo Frederick como el asesino, y
+desapareció un documento secreto del F.B.I. --.
+
+J.B. Harold intentaba descubrir la verdad
+de un escándalo que implicaba a la policía de Libertytown.
+Le venían a la memoria los días que pasó en esta ciudad.

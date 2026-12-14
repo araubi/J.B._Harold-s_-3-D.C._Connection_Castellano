@@ -263,6 +263,7 @@ def main():
     fichas(discos, prog, huecos)
     caras(discos, prog, huecos)
     presentacion(discos)
+    entradilla(discos)
     estado(discos)
     discos[2][PROG_SEC * 512:PROG_SEC * 512 + PROG_LEN] = prog
     log('motor: %d bytes en 24E4h (palabras %d de %d) y %d en 52D1h' % (len(mot), len(pal), len(mot) - (sim['PALABRAS'] - 0x24E4), len(mot2)))
@@ -362,6 +363,15 @@ def presentacion(discos):
         assert discos[1][a:a + 0x1A] == cab and len(datos) <= fin - a
         discos[1][a:fin] = datos + bytes(fin - a - len(datos))
         log('presentación: rótulo %X, %d bytes (original %d)' % (a, len(datos), ln))
+
+def entradilla(discos):
+    """Entradilla de la pantalla de título («¡Ah! Washington...», disco 1, sector 153 + F6Eh) en castellano
+    (tools/entradilla_es.py, texto en es/trad/entradilla.txt). Ocupa menos que la original y va en su mismo sitio."""
+    from entradilla_es import nueva, A, FIN
+    cab, datos, ln, P, ancho = nueva()
+    assert discos[1][A:A + 0x1A] == cab and len(datos) <= FIN - A
+    discos[1][A:FIN] = datos + bytes(FIN - A - len(datos))
+    log('entradilla: %d bytes (original %d)' % (len(datos), ln))
 
 def etiquetas_es():
     """Traducciones de es/trad/menus.txt -> {índice: [códigos de letra]}"""
