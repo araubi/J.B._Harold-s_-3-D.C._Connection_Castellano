@@ -1,0 +1,79 @@
+03.00|"Bufete del abogado Woolrich, dígame."  Al otro lado del auricular se oía una voz llena de energía.
+03.01|"Ah, es usted, detective Harold. ¿Qué tal la investigación? Sí, el juicio de Frederick sigue igual."
+03.02|"¡Bufete del abogado Woolrich, dígame!"  Al otro lado del teléfono se oía una voz animadísima.
+03.03|"¡Señor Harold, alégrese! ¡La fiscalía ha retirado la acusación contra Frederick! ¡Gracias a la pistola que usted encontró!"  La voz del abogado Woolrich sonaba aún más fuerte que de costumbre.
+03.04|"Bufete del abogado Woolrich, dígame. Ah, es usted, señor Harold."
+03.05|"Si alguna vez pasa por aquí, venga al bufete. Le invito a un té."
+0B.00|J.B. abrió la puerta del bufete del abogado Woolrich. Ante él apareció un hombre negro, alto y esbelto.
+0B.01|«Es usted».  Apareció Brian Woolrich.
+0C.00|J.B. salió del bufete.
+0E.00|Brian Woolrich tenía la expresión vivaz de un abogado entregado a su trabajo.
+0F.00|«Encantado, señor Harold. Gracias por venir desde Liberty Town. Soy Brian Woolrich, el abogado que se encarga de la defensa de Frederick».
+11.00|«Frederick es inocente. Por eso la policía de Washington no se empeña en retenerlo. Señor Harold, usted también lo sabe, ¿verdad?».  El abogado Woolrich lo dijo sin titubear.
+11.01|«Creo que a Frederick le tendió una trampa el asesino».
+11.02|«He pedido a la policía de Washington el informe del análisis de la pistola que encontraron en su habitación, pero todavía no me han contestado».
+11.03|«Señor Harold, Frederick es inocente, sin ninguna duda».
+11.04|«Gracias a usted, ya no sospechan de él. Pero ahora el problema es quién es el verdadero asesino. Dicen que la declaración de ese tal Graham Young tiene demasiadas cosas dudosas».
+11.05|«Sí, me enteré por las noticias de la tele. Han matado a un lobbista llamado George Henderson, ¿no?».
+11.06|«¿Qué querría decirle George Henderson?».
+11.09|«¿¡Que han matado al taxista al que le pidió que siguiera a alguien!?».
+11.10|«Mmm, el caso se complica cada vez más».
+11.13|«¿Los asesinatos en serie de Atlantic City de hace 15 años? Señor Harold, ¿ese caso es importante para este?».
+11.14|«De acuerdo. Le pediré a un conocido que busque información sobre ese caso».
+12.00|«Una foto del señor Walter Edwards. Yo también he recorrido medio Washington buscando testigos que le vieran el día del crimen, pero por desgracia no he conseguido nada».
+13.00|«Señor Harold, en realidad, por nuestras posiciones, quizá sea raro que colaboremos. Pero en este caso coincidimos en algo: los dos creemos que Frederick Edwards es inocente».
+13.01|«¡Colaboremos para encontrar la verdad de este caso!».
+13.02|«Señor Harold, si descubrimos algo nuevo, ¿por qué no nos avisamos el uno al otro?».  Woolrich le dio a J.B. el teléfono del bufete.
+13.03|«Es como si tuviera un compañero más. Me siento más fuerte».
+13.04|«¡Señor Harold, sigamos adelante, creyendo en la inocencia de Frederick!».  Woolrich le estrechó la mano derecha a J.B. con todas sus fuerzas.
+13.05|«Señor Harold, gracias a usted, la fiscalía ha retirado la acusación contra Frederick. Todo ha sido gracias a usted».
+13.06|«Verá, señor Harold. Ya tengo el acta del juicio de Atlantic City que me pidió».
+13.07|«Señor Harold, ¿tiene algo que ver ese caso de Atlantic City con este?».
+13.08|«La verdad, no veo qué relación puede tener un caso de hace 15 años con este...».
+13.09|«Señor Harold, ¿qué tal la investigación? Si puedo ayudarle en algo, dígamelo».
+38.00|«Lo que buscaba es esto, ¿verdad?». Brian Woolrich le dio los documentos que tenía sobre la mesa.
+38.01|Era el acta del juicio por los asesinatos en serie de Atlantic City.
+1E.00|«Parece que el señor Edwards era un jefe muy trabajador y de toda confianza para sus hombres. Y en la comisaría nadie parecía querer hacerle caer... Al final, la clave de este caso parece estar en la gente con la que se vio en Washington».
+1E.04|«La señora Edwards está muy afectada, pero se nota que ha sido la mujer de un jefe de policía. Ahora lucha desesperadamente por demostrar la inocencia de su hijo».
+1E.08|«Parece que ha perdido del todo la confianza en los demás. Ni siquiera a mí, que soy su abogado, me abre su corazón».
+1E.12|«El hermano pequeño de Frederick. Él también parece muy preocupado por Frederick».
+1E.16|«Es amiga de la señora Edwards. Frederick también iba mucho a casa de la señorita Forrest. Puede que quien mejor conozca la vida de Frederick en Washington sea ella».
+1E.20|«El amigo de Frederick, el joven que hace prácticas con un congresista. También he hablado con él, pero, desde que acusan a Frederick de asesinato, se ha vuelto muy frío. Parece que hasta hablar conmigo le molesta».
+1E.24|«¿Quién es esa mujer? ¿Qué? ¿La novia de Frederick?... No lo sabía. No sabía que tuviera novia».
+1E.28|«¿Ha ido a verle? Siempre tan rápida... Verá, ella y yo nos conocemos desde hace tiempo. Ha cubierto varios casos míos. Tiene mucho carácter, pero es buena chica».
+1E.32|«No, no lo conozco».
+1E.36|«Alfred Schultz... Ah, el de las inmobiliarias. Dicen muchas cosas de él... Pero, señor Harold, ¿por qué me pregunta por él? ¿Tiene algo que ver con el caso?».
+1E.40|«El agente del FBI. Dicen que es especialista en tráfico de droga. Señor Harold, el jefe Edwards se vio con él la mañana del crimen. Sí, es una información segura».
+1E.44|«¿Quién demonios es ese hombre?».
+1E.48|«¿Quién es esa persona?».
+1E.52|«¿Quién es? No le conozco».
+1E.56|«No conozco a esa persona. ¿Tiene algo que ver con el caso?».
+1E.58|«¿De verdad ese hombre es el asesino?».
+1E.60|«No, no lo conozco».
+1E.64|«¿El dueño de esa droguería tiene la clave del caso?».
+1F.00|«Es cierto que nadie puede confirmar la coartada de Frederick».
+1F.03|«Cuando ocurrió eso, yo estaba en este bufete, hablando con el cliente de otro caso».
+1F.06|«¿A quién estaba siguiendo ese taxista, señor Harold?».
+1F.09|«Su detención fue un exceso de celo de la policía de Washington».
+1F.10|«Si Frederick ya no es sospechoso, es gracias a usted».
+1F.12|«Me casé el año pasado».
+1F.15|«Nací en Virginia Occidental, estudié en la universidad aquí, en Washington, y me hice abogado. Pero nunca me he acomplejado por ser negro. Para sobrevivir en esta América de competencia y discriminación, quien se queja pierde».
+1F.18|«Parece que el juicio se alarga por la exhibición de pruebas del caso penal. Al parecer, el problema es la famosa pistola, que es la prueba material».
+1F.19|«Gracias a usted, Frederick ya no es sospechoso. Lástima: me he quedado sin mi momento de gloria. Ja, ja, ja».
+1F.21|«Señor Harold, ¿en este caso hay droga de por medio?».
+1F.24|«Vietnam... La mayoría de los que fueron a aquella guerra y murieron en primera línea eran negros».
+1F.27|«¿Terrorismo? Señor Harold, ¿de qué me habla?».
+1F.30|«Frederick insiste en que no sabe nada de la pistola que encontraron, pero la policía de Washington se aferra a que en ella aparecieron sus huellas».
+1F.31|«Parece seguro que la pistola que encontraron en el cuarto de Graham Young fue el arma del crimen».
+25.00|«¿Una foto de Vietnam?».
+25.02|«Pues no, no conozco a ninguno de los dos».
+25.04|«Señor Harold, esta pistola es del mismo modelo que la que encontraron en el piso de Frederick. ¿De dónde ha salido?».
+25.06|«Una Colt Mark IV 80. ¿De dónde ha salido?».
+25.08|«No tengo ni idea».
+25.14|«Esta acta me la consiguió en secreto un amigo que trabaja en la Fiscalía de Atlantic City. ¿Le sirve de algo?».
+25.16|«No tengo ni idea».
+25.26|«¿Y esto qué?».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|En el bufete no había nadie más.
+24.00|«¿Qué desea?».
+26.01|J.B. pensó que era inútil investigar allí.

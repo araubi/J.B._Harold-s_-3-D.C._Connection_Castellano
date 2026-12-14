@@ -1,0 +1,10 @@
+0B.00|J.B. fue a casa de Gloria Forrest, donde se aloja Dolly Edwards.
+0B.01|J.B. fue a casa de Gloria, en un tranquilo barrio residencial de Georgetown.
+0B.03|J.B. llamó al timbre varias veces, pero no salió nadie.
+0C.00|J.B. salió de casa de Gloria.
+21.00|J.B. registró la habitación de Gloria, pero no parecía haber nada relacionado con el caso.
+21.02|J.B. revisó las muchas revistas de la estantería de Gloria. Hojeándolas, su mirada se detuvo en una página. Era una página de un catálogo de venta por correo: Gloria Forrest había marcado un peluche para pedirlo.
+21.03|J.B. arrancó la página y se la guardó en el bolsillo.
+21.04|J.B. registró la habitación, pero no parecía que fuera a encontrar nada más.
+22.00|J.B. abrió el armario de Gloria. La ropa que había era toda sencilla y discreta; no había ni un solo vestido de fiesta.
+26.00|J.B. decidió registrar la habitación.

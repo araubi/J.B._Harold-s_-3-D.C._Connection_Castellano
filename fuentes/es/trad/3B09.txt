@@ -1,0 +1,5 @@
+0B.00|J.B. llegó al Hospital Metropolitan, donde trabaja Gloria Forrest.
+0B.03|J.B. pidió en recepción que avisaran a la persona que buscaba, pero no estaba.
+0C.00|J.B. salió del Hospital Metropolitan.
+21.00|Era imposible que J.B. registrara el hospital.
+22.00|J.B. pidió ver la lista del personal del hospital. Según ella, Gloria Forrest trabajaba allí desde hacía 5 años y, antes, había trabajado en la embajada de un país de Oriente Medio.

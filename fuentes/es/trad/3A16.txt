@@ -1,0 +1,56 @@
+0B.00|Ante J.B. apareció un hombre de mediana edad de aire sosegado.
+0B.01|«¿Qué desea?».  Ante J.B. apareció Douglas Adams.
+0C.00|J.B. salió de A.T. Adams.
+0E.00|El hombre tenía un aire apacible, pero, como buen conocedor del valor del arte, en el fondo de sus ojos brillaba una luz aguda.
+0F.00|J.B. sacó la placa del bolsillo de la chaqueta y se la enseñó. «Soy Douglas Adams, el dueño de esta galería. ¿Qué quiere de mí un detective de Liberty Town?».
+11.00|«¿El caso del hombre asesinado ante la tumba de Kennedy? No, no sé nada».
+11.01|«Lo siento, no sé nada de ese caso».
+11.05|«¿Qué? ¿Que han matado al señor George Henderson? ¿Es eso cierto?».
+11.06|«No, no sé nada de ese caso».
+11.09|«¿Un taxista asesinado en Union Station? No, no sé nada de ese caso».
+11.13|«No, no sé nada».
+12.00|«Pues no lo sé».
+13.00|«Por cierto, perdone, pero ¿dónde está ese Liberty Town?».
+13.01|«¿Qué? ¿Cerca de Memphis...? ¿Así que Liberty Town está por allí? Viene usted de muy lejos».
+13.02|«Señor Harold, ¿verdad? ¿Qué tipo de pintura le gusta? Aquí hay muchos cuadros magníficos; mírelos con toda tranquilidad».
+13.03|«¿Qué tal? ¿Le ha gustado algún cuadro? La verdad es que hasta hace poco aquí estaba expuesto un cuadro magnífico, "Retrato tentador", pero al señor Schultz le gustó tanto que acaba de llevárselo a su oficina de Nueva York».
+13.04|«El señor Schultz tiene muy buen ojo: cuando dice que un cuadro es bueno, siempre hay otro comprador interesado. Pero el señor Schultz siempre se queda con lo que ha decidido que quiere».
+13.05|«La verdad es que, con el "Retrato tentador", había una clienta joven que desde hacía tiempo quería ese cuadro a toda costa, pero el señor Schultz dijo que pagaba el doble, y, lo siento por ella, no pude vendérselo».
+13.06|«Mire con toda tranquilidad, por favor».
+1E.00|«Pues no le conozco».
+1E.04|«No, no conozco a esa persona».
+1E.08|«No le conozco».
+1E.12|«No le conozco».
+1E.16|«Pues no, no conozco a esa persona».
+1E.20|«Ah, a esa persona la conozco. Venía mucho a ver los cuadros».
+1E.24|«Dicen muchas cosas de él, pero en cuanto a su sentido estético, me parece un hombre extraordinario».
+1E.28|«No le conozco».
+1E.32|«No, no le conozco».
+1E.36|«No conozco a esa mujer».
+1E.40|«Al señor Henderson lo trajo aquí el señor Schultz».
+1E.44|«No le conozco».
+1E.48|«No le conozco».
+1E.52|«Es la mujer a la que le he confiado la galería. Lo hace muy bien».
+1E.56|«No le conozco».
+1F.00|«¿El día del caso que me decía? Estaba en Nueva York por negocios».
+1F.03|«Sí, volví a Washington después de lo del señor Henderson...».
+1F.06|«¿Union Station? Siempre me muevo en coche, así que casi nunca voy a esa estación. Además, detrás de la estación se han instalado los sin techo, y se ha vuelto un sitio bastante peligroso».
+1F.09|«Pues no le conozco mucho».
+1F.12|«No le conozco bien, pero parece que sabe moverse, y tiene algo de lobo solitario».
+1F.15|«Tengo mujer, una hija y un hijo. ¿Le interesa algo de mi familia?».
+1F.18|«Llevo 40 años en el oficio».
+1F.21|«¿Una llamada? ¿De qué me habla? No recuerdo haberle llamado».
+1F.24|«No me interesan las pistolas».
+1F.27|«De los presidentes, a mí me gustan los del tipo de Roosevelt».
+25.00|«No conozco a ninguno de estos».
+25.02|«Estos son el señor Schultz y el señor Henderson».
+25.04|«No tengo ni idea».
+25.08|«Bonito cuadro, ¿verdad? Al señor Schultz le gusta muchísimo y dicen que lo tiene colgado en su oficina de Nueva York».
+25.10|«No tengo ni idea».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«¿Quiere preguntarle algo a Maria?».
+20.03|«¿Quería algo de mí?».
+24.00|«¿Qué desea?».
+26.00|«Mire con toda tranquilidad, por favor».
+27.00|J.B. decidió seguir registrando.
+10.00|J.B. decidió escuchar a Douglas Adams.

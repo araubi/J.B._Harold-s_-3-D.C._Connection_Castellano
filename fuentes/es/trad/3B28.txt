@@ -1,0 +1,6 @@
+0B.00|J.B. llegó a una pequeña galería de arte de la calle Wisconsin.
+0B.03|La puerta de la galería estaba cerrada y había un cartel de "Cerrado por comida".
+0C.00|J.B. salió de A.T. Adams.
+21.00|J.B. recorrió la galería, pero no parecía haber nada relacionado con el caso.
+22.00|En las paredes de la galería había muchos cuadros expuestos. J.B. los miró despacio uno a uno, pero ninguno le gustó especialmente.
+26.00|J.B. decidió registrar el local.

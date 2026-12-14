@@ -1,0 +1,40 @@
+# Mensajes del cargador y de los arranques (se dibujan con KNJPRT: letras de ancho completo JIS, sin acentos).
+# disco:desplazamiento|castellano  (como mucho tantas letras como caracteres tenía el japonés; se rellena con espacios)
+F1:8D2|N. unidades ?
+F1:8ED|Inicializar?
+F1:906|Ver imagenes ?
+F1:927|Guardarlo ?
+F1:93E|Seguro ?
+F1:951|Iniciar S-RAM ?
+F1:970|Iniciar fich.1?
+F1:98F|Iniciar fich.2?
+F1:9AE|Crear disco datos?
+F1:9D3|Reiniciar?
+F1:9E8|Guardar en S-RAM ?
+F1:A0D|Cargar config. de S-RAM?
+F1:A3E|Guardar en disco 1?
+F1:A65|Guardar en disco 2?
+F1:A8C|Ponga el disco 1 en A.
+F1:ABB|Ponga el disco 2 en A.
+F1:AEA|Ponga el disco 3 en B.
+F1:B19|Ponga disco formateado en A.
+F1:B52|1: Si  /  2: No         [Y/N]
+F1:B8D|1: S-RAM / 2: Disco     [S/D]
+F1:BC8|1:Si (jugar)/2:No (otra)[Y/N]
+F1:C03|1:1 unidad/2:2 unidades [1/2]
+F1:C3E|1: Aceptar           [Return]
+F1:C79|Espere
+F1:C86|Hecho.
+F1:C95|Disco no valido.
+F1:CB6|Mal disco.
+F1:CCB|No hay S-RAM.
+F1:CEC|Ya iniciado.
+F1:D05|Error: anulado.
+F1:D24|Se usara esta config.
+F2:645|Disco 2 sin config.!
+F2:670|Disco 1 en A y reinicie.
+F2:6A7|Ponga el disco 3 en B.
+F2:6D6|1: Aceptar           [Return]
+F3:2F9|Disco 1 en A y reinicie.
+F1:89C|Con deduccion?
+F1:8B9|Usar raton ?

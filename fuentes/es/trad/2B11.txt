@@ -1,0 +1,3 @@
+0B.00|J.B. llegó al puesto de policía de la avenida Pennsylvania.
+0B.01|J.B. llegó al puesto de policía de Pennsylvania para ver a Ron Kramer.
+0B.03|Cuando J.B. llegó al puesto de policía, Ron Kramer había salido a comer.

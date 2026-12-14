@@ -1,0 +1,71 @@
+03.00|"Oficina de Alfred Schultz, dígame."  Al otro lado del auricular se oía la voz de una joven. J.B. preguntó la dirección de la oficina de Schultz.
+03.01|"Perdone, ¿de parte de quién? ¿De la policía?... De acuerdo... La oficina está en la calle G, al este de Capitol Hill."
+03.02|"Oficina de Alfred Schultz, dígame."  Contestó Ginny Brock.
+03.03|"Lo siento, el señor Schultz ha salido. Vuelva a llamar más tarde."
+03.04|"Oficina de Alfred Schultz, dígame."  Al otro lado del auricular se oía la voz de Ginny Brock.
+03.05|"Lo siento mucho, el señor Schultz no está. Vuelva a llamar."
+0B.00|«¿Quién es usted?».  Ante J.B. apareció una joven.
+0B.01|Al abrir J.B. la puerta de la oficina de Schultz, salió Ginny Brock.  «Bienvenido».
+0C.00|J.B. salió de la oficina de Schultz.
+0E.00|Tenía un precioso pelo rubio muy bien cuidado. Su maquillaje discreto y su ropa formal eran los de una mujer que trabaja en una oficina de Washington.
+0E.02|Tenía una sonrisa tranquila.
+0F.00|J.B. le enseñó la placa y le dijo que quería ver a Alfred Schultz. Ella le contestó con voz fría: «Lo siento, el señor Schultz ha salido».
+10.00|J.B. decidió escuchar a Ginny Brock.
+11.00|«¿Un hombre asesinado ante la tumba de Kennedy? No, no sé nada de ese caso».
+11.01|«Lo siento, no tengo ni idea».
+11.05|«No sé nada».
+11.09|«No sé nada».
+11.13|«Pues no, no sé nada».
+12.00|«¿Que si me suena este hombre?... No, nunca le he visto. Sí, creo que tampoco estaba entre los clientes que han venido a esta oficina».
+13.00|«Soy Ginny Brock, la secretaria del señor Schultz. Lo siento, pero si quiere ver al señor Schultz, pida cita. ¿Qué? ¿Que cuándo vuelve el señor Schultz? Eso no se lo puedo decir. Vuelva otro día».
+13.01|«Lo siento, pero por muchas veces que venga, no creo que el señor Schultz le reciba».
+13.02|«Si quiere dejar algún recado, se lo haré llegar al señor Schultz... Ya veo, quiere hablar con el señor Schultz en persona, cueste lo que cueste».
+13.03|«Señor Harold, ¿verdad? No diga que se lo he dicho yo, ¿quiere? El señor Schultz ha ido al puerto deportivo por un asunto personal. Si va allí, a lo mejor le encuentra».
+13.04|«No tengo nada especial que contarle».
+13.05|«Oiga, usted viene una y otra vez a ver al señor Schultz. ¿Le ha pasado algo? Desde que usted empezó a venir, el señor Schultz parece intranquilo. Nunca le había visto así y me tiene preocupada».
+13.06|«No tengo nada especial que contarle».
+13.14|«El señor Schultz ha vuelto a su oficina de Nueva York».
+13.15|«Vuelva otro día».
+1E.00|«No conozco a esa persona».
+1E.04|«¿Quién es?».
+1E.08|«No, no la conozco».
+1E.12|«No la conozco».
+1E.16|«No la conozco».
+1E.20|«No la conozco».
+1E.24|«El señor Schultz es un empresario extraordinario».
+1E.28|«No la conozco».
+1E.32|«El señor Douglas es el dueño de una galería en la que el señor Schultz tiene dinero invertido».
+1E.36|«No, no la conozco».
+1E.40|«No la conozco».
+1E.44|«No, no la conozco».
+1E.47|«La verdad es que nunca le he visto, pero he cogido llamadas suyas para el señor Schultz. Y una vez llegó aquí un paquete suyo... No quería hablar de asuntos de trabajo, pero, al saber que le han matado, me he preocupado...».
+1E.48|«No la conozco».
+1E.52|«No la conozco».
+1E.56|«No la conozco».
+1E.60|«No la conozco».
+1F.00|«Esa noche me quedé trabajando en la oficina hasta las 8 o así. El señor Schultz iba a venir de Nueva York al día siguiente, así que estaba ordenando los papeles que tenía que enseñarle. Luego me fui derecha a casa».
+1F.03|«Estaba aquí. El señor Schultz había salido».
+1F.06|«¿Union Station? No, no he ido por la estación».
+1F.09|«El señor Schultz ve a mucha gente cada día, y cuando no está reunido trabaja por teléfono con clientes de todo el país. En su mesa tiene varias líneas directas, y mucha gente habla con él sin pasar por mí».
+1F.12|«Vivo en Maryland. Con mis padres».
+1F.15|«Empecé a trabajar aquí hace medio año. Justo cuando el señor Schultz abrió la oficina de Washington buscaban secretaria y me cogieron. He tenido mucha suerte de poder trabajar en esta oficina».
+1F.18|«¿Una llamada? ¿De qué me habla?».
+1F.21|«Me caso pronto. Con el hijo de un diputado del estado de Maryland. Creo que algún día él también sucederá a su padre y será diputado».
+1F.24|«¿Una pistola? Sí, el señor Schultz siempre lleva pistola. Es un hombre muy precavido».
+25.00|«No tengo ni idea».
+25.02|«Este es el señor Schultz. ¿Qué? ¿Que si me suena el de la izquierda? No, ese señor nunca ha venido a esta oficina».
+25.04|«No tengo ni idea».
+25.06|«No sé nada».
+25.18|«Anda, ese mechero es de la marca favorita del señor Schultz».
+25.20|«No sé nada».
+25.22|«Anda, este cartucho de monedas... Es del casino que tiene el señor Schultz».
+25.24|«No tengo ni idea».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«El señor Schultz ha salido».
+20.01|«Voy a avisar al señor Schultz».
+20.02|«El señor Schultz dice que no le recibirá».
+20.03|«¿Quería algo de mí?».
+24.00|«¿Qué desea?».
+26.00|«El señor Schultz le ha dado permiso. Registre la oficina, por favor».
+26.01|«Me niego. Mientras el señor Schultz no le dé permiso, no registre nada».
+27.00|J.B. decidió seguir registrando.

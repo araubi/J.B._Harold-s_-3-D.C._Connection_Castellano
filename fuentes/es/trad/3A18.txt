@@ -1,0 +1,94 @@
+34.00|Ante J.B. apareció un hombre. Pelo y barba negros, ojos castaños... El hombre miraba fijamente a J.B.
+0B.00|El hombre miraba fijamente a J.B.
+0B.01|«¿De qué hablas...?».
+0C.00|J.B. dejó a Murady.
+0E.00|El hombre tenía el pelo negro y los ojos negros. J.B. supo enseguida que era de Oriente Medio.
+0F.00|Cuando J.B. le enseñó la placa, el hombre contestó en un inglés difícil de entender: «¿Qué quieres de mí? ¿Mi nombre?... Soy M. Murady...».
+10.00|J.B. decidió escuchar a Murady.
+11.00|«No sé nada de ese caso».
+11.01|«¿Por qué me preguntas eso? No sé nada del caso».
+11.02|«No tengo nada que contestar».
+11.05|«No sé nada de ese caso».
+11.09|«...Yo... no sé nada».
+11.10|«...».
+11.13|«No entiendo nada».
+12.00|«Ese hombre... no lo conozco».  Murady lo dijo casi sin mirar la foto.
+13.00|«No he hecho nada malo. ¿Por qué vienes a investigarme?».
+13.01|«No tengo nada que contar».
+13.02|«No he hecho nada. Vete».
+13.03|«Si vienes a verme tantas veces, le causas problemas al señor Mohler».
+13.04|«Por favor, no vengas más por aquí».
+13.05|«No tengo nada que contarte».
+13.06|Murady no contestó y se quedó mirando fijamente a J.B. con sus ojos negros.
+13.07|«Vete».
+13.08|«No sé nada y no tengo nada que contar».
+13.09|«...».
+3B.00|J.B. decidió apretar a Murady para que le contara la verdad.
+3B.01|«Yo...».  Murady iba a decir algo.
+1E.00|«No conozco a ese hombre».
+1E.04|«No la conozco».
+1E.08|«No le conozco».
+1E.12|«...No conozco a esa mujer».
+1E.16|«No le conozco».
+1E.20|«No le conozco».
+1E.24|«No conozco a ese hombre...».
+1E.28|«¿Por qué me preguntas eso a mí?».
+1E.32|«No le conozco».
+1E.36|«No la conozco».
+1E.40|«No le conozco».
+1E.44|«No conozco a esa persona».
+1E.48|«El señor Mohler es buena persona. No quiero causarle problemas».
+1E.52|«La señora siempre me trata bien».
+1F.00|«¿Por qué me preguntas eso?».
+1F.03|«Estaba trabajando aquí...».
+1F.06|«Estaba aquí».
+1F.09|«A mi familia la mataron toda en la guerra. Mi padre, mi madre, mis hermanos pequeños... Los mataron a todos».
+1F.12|«Llevo medio año trabajando en esta tienda».
+1F.15|«Yo no te he llamado».
+1F.18|«A mi novia la mataron los árabes...».
+1F.21|«No tiene nada que ver conmigo».
+1F.24|«En Vietnam, América perdió...».
+1F.27|«Los americanos matan por todo el mundo...».
+1F.30|«No lo sé...».
+1F.33|«No me creo lo que dice el presidente...».
+1F.36|«Soy un hombre que ha abandonado su patria».
+25.00|«No sé nada».
+25.06|«...».
+25.08|«No sé nada».
+25.24|«...».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Ahora estoy solo. No hay nadie».
+20.01|«La señora sí está. Voy a llamarla».
+20.03|«¿Qué quieres...?».
+24.00|J.B. llamó a Murady.
+26.00|«...».
+26.01|«Me niego».
+27.00|J.B. siguió registrando.
+28.00|«...».
+28.01|«...».
+28.02|«...».
+28.03|«...».
+28.04|«...».
+28.05|«...».
+28.06|«...».
+28.07|«...».
+28.08|«...».
+29.00|«No sé nada...».
+29.09|«...».
+29.10|«Eso...».
+29.12|«No sé nada de eso».
+29.15|«Eso...».
+29.33|«...».
+29.36|«...».
+29.37|«Eso me lo llevé yo del lugar donde mataron a Walter Edwards».
+29.39|«No sé nada...».
+2A.00|«No sé nada...».
+2A.01|«Seguí a Walter Edwards para robarle los documentos que le había encargado el FBI. Estaba dispuesto a matarle con tal de conseguir los documentos del FBI».
+2A.02|«Aquel día, Walter Edwards había quedado con una mujer ante la tumba de Kennedy. Yo lo vi escondido. A Edwards lo mató esa mujer. Yo solo me llevé después los documentos que había allí».
+2A.03|«Sí... al taxista, a Nelson... lo maté yo... Me siguió hasta donde había quedado con la señorita Forrest».
+2A.04|«Yo... no quería causarle problemas a la señorita Forrest... Por eso le disparé... ¿Eras amigo de ese hombre...?».
+2A.05|«Vine a América buscando libertad y sueños. Pero este país también me traicionó... En esta ciudad tampoco pude ser otra cosa que un guerrero...».
+2A.06|«Solo siento de verdad haberles causado problemas a los Mohler».
+2A.07|«Ellos solo me querían como a un hijo...».
+2A.08|«Ellos no tienen nada que ver...».¶
+36.00|J.B. avisó a la policía de Washington y salió del piso de Murady.

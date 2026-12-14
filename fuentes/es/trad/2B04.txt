@@ -1,0 +1,7 @@
+0B.00|J.B. se detuvo en seco ante el edificio J. Edgar Hoover del FBI, de color marrón claro, que da a la avenida Pennsylvania.
+0B.01|La pista del caso está en este edificio...  Pensando eso, J.B. llegó al edificio del FBI.
+0B.03|J.B. pidió ver a Max Bresman, pero había salido.
+0D.00|J.B. se marchó de la sede del F.B.I.
+21.00|J.B. intentó buscar pistas del caso dentro del FBI, pero era una auténtica temeridad.
+22.00|J.B. tenía un montón de cosas que investigar en aquel edificio, pero era imposible.
+35.00|J.B. se quedó solo ante el edificio.

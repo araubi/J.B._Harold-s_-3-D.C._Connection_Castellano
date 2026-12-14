@@ -1,0 +1,127 @@
+34.00|De pronto, alguien apareció ante J.B.
+0B.00|«Eres tú...».  Ante J.B. apareció Alfred Schultz.
+0B.04|«¿Así que es usted el hombre que me busca? Soy Alfred Schultz».
+0C.00|J.B. salió de la oficina de Alfred Schultz.
+0D.00|J.B. se despidió de Alfred Schultz y se marchó de allí.
+0E.00|El hombre tenía una expresión llena de seguridad y una mirada rebosante de ambición.
+0E.01|Tenía un cuerpo fibroso y bien entrenado.
+0F.00|J.B. le enseñó la placa y se presentó.|«Vaya, el detective Harold, de la policía de Liberty Town. ¿Y de qué quiere hablarme? No recuerdo haber hecho nada para que me busque la policía».
+10.00|J.B. decidió escuchar a Schultz.
+11.00|«¿Un hombre asesinado ante la tumba de Kennedy? ¿De qué me habla? Lo siento, pero no tengo ni idea de qué me cuenta».
+11.01|«Por mucho que me lo pregunte, es lo mismo. Ese caso no tiene nada que ver conmigo».
+11.05|«Vaya, así que han matado a ese tal Henderson... Lo siento por él».
+11.06|«Parece que usted quería averiguar qué relación tenía yo con ese Henderson, pero, muerto Henderson, me temo que no tiene nada que hacer».
+11.07|«En cualquier caso, yo no tengo absolutamente nada que ver con ese caso».
+11.09|«¿El asesinato de un taxista en Union Station? ¿De qué me habla? No tiene nada que ver conmigo».
+11.10|«Qué hombre tan pesado. No sé nada».
+11.13|«Ya no me acuerdo de casos tan antiguos. Yo vivo dejando atrás el pasado».
+12.00|«Por mi trabajo, tengo que ver a mucha gente cada día. No sabría decirle así, de pronto, si el hombre de esta foto estaba entre ellos».
+13.00|«¿Qué? ¿Que si conozco a un tal George Henderson? ¿Quién es? Lo siento, nunca he visto a ese hombre».
+13.01|«¿Eso es todo? Le agradezco que se haya tomado la molestia de venir a buscarme hasta aquí, pero parece que hemos perdido un tiempo precioso, usted y yo. Si me disculpa, me retiro».
+13.02|«Harold, ¿verdad? Usted cree que tengo algo que ver con un crimen, ¿no? Si no, un detective no vendría a verme tantas veces. Pero se lo diré claramente: se equivoca de medio a medio».
+13.03|«Creo que sé calibrar a una persona aunque la vea por primera vez. Usted, por ejemplo. Tiene un temple que se desperdicia en un detective de pueblo, pero, por desgracia, parece que el poder y la riqueza no le interesan».
+13.04|«Y no sabe negociar. Mejor dicho, parece que cree que negociar no es de hombres. Yo, en cambio, solo pienso en hacer tratos. Parece difícil que usted y yo encontremos un punto en común».
+13.05|«¿Que por qué busco la riqueza y el poder?... Vaya, qué preguntas tan curiosas hace. Para mí, ser rico es cuestión de cómo se vive. Solo quiero hacerme con la verdadera riqueza y vivir la mejor vida que puede vivir un hombre. Ja, ja, ja».
+13.06|«Parece que cree que todo lo que le digo es mentira. Para un hombre como usted, seguro que no soy más que un tirano prepotente y un esclavo del dinero».
+13.07|«Harold, mi forma de negociar siempre es sencilla y clara. Apuntar alto y apretar, apretar y apretar hasta conseguir lo que quiero. Así he conseguido siempre todo lo que he querido».
+13.08|«Sé que hay quien me llama "la Estrella Negra". O se me quiere o se me odia, no hay término medio. Pero yo no finjo. Los negocios son un juego. No pienso cambiar mi forma de jugar».
+13.09|«Ya le he hablado bastante. No tengo nada más que contarle. Lo siento, pero márchese».
+13.14|«Harold, ya me lo ha contado todo. Seguir sería perder el tiempo».
+13.15|«Me espera otro asunto. Si el destino quiere, ya nos veremos».
+3B.00|J.B. decidió apretar a Alfred Schultz para que le contara la verdad.
+3B.01|«Yo...».  Schultz iba a decir algo.
+35.00|Dicho esto, Alfred Schultz desapareció de la vista de J.B.
+1E.00|«No lo conozco. Nunca he visto a ese hombre».
+1E.01|«Harold, parece empeñado en relacionarme con ese hombre. Pero se equivoca».
+1E.04|«No lo conozco».
+1E.08|«No tengo ni idea».
+1E.12|«Pues no, nunca he visto a esa persona».
+1E.16|«No lo sé».
+1E.20|«No lo conozco».
+1E.24|«¿Max Bresman? ¿El agente del FBI?... No sé qué le habrá contado de mí, pero no he hecho nada para que el FBI me investigue».
+1E.28|«Ah, es el dueño de una galería en la que tengo dinero invertido. Tiene muy buen ojo. Confío en su trabajo».
+1E.32|«¿Murady? ¿Un iraní? Por desgracia, no tengo conocidos de por allí».
+1E.36|«Florence... Bonito nombre. ¿Es su novia?».
+1E.40|«Por mucho que me lo pregunte, no conozco a ese hombre».
+1E.42|«De acuerdo. Admito que hablé con un hombre llamado George Henderson. Siento haberle mentido. Pero solo es que no quería que me relacionaran con un tipo así».
+1E.44|«¿Conoce usted al señor Maxwell?... Reconozco que el señor Maxwell es un hombre extraordinario. Para alguien como él, hasta yo no soy más que un aprendiz».
+1E.48|«Es inteligente y no habla de más. Es la mujer ideal para mi oficina de Washington».
+1E.52|«No conozco a esa persona».
+1E.56|«Pues no, nunca he oído ese nombre».
+1E.60|«No lo conozco».
+1E.64|«¿Una fotógrafa? Hay mucha gente de la prensa siguiéndome. Si me preocupara por cada uno de ellos, no podría trabajar».
+1F.00|«Ese día estaba en Nueva York. Es decir, no podía ser el asesino que usted busca».
+1F.03|«No creo que tenga que contestarle a cada cosa que me pregunte».
+1F.06|«Lo siento, pero nunca he ido por la zona de Union Station».
+1F.07|«Qué pesado es usted. Por mucho que me lo pregunte, es lo mismo».
+1F.09|«Gracias a Dios, tengo una vida familiar feliz. Mi bella esposa, que fue modelo, es mi orgullo, y mis dos hijas pequeñas crecen sanas y felices».
+1F.12|«Hay quien dice lo que le da la gana de mí, que si especulador, que si constructor sin escrúpulos, pero en realidad solo conocen una parte de mí. Para mí, la vida entera es un negocio».
+1F.15|«¿Una llamada? No recuerdo haberle llamado...».
+1F.18|«Dinero tengo de sobra. Casinos, rascacielos, hoteles de lujo, avión privado, yate... Pero si uno se pasa la vida trabajando y luego se muere, ¿de qué le sirve todo eso?».
+1F.19|«Harold, no crea que nunca he fracasado. Una vez estuve a punto de quebrar por culpa del timo de una empresa fantasma canadiense. Pero nunca he dejado de esforzarme, y cada vez he vuelto a empezar».
+1F.21|«Para mí, la droga es algo que ayuda al mal y mueve el dinero».
+1F.22|«¿Por qué me pregunta eso?».  Schultz le lanzó a J.B. una mirada fulminante.
+1F.24|«Los de su generación quizá crean que los soldados que volvieron de Vietnam son como Rambo en las películas, pero la realidad no es tan divertida».
+1F.25|«La guerra deja heridas en el corazón de la gente».
+1F.27|«Este país, América, es mi país. Nunca perdonaré a quien se cuele de pronto y venga a hacer lo que le dé la gana como si fuera el dueño».
+1F.30|«Claro que yo también tengo una pistola. Usted también tendrá una, ¿no?».
+1F.33|«En Atlantic City tengo dos hoteles con casino. En uno de ellos estoy construyendo un aparcamiento cubierto para 2.700 coches».
+1F.34|«¿Que cómo conseguí ese casino? No creo que tenga que hablarle de mis negocios».
+1F.36|«Quien tiene ambición nunca está satisfecho con lo que consigue; siempre quiere más. Si hubiera cumplido ya mi ambición de ahora, haría tiempo que sería presidente de este país. Ja, ja, ja».
+25.00|«¿Qué pasa con esta foto?».
+25.01|«Aunque el de la foto fuera yo, es un pasado que no tiene nada que ver conmigo ahora».
+25.02|«¿Y eso qué tiene que ver?...».
+25.03|«Está bien. Es verdad que hablé con Henderson. Pero ¿y qué?».
+25.04|«No es mío».
+25.06|«No es mi pistola».
+25.08|«"Retrato tentador"... Es un cuadro que emociona. Por algún motivo, me gusta mucho. ¿A usted también le gusta?».
+25.10|«¿Qué pasa con esto?».
+25.12|«No sé nada».
+25.14|«¿Qué quiere que le diga, enseñándome esto?».
+25.16|«No es mío».
+25.18|«No es mío».
+25.22|«¿Y eso qué tiene que ver?».
+25.24|«No tengo ni idea».
+25.26|«¿Qué pasa con esto?».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Lo siento, estoy solo».
+20.01|Schultz llamó a Ginny Brock.
+20.03|«¿Quería algo?».
+24.00|«¿Qué quiere?».
+26.00|«De acuerdo. Registre lo que quiera, hasta que se quede tranquilo».
+26.01|«Me niego».
+27.00|J.B. decidió seguir registrando.
+29.00|«Es verdad que estuve en Vietnam con ese tal Henderson. Pero de eso hace ya más de 20 años. Ahora no tiene nada que ver conmigo».
+29.01|«Walter Edwards...».
+29.03|«Es verdad que Henderson vino a verme. Pero yo no quería volver a tener tratos con ese hombre. La foto es de cuando hablamos de eso».
+29.06|«No sé nada».
+29.12|«Eso no tiene nada que ver con el caso».
+29.15|«No sé nada».
+29.18|«No tiene nada que ver conmigo».
+29.21|«No sé nada».
+29.22|«No sé nada de eso...».
+29.24|«No sé nada».
+29.25|«Yo, a Henderson...».
+29.27|«No es mío».
+29.33|«Es verdad que esa ficha es de mi casino. Pero eso no quiere decir que tenga que ver conmigo».
+29.34|«Aunque en un hotel mío se trafique con droga, ¿la culpa es mía?».
+29.36|«No sé nada».
+29.37|«Gloria...».
+28.00|«¿Qué se supone que sé yo?».
+28.01|«No tengo nada que hablar con usted. Váyase».
+28.02|«Uf...».
+28.03|«¿Qué está diciendo?».
+28.04|«¿Qué quiere decir?».
+28.05|«...».
+28.06|«¿Que a quién encubro? No soy tan buena persona como para encubrir a nadie».
+28.07|«Qué hombre tan pesado».
+28.08|«Eso...».
+2A.00|«Visto desde fuera, quizá mi trabajo huela a juego y a delito. Pero le diré una cosa bien clara: no tengo nada que ver con ninguno de los crímenes que investiga».
+2A.01|«Es verdad que Henderson, Walter Edwards y yo estuvimos juntos en Vietnam. Pero después cada uno siguió un camino completamente distinto. Nunca pensé que nos volveríamos a encontrar así, 20 años después...».
+2A.02|«Harold, los tres nos hemos vuelto a encontrar por casualidad, cada uno en su papel. La vida tiene esas coincidencias tan extrañas».
+2A.03|«Harold, en Vietnam, en 1969, mataron a mi mejor amigo del frente. Había dejado una novia en América. En el frente me dijo: si alguna vez ves a mi novia, dile que la quise».
+2A.04|«Busqué a esa mujer para darle su mensaje. Y, 20 años después, por fin la encontré. Sí, Harold: Gloria Forrest era la novia de mi mejor amigo...».
+2A.05|«Pero, según la información de mi red de investigadores, se había convertido en un instrumento de una organización terrorista y el FBI la tenía en el punto de mira. Y, para colmo, el escenario de su tráfico de droga era un hotel mío».
+2A.06|«Quise sacarla como fuera de aquella situación peligrosa. Por eso me acerqué a Henderson. Al parecer, Henderson se aprovechaba de que Gloria confiaba en él para vender por ahí información sobre el plan terrorista».
+2A.07|«Intenté sacarle a Henderson información de la investigación secreta del FBI, pero entonces ocurrió el imprevisto del caso de Walter Edwards. Al final, parece que no pude salvar a Gloria. Ni darle el mensaje de mi amigo...».
+2A.08|«Harold, qué vacía es la vida. Lo que descubrí al reencontrarlos 20 años después fue la muerte de dos compañeros de armas y que la novia de mi mejor amigo se había vuelto una criminal...».¶  Dicho esto, Alfred Schultz sonrió con tristeza.

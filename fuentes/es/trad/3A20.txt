@@ -1,0 +1,88 @@
+34.00|De pronto, alguien entró en la oficina. Al parecer, era el tal George Henderson.
+0B.00|Ante J.B. apareció George Henderson.
+0B.04|«¿Quién es usted...?».  El hombre fulminó a J.B. con una mirada penetrante.
+0C.00|J.B. salió de la oficina de Henderson.
+0E.00|El hombre tenía una cara sin nada especial, pero su mirada astuta era la de alguien que capta al vuelo lo que piensa quien tiene delante.
+0F.00|J.B. sacó la placa, se la enseñó y se presentó.  «Vaya, un detective de la policía de Liberty Town... ¿Qué desea?».
+10.00|J.B. decidió escuchar a Henderson.
+11.00|«¿El hombre que mataron en la tumba de Kennedy? Ah, el conocido de Gloria al que mataron...».
+11.01|«Qué hombre tan pesado. Le echan y vuelve otra vez. Por mucho que me pregunte, es lo mismo. No tengo absolutamente nada que ver con ese caso».
+11.02|«Ni quiero oír hablar de ese caso ni pienso hablar de él».
+11.03|«Si sigue hablando de eso, tendrá que marcharse».
+12.00|«Pues no, nunca he visto a ese hombre».
+13.00|«¿Quién le ha dado la dirección de esta oficina?... En cualquier caso, no tengo nada que ver con ese caso».
+13.01|«No sé qué le habrá dicho Ruth, pero no es más que la que coge el teléfono. No sabe nada de esta oficina y habla sin pensar. No me diga que un detective como usted se ha tomado en serio lo que dice esa chica».
+13.02|«Qué hombre tan pesado».
+13.03|«Hace un momento me ha llamado Gloria. Le preocupaba que usted hubiera venido a molestarme. Me ha pedido disculpas. Podría pensar un poco en la situación en que la pone».
+13.04|«En cualquier caso, no tengo nada que contarle. Márchese de una vez».
+13.05|«¿Qué sabe usted del trabajo de un lobbista? Hay quien nos tiene por simples vendedores de información, pero quizá seamos los lobbistas quienes mejor entendemos las dos caras de este país, América».
+13.06|«Harold, ¿no? Aunque no lo parezca, tengo muchos contactos en la policía. Si sigue con esta falta de respeto, atténgase a las consecuencias».
+13.07|«Como lobbista, creo que sé calar a la gente. Parece que conoce al señor Maxwell, y parece usted muy competente. Seguro que sabe escuchar con calma lo que se le dice».
+13.08|«Por eso se lo advierto: no se meta más en investigaciones absurdas y vuélvase de una vez a ese Liberty Town suyo».
+13.09|«No tengo nada que contarle. Márchese».
+36.00|«En cualquier caso, márchese. Estoy ocupado».  George Henderson echó a J.B.
+1E.00|«Nunca he visto a ese hombre».
+1E.01|«Ya le he dicho que no conozco a ese hombre. Si sigue hablando de él, tendrá que marcharse».
+1E.04|«No la conozco».
+1E.08|«Ah, el joven del que hablaba Gloria... ¿No habrá venido a preguntarme por ese tal Frederick? Pues pierde el tiempo. Nunca he visto a ese joven».
+1E.12|«¿Le ha hablado ella de esta oficina? Ya me parecía a mí. Gloria nunca diría nada que pudiera perjudicarme».
+1E.16|«No conozco a ese hombre».
+1E.20|«Vaya, ¿la conoce...?».
+1E.24|«¿De quién habla? No conozco a ese hombre».
+1E.25|«¡Ya le he dicho que no le conozco! ¡Qué hombre tan pesado!».
+1E.28|«¿Max Bresman? ¿Conoce usted a ese hombre?».
+1E.36|«¿Esa es su tipo?... Las mujeres de bar de copas baratas serán fáciles, pero ojo, que quien juega con fuego se quema».
+1E.40|«No conozco a ese hombre».
+1E.44|«¿No habrá sido ese quien le ha hablado de esta oficina?... Qué bocazas».
+1E.52|«El señor Maxwell es un congresista ya retirado de la política, pero su poder sigue siendo enorme. En la fiesta de su cumpleaños se reunió gente de primerísima fila. La casa del señor Maxwell está en la calle I, al sur del Mall, pero dudo que un hombre así quiera recibir a alguien como usted».
+1E.53|«Vaya, ¿así que conoce al señor Maxwell? Le tenía por un simple detective de pueblo; no esperaba que hubiera vivido en Washington...».
+1E.56|«Las chicas jóvenes no saben callarse, qué se le va a hacer».
+1E.60|«No conozco a esa mujer».
+1F.00|«Esa noche cené con Gloria. Después tenía que dejarme ver en la fiesta de un pez gordo de la política. ¿Qué? ¿Quién? Pues un tal Robert Maxwell».
+1F.01|«¿Por qué quiere saber eso? Con quién me viera ese día no es asunto suyo».
+1F.02|«¿Qué? ¿Que el señor Maxwell no estaba ese día en Washington?... Ah, ¿no? Entonces me habré confundido. Ese día iría a la fiesta de otro congresista. ¿Qué? ¿De quién? E-eso es...».
+1F.09|«No tengo por qué contarle eso».
+1F.12|«Soy lobbista. Es decir, represento los intereses de ciertas organizaciones para hacer presión en el Congreso: actúo por cuenta de empresas, asociaciones y, sí, a veces de gobiernos extranjeros, y trabajo a los congresistas».
+1F.15|«¿Una llamada? ¿De qué me habla?».
+1F.18|«Desde el gobierno Reagan, la lucha contra la droga es la prioridad del gobierno americano. Y encima el presidente actual, siendo vicepresidente, era el máximo responsable de diseñar y ejecutar la política antidroga. Hoy hasta el FBI se esfuerza en incautar los beneficios del tráfico de drogas del crimen organizado».
+1F.21|«En aquella larga guerra perdimos 58.000 vidas americanas y hubo 300.000 heridos. Yo también he trabajado con un grupo de veteranos de Vietnam. No podemos borrar Vietnam de la memoria así como así».
+1F.24|«Aunque tuviera una pistola, ¿tendría obligación de enseñársela?».
+1F.27|«No me gusta el juego».
+25.00|«¿Y esto qué?».
+25.02|«¿Quién ha hecho esta foto...?», dijo Henderson, molesto.
+25.03|«No sé quién habrá hecho esta foto, pero no pienso contestarle nada sobre esto».
+25.04|«¿Qué quiere que le diga enseñándome eso? No tiene nada que ver conmigo».
+25.10|«¿Y eso qué?».
+25.18|«No es mío».
+25.26|«¿Y eso qué?».
+25.27|«E-eso es...».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.01|J.B. decidió escuchar a Ruth.
+20.03|«Usted otra vez... Qué hombre tan pesado».  Ante J.B. apareció George Henderson.
+20.04|«Ruth ha salido».
+26.01|«No tiene derecho a eso. Me niego».
+29.00|«No sé nada».
+29.03|«Yo, con Schultz...».
+29.04|«Schultz...».
+29.06|«No sé nada».
+29.18|«No sé nada».
+29.33|«E-eso es...».
+28.00|«Yo conocía a Walter Edwards...».
+28.01|«A usted...».
+28.02|«...».
+28.03|«Eso no puedo decirlo yo...».
+28.04|«Quería que Edwards me enseñara aquellos documentos...».
+28.05|«...».
+28.06|«Solo quiero protegerme...».
+28.07|«...».
+28.08|«...».
+2A.00|«Una persona me pidió que consiguiera información de la investigación secreta que el FBI le había encargado a Edwards...».
+2A.01|«Esa persona sabía que yo conocía a Walter Edwards y me encargó ese trabajo...».
+2A.02|«Aquel día había quedado aquí con Edwards. Pero, cuando llegué... a Edwards ya le habían matado...».
+3D.00|«Así es... Cuando llegué aquí, Edwards ya no respiraba, y los documentos secretos que debía llevar no estaban por ninguna parte».
+3D.01|«Huí de allí a toda prisa, pero los que buscan los documentos de la investigación secreta que llevaba Edwards parecen creer que los tengo yo».
+3D.02|«Si le estoy contando esto es porque ya siento que mi vida corre peligro. No pienso contárselo a la gente del FBI ni a la policía de Washington, pero, confiando en que es usted hombre de Walter Edwards, he decidido hablar con usted. Porque quiero que encuentre cuanto antes esos documentos».
+3D.03|«Harold, la investigación secreta que le encargaron a Edwards en realidad era...».|Pero, justo cuando Henderson iba a decirlo, algo sonó de repente delante de J.B.
+3A.00|Por un instante, J.B. no comprendió qué había pasado delante de él. Así era: lo que había oído J.B. era el disparo dirigido contra George Henderson, que hablaba frente a él...
+3A.01|J.B. levantó enseguida a Henderson, pero ya no respiraba. J.B. miró a su alrededor. Pero no se veía a nadie. Solo le llegó, a lo lejos, el ruido de un coche que se alejaba.
+3A.02|Que mataran a tiros a Henderson delante de sus ojos fue un golpe muy duro para J.B. Además, este nuevo hecho complicaba todavía más la investigación del caso del jefe Edwards.

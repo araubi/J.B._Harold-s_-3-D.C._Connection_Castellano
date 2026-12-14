@@ -1,0 +1,8 @@
+0B.00|J.B. llegó a Union Station, el gran nudo de transportes de Washington.
+0B.03|Por la estación iban y venían muchos viajeros, pero J.B. no vio ninguna cara conocida.
+0D.00|J.B. se marchó de Union Station.
+21.00|J.B. registró a fondo desde la entrada de la estación hasta la sala de espera, pero no encontró ninguna pista del caso.
+21.02|J.B. recorrió despacio la enorme estación. Entonces se dio cuenta de que había algo tirado a sus pies.
+21.03|¡Era una jeringuilla! J.B. la recogió.
+21.04|J.B. buscó una y otra vez, pero no encontró nada.
+22.00|J.B. se acercó a los torniquetes del metro. A diferencia del de Manhattan, el metro de esta ciudad estaba tan limpio y cuidado que parecía una ciudad espacial.

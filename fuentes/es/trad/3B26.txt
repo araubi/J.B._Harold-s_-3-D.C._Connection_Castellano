@@ -1,0 +1,10 @@
+0B.00|J.B. llegó al "Miss Monroe", el bar de mala muerte donde, al parecer, trabaja Norma.
+0B.01|J.B. fue al "Miss Monroe".
+0B.03|J.B. se asomó al local, pero la persona que buscaba no estaba.
+0C.00|J.B. salió del "Miss Monroe".
+21.00|J.B. registró el local de arriba abajo, pero no encontró ninguna prueba del caso.
+21.02|J.B. se asomó al vestuario de los empleados, al fondo del local. Registrando una a una las taquillas, encontró algo en la que llevaba el nombre de Florence.
+21.03|Era un billete de 1 dólar roto.
+21.04|J.B. registró el Miss Monroe por todas partes, pero ya no encontró nada más.
+22.00|J.B. se asomó a la cocina del local. En los estantes había garrafas de medio galón de licor barato; no se veía ninguna bebida de calidad.
+26.00|J.B. decidió registrar el local.

@@ -1,0 +1,105 @@
+0B.00|Al entrar J.B. en el local, apareció un hombre con gafas.
+0B.01|Al entrar J.B. en el local, se le acercó Jack Johnson.
+0C.00|J.B. salió del Miss Monroe.
+0E.00|El hombre miraba a J.B. con cara amable.
+0E.02|Al ver a J.B., Jack Johnson puso cara de estar a punto de llorar.¶
+0F.00|«Bienvenido. Disculpe lo de antes con la chica del local. Soy Jack Johnson, el dueño. Perdone... ¿está investigando algo?».
+10.00|J.B. decidió escuchar a Johnson.
+11.00|«¿El hombre que mataron ante la tumba de Kennedy? Por favor, detective. Este es un local para que los clientes beban y se diviertan. Aquí no hay nadie metido en esas cosas tan peligrosas».
+11.01|«Por mucho que me lo pregunte, es lo mismo. En este local no hay nadie relacionado con el caso».
+11.05|«¿Qué? ¿¡Que han matado al señor Henderson!? ¿Es eso cierto?».
+11.06|«¿Por qué han matado al señor Henderson? ¡Ni idea! ¿Cómo voy a saberlo yo?».
+11.09|«¿Un taxista asesinado en Union Station? No, no sé nada».
+11.13|«Pues no, no sé nada».
+12.00|«¿Que si me suena esta persona?... Pues no, entre los clientes habituales no hay nadie así».
+13.00|«Detective, aunque no lo parezca, llevamos el negocio honradamente. Creo que aquí no hay nadie que haga nada para tener problemas con la policía...».
+13.01|«Perdone... ¿ha hecho algo alguna de mis empleadas?».
+13.02|«Vaya, ¿así que conoce usted a nuestra Norma de toda la vida...? Anda, no sabía que esa chica tuviera un amigo así. Qué sorpresa».
+13.03|«Por cierto, ¿en qué departamento de la policía de Washington está usted?».
+13.04|«¿Qué? ¿No? Vaya, así que no es de la policía de Washington, sino de la de Liberty Town. Ya veo...».  Jack Johnson se quedó mirando fijamente a J.B.
+13.05|«No tengo nada especial que contarle».
+13.06|«¿Qué? ¿Que soy un avaro?... ¡Qué va! El dinero es importante, claro. Pero no creo que en la vida solo cuente ganar dinero».
+13.07|«Perdone que se lo diga, pero me perjudica que la policía entre y salga de este local continuamente».
+13.08|«Haga el favor de marcharse ya».
+13.09|«No tengo... n-nada que contarle, detective...».
+13.14|«Ya se lo he contado todo, detective».
+13.15|«No tengo nada más que contarle».¶
+3B.00|J.B. decidió apretar a Jack Johnson para que le contara la verdad.
+3B.01|«Uf...».  Johnson iba a decir algo.
+1E.00|«Pues no conozco a esa persona. ¿Le ha pasado algo?... ¿Qué? ¿Que lo han matado? Lo siento mucho».
+1E.04|«No, no la conozco».
+1E.08|«¿Y quién es ese?».
+1E.12|«Pues no conozco a esa persona».
+1E.16|«No le conozco».
+1E.20|«El que vive con Norma, ¿no? Dicen que le está diciendo a Norma que deje el local. Bueno, ya tiene sus años, pero es de las que más trabajan aquí. Si se va, me deja en un apuro».
+1E.24|«Detective, ¿conoce a Norma? Está mal de salud y lleva una semana sin venir».
+1E.25|«Detective, si ve a Norma, dígale que vuelva pronto al local, por favor».
+1E.28|«Pues no le conozco».
+1E.32|«¿Quién es?».
+1E.36|«No le conozco».
+1E.40|«Es una de nuestras estrellas. Una mujer que gusta mucho a los hombres, ¿verdad? Si quiere, le hace compañía».
+1E.44|«El señor Henderson es de nuestros mejores clientes. Conoce a todo el mundo y siempre nos presenta clientes nuevos. Eso debe de ser lo más importante en el trabajo de un lobbista. Creo que me dijo que su oficina está en la calle Virginia».
+1E.45|«Perdone... ¿ha hecho algo el señor Henderson?».
+1E.47|«Que hayan matado al señor Henderson... estoy de piedra...».
+1E.48|«El padre de Florence, ¿no? Es un borracho sin remedio. Y no es que no tenga trabajo, ¿eh? Sí, su familia es de barberos de toda la vida. Dicen que tiene un local, la "Barbería Roosevelt", en Rosslyn, al otro lado del río».
+1E.50|«Perdone... ¿es verdad que han detenido a Graham?».
+1E.52|«No conozco a ese hombre».
+1F.00|«Cuando pasó eso, estaba aquí en el local, claro. Vengo todas las noches».
+1F.01|«Por mucho que me lo pregunte, es lo mismo. Estaba en el local».
+1F.03|«Detective, ¿p-por qué me pregunta eso? No tengo nada que ver con lo del señor Henderson. Estuve todo el rato en el local».
+1F.04|«D-de verdad. Estuve todo el rato en el local».
+1F.06|«¿Union Station? No, no he ido a Union Station».
+1F.09|«Pues no sé nada».
+1F.10|«Así que ese hombre no era el asesino...».
+1F.12|«Estoy soltero. Bueno, me he casado un par de veces. Pero las mujeres, si les das caprichos, se crecen, y si te quejas, se van. Un lío, vamos».
+1F.15|«Llevo unos 15 años en el negocio de la noche, pero últimamente la cosa está difícil. Me exprimo los sesos para atraer clientes».
+1F.18|«¿Una llamada? ¿De qué me habla?».
+1F.21|«¡Qué va! ¿Droga en este local?... ¡Ni hablar! Aquí no hay nadie metido en eso».
+1F.24|«¿Una pistola? No, aquí no tengo. Si pasa algo peligroso, llamamos a la policía y vienen enseguida».
+1F.27|«Antes pensé en montar un casino, pero no tenía talento y lo dejé».
+25.00|«¿Una foto de Vietnam? No sé quiénes son los que salen aquí».
+25.02|«Este es el señor Henderson. El que está a su lado, no sé quién es».
+25.04|«No sé nada».
+25.06|«No lo sé».
+25.10|«¿Qué es esto?».
+25.12|«No sé nada».
+25.16|«No es mío».
+25.18|«Anda, este mechero es igual que uno que tenía Florence. Decía que era para regalárselo al hombre del que estaba enamorada, y se lo enseñaba a las demás. Esa chica siempre ha sido de las que lo dan todo por el hombre que quieren».
+25.22|«E-eso es... No, no sé nada».
+25.23|«...».
+25.24|«No sé nada».
+25.26|«No lo sé. ¿Qué pasa con eso?».
+25.27|«No lo sé, no sé nada...».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Florence se ha ido a casa».
+20.01|«Florence, te llama el detective».
+20.03|«¿Desea algo?».
+27.00|J.B. decidió seguir registrando.
+24.00|«¿Qué desea?».
+26.00|«De acuerdo... Registre, por favor».
+26.01|«Me niego».
+29.00|«No sé nada».
+29.33|«E-eso es...».
+29.34|«Y-yo no sé... nada...».
+29.36|«No sé nada».
+29.39|«Yo... no lo sé».
+29.40|«E-eso es...».
+29.41|«¡Uf...!».
+28.00|«¿Qué está diciendo?».
+28.01|«Pues no sé de qué me habla...».
+28.02|«E-eso es...».
+28.03|«No entiendo nada».
+28.04|«...».
+28.05|«¡Ugh...!».
+28.06|«¿De qué habla?».
+28.07|«Yo no... nada...».
+28.08|«...».
+2A.00|«Detective, ¿qué se supone que hemos hecho? No se me ocurre nada».
+2A.01|«Ya le he dicho que no sé nada».
+2A.02|«Márchese, por favor».
+2A.03|«...De acuerdo. Se lo contaré todo. Sabía que entre las chicas del local había alguna que hacía de mula de la cocaína».
+2A.04|«Y sabía también que quien les buscaba ese trabajo a las chicas era el señor Henderson, el que mataron. Pero el señor Henderson me había ayudado mucho, y cuando el local iba mal, me aconsejaba».
+2A.05|«Por eso, aunque sabía que el señor Henderson traficaba con droga usando a las chicas del local, hacía como que no lo sabía. Es la verdad. Yo no tengo nada que ver directamente con ese tráfico».
+2A.06|«Pero, cuando me enteré de que habían matado al señor Henderson, de repente me entró miedo. Es la verdad, detective, no sé nada. Además...».
+2A.07|«Además... la verdad es que ha desaparecido la pistola que tenía en el local. Tengo miedo de que la hayan usado en el caso. Detective, de verdad, eso es todo lo que sé».
+2A.08|«Se lo ruego. No he hecho nada. No me cierren el local, por favor».¶

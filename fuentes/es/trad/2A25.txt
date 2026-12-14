@@ -1,0 +1,62 @@
+03.00|"Washington Press, dígame."  Al otro lado del auricular se oía la voz de un hombre.
+03.01|"Ah, es usted, señor Harold. Lindy me ha hablado de usted. Me gustaría conocerle. Sí, me llamo Alan Heywood... Sí, la oficina está detrás del Capitolio. Pásese sin falta."
+03.02|"Washington Press, dígame."  Se oía la voz de Alan Heywood.
+03.03|"Vaya, es usted, señor Harold. ¿Qué tal la investigación? Si alguna vez viene por aquí, pásese."
+03.04|"Washington Press, dígame."  Se oía la voz de Alan Heywood.
+03.05|"Vaya, es usted, señor Harold. ¿Qué tal la investigación? Si alguna vez viene por aquí, pásese."
+0B.00|J.B. abrió la puerta de la Washington Press, en el primer piso del edificio. Al abrir la puerta de la desordenada redacción, se le acercó un hombre.
+0B.01|Al abrir J.B. la puerta de la redacción, Alan Heywood le vio y se acercó.
+0C.00|J.B. salió de la Washington Press.
+0E.00|Llevaba vaqueros, camisa y una corbata de punto con el nudo flojo.
+0F.00|«¿Usted es J.B.?... Perdón, el detective Harold. Lindy me ha hablado mucho de usted. Por algún motivo, cuando habla de usted se le nota el entusiasmo. Ja, ja, ja. Ah, perdone que no me haya presentado: soy Alan Heywood».
+11.00|«El asesinato de Walter Edwards. El artículo que nos trajo Lindy era muy interesante y lo publicamos en nuestro periódico».
+11.01|«He oído que está investigando el caso. ¿Qué tal va?».
+11.04|«He oído que ya no sospechan de Frederick Edwards. Pero entonces, ¿quién es el verdadero asesino?».
+11.05|«He oído que han matado a George Henderson. Parece que su caso tiene mucho que ver con el del jefe Edwards».
+11.09|«Sí, lo sé. Yo también fui corriendo allí. No sabía que aquel taxista era amigo suyo».
+11.13|«Señor Harold, ¿tiene ese caso algo que ver con algo?».
+12.00|«El señor Walter Edwards. Yo también le vi en el periódico».
+13.00|«Señor Harold, la verdad es que hoy no es la primera vez que le veo. Le conocí hace 10 años. Entonces yo todavía era joven y algo más delgado que ahora, ja, ja, ja».
+13.01|«Yo cubrí el caso de la señorita Jacqueline. Por eso todavía me acuerdo bien de usted, cuando llegó corriendo al lugar. Al ver su cara de aturdimiento, sentí lo importantísima que era ella para aquel joven».
+13.02|«El caso de la señorita Jacqueline fue lo que me hizo tomarme en serio este trabajo. Usted, señor Harold, fue el primero que me hizo sentir un interés infinito, como periodista, por las vidas de la gente corriente».
+13.03|«Señor Harold, me interesa más su vida que este caso. Sí, la vida de un hombre: el detective J.B. Harold».
+13.04|«Señor Harold, déjeme escribir un artículo, se lo ruego. Quiero escribir sobre usted».
+13.05|«Por cierto, Lindy me pidió que investigara a un tal Alfred Schultz, y he conseguido esto».
+13.06|«Creo que en este caso el pasado de América, Vietnam, es una de las claves. Señor Harold, ¿usted qué opina?».
+13.07|«Señor Harold, confío en su investigación».
+38.00|«Es una foto antigua de Alfred Schultz. Estuvo en Vietnam. Y, mire, el que sale a su lado es George Henderson, el que mataron. Esos dos estuvieron juntos en Vietnam».
+38.01|J.B. se quedó mirando la foto que le había dado Alan Heywood.
+1E.00|«¿Cómo era de jefe?», le preguntó a su vez Alan Heywood.
+1E.04|«No, nunca la he visto».
+1E.08|«Entonces es cierto que se llevaba mal con su padre, el señor Walter Edwards».
+1E.12|«Claro que la conozco. Antes de trabajar en el hospital trabajaba en una editorial. Hemos trabajado juntos. Tiene mucha más fuerza de voluntad de lo que parece. Bueno, hace mucho, íbamos juntos a las manifestaciones contra la guerra de Vietnam».
+1E.16|«Pues no, no lo conozco».
+1E.20|«Parece un torbellino, pero en el fondo es una chica muy buena».
+1E.21|«Parece que Lindy, al conocerle a usted, ha cambiado un poco su forma de ver el trabajo».
+1E.24|«No, no conozco a ninguna chica con ese nombre».
+1E.28|«Sí, Lindy me pidió que lo investigara, y ese hombre tiene muy mala fama. Para hacer semejante fortuna en diez y pico años, seguro que ha hecho cosas muy sucias».
+1E.32|«¿Un agente del FBI? Entonces, ¿el FBI está metido en este caso?».
+1E.36|«No, no lo conozco».
+1E.40|«No lo conozco».
+1E.44|«¿Por qué le mataron?».
+1E.48|«No, no lo conozco».
+1E.52|«No lo conozco».
+1E.56|«No lo conozco».
+1E.60|«El señor Maxwell era un político respetable».
+1F.00|«Ese día estuve aquí toda la noche escribiendo».
+1F.03|«Estuve aquí todo el tiempo».
+1F.09|«Hablando claro, fue una metedura de pata de la policía de Washington».
+1F.11|«He oído que ya no sospechan de Frederick. Pero qué error tan tonto el de la policía de Washington. Detenerle con una prueba falsa...».
+1F.12|«Sí, tengo tres hijos. Hasta hace poco me pasaba el día quejándome de mi padre, y ahora son mis hijos los que se pasan el día quejándose de mí».
+1F.15|«Empecé en este trabajo cuando estaba en el instituto. Bueno, siempre me ha gustado este tipo de trabajo».
+1F.18|«¿Una llamada? No, yo no le he llamado».
+1F.21|«No tengo ni idea».
+1F.24|«Yo también he entrevistado a veteranos de Vietnam. Fue durísimo».
+1F.27|«Esta ciudad siempre está en el punto de mira del terrorismo».
+1F.30|«¿La pistola del crimen era la de verdad?».
+25.00|«Alfred Schultz fue a Vietnam. Conoce a George Henderson desde entonces».
+25.02|«La foto que hizo Lindy. ¿De qué hablarían en secreto Henderson y Schultz?».
+25.06|«No tengo ninguna información especial que darle».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Lo siento, todos los demás han salido. Estoy solo».
+26.01|«Señor Harold, registrar esto no le servirá para investigar el caso».

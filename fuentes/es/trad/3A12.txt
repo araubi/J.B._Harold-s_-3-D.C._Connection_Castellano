@@ -1,0 +1,121 @@
+34.00|Ante J.B. apareció una mujer. Se llamaba Norma Bradley. Era la mejor amiga de Jacqueline, que había muerto hacía 10 años.
+0B.00|«J.B., has vuelto...».  Norma alzó la voz con nostalgia.
+0B.01|«¡Hola, J.B.!».  Apareció Norma.
+0B.02|«Vaya, si es J.B.».  Ante J.B. apareció Norma.
+0B.04|«J.B., has vuelto...», dijo Norma con nostalgia.
+0C.00|J.B. dejó de hablar con Norma y salió a investigar.
+0D.00|J.B. se marchó de allí.
+0E.00|Después de 10 años sin verla, ahora era toda una mujer.
+0E.01|Cuando J.B. se la quedó mirando, ella sonrió con algo de tristeza.
+0F.00|«Cuánto tiempo, J.B. Nunca pensé que volvería a verte...».
+0F.01|«¿Qué? ¿Que has venido a Washington por un caso?... J.B., así que de verdad te has hecho detective. Tiene gracia. Que vuelvas a Washington convertido en detective».
+10.00|J.B. decidió escuchar a Norma.
+11.00|«¿El hombre que mataron ante la tumba de Kennedy? Sí, lo sé. Es el caso del jefe de policía, un tal Edwards, ¿no? Quizá te lo haya contado John, pero el que dicen que es el asesino era cliente de este bar. Ya... ¿Has venido a investigar ese caso?».
+11.01|«J.B., ¿has venido a Washington solo para investigar ese caso? Qué vida tan dura la de los detectives».
+11.02|«¿Y avanza la investigación?».
+11.04|«...».
+11.05|«Sí, lo acabo de ver en la tele y no me lo creo. Han matado al señor Henderson, ¿no?... ¿Qué? ¿¡Que tú estabas allí!?».
+11.06|«Menos mal que no te ha pasado nada. Pero ¿por qué habrán matado al señor Henderson?».
+11.09|«¿El hombre que mataron en Union Station? No, no sé nada».
+11.10|«Yo no sé nada».
+11.13|«¿Un caso de Atlantic City? ¿De qué hablas? No entiendo nada».
+11.14|«J.B., ¿por qué me preguntas eso a mí?».
+11.15|«Ya te he dicho que no lo sé».
+11.16|«...».
+12.00|«¿Que si he visto a este hombre? No, no le conozco».
+13.00|«J.B., no has cambiado nada. Oye, ¿sigues fumando solo Lucky Strike?».
+13.01|«¿Qué? ¿Y encima sigues bebiendo solo bourbon? Ji, ji, ni haciéndote detective has cambiado en eso».
+13.02|«Sí... así es, J.B. Ahora vivo con John. Pero no pienso en algo tan pesado como casarme. Es que sola me aburro, y John es de esos con los que se puede vivir sin que molesten. Nuestra casa está cerca de este bar».
+13.03|«¿Que qué he hecho estos 10 años? Pues... he vivido siempre aquí, en Washington, y cambiara quien cambiara de presidente, yo he seguido igual, sin cambiar nada. Pero ¿y tú? ¿Qué tal te ha ido?».
+13.04|«Oye, J.B., cuando resuelvas el caso te volverás a Liberty Town, ¿no? Antes de irte, me gustaría que bebiéramos tranquilos los tres, con John. Bueno, me voy, que tengo cosas que hacer. Estaré en casa; si quieres, pásate luego».
+13.05|«J.B., ¿qué tal la investigación? El trabajo de detective debe de ser duro, ¿no? Ojalá pudiera ayudarte en algo... Perdona, J.B. Después de tanto tiempo sin vernos y no te sirvo de nada».
+13.06|«Últimamente no me encuentro bien. Por eso llevo unos días sin ir a trabajar. Habré cogido un mal resfriado».
+13.07|«Oye, J.B. Estando aquí me acuerdo... de cuando paseábamos los cuatro por este campus: tú, Jacqueline, John y yo...».
+13.08|«Oye, ¿te acuerdas de este colgante?... Es un recuerdo de Jacqueline. Siempre lo llevaba».|Norma cogió el colgante que llevaba al cuello y se lo contó.
+13.09|«J.B., estás raro. ¿Crees que te oculto algo del caso? Soy tu amiga. No te oculto nada».
+13.10|«J.B., no te oculto nada. ¿Qué te pasa...?».
+3B.00|J.B. decidió apretar a Norma Bradley para que le contara la verdad.
+3B.01|«J.B....».  Norma iba a decir algo.
+35.00|Dicho esto, Norma salió del Stardust.
+1E.00|«¿Ese es el padre de Frederick? Frederick nunca me habló de su padre».
+1E.01|«¿Sería un hombre tan malo como para que lo matara su hijo?».
+1E.04|«¿La madre de Frederick? No, nunca la he visto».
+1E.08|«Era cliente habitual del Stardust, así que a veces me lo encontraba allí y hemos hablado alguna vez. Pero nunca pensé que Frederick fuera capaz de cometer un asesinato».
+1E.09|«¿Tú crees que no es el asesino?».
+1E.12|«¿El hermano de Frederick? No, no le he visto».
+1E.16|«No la conozco».
+1E.20|«Sí, le conozco. No he hablado mucho con él. Seguro que no le gustan las mujeres como yo».
+1E.24|«La novia de Frederick. Anda, ¿o no? Bueno, lo que sintiera ella, no sé, pero Frederick estaba bastante colado, me parece a mí».
+1E.28|«La fotógrafa de la que hablaba John. No, nunca la he visto».
+1E.32|«Pues no, no le conozco».
+1E.36|«No le conozco».
+1E.40|«¿Quién será?».
+1E.44|«No le conozco».
+1E.48|«¿Has visto a Florence? J.B., así que has ido a aquel local... ¿Qué? ¿Que dónde vive? Florence vive en un piso de la calle P, en Georgetown. Pero ¿por qué quieres saberlo...?».
+1E.52|«Es cliente del local donde trabajo. ¿Le pasa algo?».
+1E.55|«Me quedé de piedra al saber que habían matado al señor Henderson».
+1E.56|«Es el padre de Florence. Es un borracho y un desastre, pero es porque está solo. Florence podría tratarle un poco mejor».
+1E.60|«¿También has visto a Jack? Jack es un tacaño con el dinero, pero no es tan mala persona».
+1E.64|«No conozco a esa persona».
+1E.68|«J.B., al volver a esta ciudad te acuerdas de Jacqueline, ¿verdad?».
+1E.72|«¿John? Como siempre».
+1F.00|«La noche del crimen estaba trabajando, claro».
+1F.01|«J.B., ¿por qué me preguntas eso? ¿No irás a convertirme a mí también en sospechosa? No me hagas esas bromas».
+1F.02|«J.B., no tengo por qué contestarte a eso».
+1F.03|«Pues no me acuerdo de qué hacía entonces».
+1F.06|«¿Union Station? Yo no voy por ahí».
+1F.09|«Aparecieron pruebas y le detuvieron, ¿no? Pero dicen que Frederick dice que no sabe nada».
+1F.10|«Así que ya no sospechan de él... Ha sido gracias a tu investigación, ¿no? Me alegro, J.B.».
+1F.12|«Vivía sola con mi madre, que estaba enferma. Mi madre murió hace 3 años. Ahora no tengo a nadie en el mundo».
+1F.15|«Trabajo en un bar de aquí cerca que se llama "Miss Monroe". ¿Que cómo es? Pues... un local de mala muerte para hombres babosos».
+1F.16|«¿Que por qué trabajo en un sitio así? Hasta que murió mi madre tenía un trabajo más decente. Pero ahora me vale cualquier cosa con la que se gane dinero fácil».
+1F.18|«¿Una llamada? No, yo no te he llamado».
+1F.21|«Pues, por ahora, mi pareja es John, supongo».
+1F.24|«¿Droga? Tranquilo, J.B. A mi alrededor nadie se mete en eso».
+1F.27|«¿Peluches? Ahora que lo dices, a Florence, ya sabes, le siguen encantando los peluches. A su edad, todavía va muchas veces con un peluche en brazos».
+1F.30|«¿Vietnam? Creo que aquella guerra acabó cuando yo tenía 14 años. Me acuerdo».
+1F.33|«¿Terrorismo? ¿De qué hablas? No entiendo nada».
+1F.36|«¿Una pistola? Yo no tengo pistola».
+1F.37|«¿Qué? ¿Que la verdadera arma del crimen apareció en casa del padre de Florence...? ¿Es verdad?».
+1F.39|«Ya sabes que mi padre murió cuando yo era pequeña».
+25.00|«No tengo ni idea».
+25.02|«Bueno, ¿y qué...? Yo no sé nada».
+25.04|«¿Qué? ¿¡Que esta pistola apareció en la tienda del padre de Florence!? ¿Es verdad?».
+25.06|«No lo sé».
+25.08|«Eso es...».
+25.10|«No sé nada».
+25.18|«Eso... no, nada».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«J.B., ahora estoy sola».
+20.01|«Voy a llamar a John».
+20.03|«¿Qué pasa, J.B.?».
+26.00|«Adelante... no hay gran cosa, pero si quieres, mira».
+26.01|J.B. pensó que no hacía falta registrar aquello.
+24.00|«J.B., ¿qué pasa?».
+27.00|J.B. decidió seguir registrando, y Norma se marchó de allí.
+29.00|«No sé nada».
+29.12|«Eso...».
+29.13|«...».
+29.14|«...».
+29.15|«No sé nada».
+29.21|«Eso...».
+29.22|«...».
+29.24|«No tengo ni idea».
+28.00|«J.B., no escondo nada».
+28.01|«¿Por qué dices eso?».
+28.02|«J.B....».
+28.03|«¿De qué hablas?».
+28.04|«No entiendo nada».
+28.05|«...».
+28.06|«J.B., ¿por qué dices eso?».
+28.07|«J.B., yo...».
+28.08|«...».
+2A.00|«J.B., no sé nada».
+2A.01|«Qué cruel eres, J.B....».
+2A.02|«¿De verdad crees que te oculto algo del caso...? No sé nada».
+2A.03|«J.B., sospechas de mí, ¿verdad?».
+2A.04|«Crees que te oculto algo del caso de Walter Edwards».
+2A.05|«Claro, visto por ti ahora, me he convertido en una mujer que huele a delito».
+2A.06|«Pero no sé nada...».
+2A.07|«J.B.... qué triste...».¶
+2A.08|Norma bajó la mirada con tristeza.

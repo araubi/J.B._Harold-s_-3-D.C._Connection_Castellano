@@ -1,0 +1,69 @@
+03.00|"Oficina de Henderson, dígame."  Al otro lado del auricular se oía la voz de Ruth Schmidt.
+03.01|"Vaya, el detective que vino antes. ¿Qué? ¿Que si ha vuelto el señor Henderson? No, todavía no. Creo que volverá enseguida."
+03.02|"Oficina de Henderson, dígame."  Contestó Ruth Schmidt.
+03.03|"El señor Henderson ha vuelto a salir... No, no dijo adónde iba."
+03.04|"Oficina de Henderson, dígame."  Contestó Ruth Schmidt.
+03.05|"Ay, es que... acaba de llamar la policía y dicen que han matado al señor Henderson... ¿Y ahora qué hago yo?"
+0B.00|Al abrir la puerta de la oficina de Henderson, apareció ante J.B. una joven.
+0B.02|«Ah, eres tú».  Apareció Ruth Schmidt.
+0C.00|J.B. salió de la oficina de Henderson.
+0E.00|Sobre su mesa había varias revistas a medio leer. Parecía no saber qué hacer con tanto tiempo libre y se alegró de la visita de J.B.
+0F.00|J.B. le enseñó la placa, se presentó y le dijo que quería ver a George Henderson.  «¿Qué? ¿Que quieres ver al señor Henderson? Qué pena. El señor Henderson ha salido».
+10.00|J.B. decidió escuchar a Ruth.
+11.00|«¿Eh? ¿Qué es eso? Oye, ¿de qué hablas? ¿Qué? ¿Un hombre asesinado en la tumba de Kennedy? ¡Huy! ¿Y eso qué es? ¡Anda ya! ¿Cómo voy a saber yo algo así?».
+11.01|«Yo no sé nada. Que es verdad, de verdad».
+11.05|«Ya ves. Que hayan matado al señor Henderson... Me he quedado de piedra...».
+11.06|«Estoy en un apuro... Muerto el señor Henderson, ya no me van a pagar, y tampoco sé qué hacer con esto».
+11.09|«No sé nada de eso».
+11.13|«¿De qué hablas?».
+12.00|«¿Qué? ¿Que si conozco a este hombre? Oye, ¿qué pasa con él? Déjame verlo bien... A ese hombre sí le he visto. Vino aquí».
+13.00|«¿Mi nombre? Soy Ruth Schmidt. Bueno, digamos que soy la secretaria del señor Henderson. Oye, detective, ¿el señor Henderson ha hecho algo? Has venido a investigarle, ¿no?».  Ruth miraba fijamente a J.B. con ojos llenos de curiosidad.
+13.01|«No sé adónde ha ido el señor Henderson. Oye, vuelve a llamar y vente por aquí».  Ruth le dio a J.B. el teléfono de la oficina.
+13.02|«Oye, si eres detective, habrás visto algún cadáver, ¿no?... ¿Qué? ¿En serio? ¿Y también le has disparado a algún asesino?... ¡Uau, qué pasada! ¡Como en Corrupción en Miami!».
+13.03|«Oye, los detectives sois como en la tele, ¿a que sí?».
+13.04|«¿Qué? ¿Que si el señor Henderson está raro? Pues... ahora que lo dices, sí que está nervioso. Hasta cuando vuelve a la oficina se asoma a la puerta, como si le preocupara que le sigan».
+13.05|«Qué desgraciada soy. Matan al jefe del sitio donde trabajo».
+13.06|«El señor Henderson se metería en trabajos peligrosos, ¿no? La verdad, antes de que vinieras tú, vino uno del FBI y registró la oficina. Estuvo un rato buscando algo, pero no encontró nada y se fue».
+1E.00|«Pues no me acuerdo de si el de la foto se llamaba así, pero que vino aquí es verdad. ¿Qué? ¿Que cuándo? Mmm, se me ha olvidado».
+1E.01|«Sí, seguro, segurísimo. El que vino el día 8 fue él».
+1E.04|«¿Quién es? No le conozco».
+1E.08|«No le conozco».
+1E.12|«Es amiga del señor Henderson. Ha venido muchas veces a la oficina. Siempre que viene me trae un pastel».
+1E.16|«No le conozco».
+1E.20|«Anda, ¿conoces a Jessica? Es la hermana de un amigo del novio de una amiga mía... No, no es eso, era amiga de la hermana del novio de una amiga de una amiga... Bueno, da igual, a Jessica la conozco. Tiene mucho éxito con los chicos. Ser mona es una ventaja, de verdad».
+1E.24|«No le conozco».
+1E.28|«Sí, le conozco. El señor Henderson me pidió que le llevara paquetes unas cuantas veces. Pero nunca le he visto, ni siquiera la cara. ¡Huy, no! Me dijo que no hablara de él con nadie, me preguntara quien me preguntara. Qué bocazas soy».
+1E.32|«No le conozco».
+1E.36|«No le conozco».
+1E.44|«El señor Henderson es muy majo. Aunque me equivoque en el trabajo, nunca se enfada. Es un jefe estupendo».
+1E.47|«¿Por qué han matado al señor Henderson? Oye, ¿no irán a por mí también? Qué miedo».
+1E.48|«No conozco a esa persona».
+1E.52|«¿Quién es?».
+1E.56|«No le conozco».
+1E.60|«La secretaria del señor Schultz, ¿no? Es una antipática. ¿Quién se cree que es? Siempre me mira por encima del hombro».
+1F.00|«Esa noche estaba en casa. Aquel día el señor Henderson me llamó cuando estaba fuera. Creo que dijo que tenía que verse con alguien de repente y que no volvería a la oficina, que me podía ir pronto. Cerré la oficina antes que otros días y me fui a casa».
+1F.03|«Estuve aquí todo el rato».
+1F.06|«Estaba aquí».
+1F.09|«El señor Henderson nunca recibe a nadie aquí. Con quien sea, queda por teléfono desde la oficina y se ven fuera. Así que yo no sé mucho».
+1F.10|«¡Ya me acuerdo! El hombre de la foto que me enseñaste vino aquí el día 8. Creo que el señor Henderson dijo que era un viejo amigo. ¿Que de qué hablaron? Pues no sé, se fueron juntos enseguida y no oí nada».
+1F.12|«Mi padre, mi madre y yo. Somos tres».
+1F.15|«Este trabajo es facilísimo. Ji, ji, no se lo digas a nadie. A mis amigas les digo que tengo un trabajo durísimo».
+1F.18|«¿Una llamada? No, yo no te he llamado».
+1F.21|«¿Que si tengo novio? ¡Anda ya! ¿Por qué quieres saberlo? Ni se te ocurra ligar conmigo, ¿eh? Aunque no lo parezca, soy muy exigente».
+1F.24|«Yo no tengo eso. Pero el señor Henderson sí tiene. Lo he visto».
+25.00|«No sé nada».
+25.02|«Este es el señor Henderson, ¿no? ¿Quién será el que está a su lado? Ni idea».
+25.04|«No tengo ni idea».
+25.16|«Eso es del señor Henderson. Siempre llamaba a un montón de sitios mirándola».
+25.18|«No es mío».
+25.22|«¿Qué es eso? ¿No será cocaína?».
+25.24|«No tengo ni idea».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Ahora estoy sola. El señor Henderson ha salido».
+20.01|«Voy a llamar al señor Henderson».
+20.03|«¿Querías algo de mí?».
+20.04|«El señor Henderson ha salido».
+24.00|«¿Me has llamado?».
+26.00|«Vale. Total, el señor Henderson no está. Haz lo que quieras».
+26.01|«Huy, no. Si haces eso, el señor Henderson me va a regañar».
+27.00|J.B. decidió seguir registrando.

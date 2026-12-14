@@ -1,0 +1,11 @@
+*.dsk
+*.rom
+*.bin
+*.sym
+__pycache__/
+fuentes/es/jp/
+fuentes/es/discos/
+fuentes/es/bloques.json
+fuentes/es/informe_montaje.txt
+fuentes/es/fuente/SCREEN0.png
+log.txt

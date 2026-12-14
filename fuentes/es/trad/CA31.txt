@@ -1,0 +1,63 @@
+03.00|"A.T. Adams, dígame."  Al otro lado del teléfono se oía la voz tranquila de una mujer.
+03.01|"¿Que qué es esto? Es una galería de arte... Sí, la dirección es la calle Wisconsin, en Georgetown."
+03.02|"A.T. Adams, dígame."  Al otro lado del teléfono se oía la voz de Maria Ferraro.
+03.03|"¿El señor J.B. Harold? Ah, es usted... No, el señor Schultz no ha venido."
+03.04|"A.T. Adams, dígame."  Al otro lado del teléfono se oía la voz de Maria Ferraro.
+03.05|"¿El señor J.B. Harold? Ah, es usted... No, el señor Schultz no ha venido."
+0B.00|Al entrar J.B. en la galería, se le acercó una mujer negra.
+0B.01|Ante J.B. apareció Maria Ferraro.
+0C.00|J.B. salió de A.T. Adams.
+0E.00|Era una mujer de aire sosegado.
+0F.00|J.B. sacó la placa del bolsillo y se la enseñó. «Bienvenido. Soy Maria Ferraro, empleada de la galería. ¿En qué puedo ayudarle?».
+10.00|J.B. decidió escuchar a Maria.
+11.00|«Pues no, no sé nada».
+11.01|«¿Ha pasado algo así? No sabía nada».
+11.05|«¿Qué? ¿Que han matado al señor Henderson? ¿Es eso cierto?».
+11.06|«No, no sé nada del caso».
+11.09|«No, no sé nada de ese caso».
+11.13|«No lo sé».
+12.00|«No, nunca he visto a este señor».
+13.00|«¿Busca algún cuadro? Mire con toda tranquilidad, por favor».
+13.01|«¿Le ha gustado algún cuadro?».
+13.02|«En Georgetown siempre ha habido pequeñas galerías como esta».
+13.03|«Si lo desea, mire los cuadros con toda tranquilidad».
+13.04|«¿Qué? ¿Que cómo es el "Retrato tentador" del que hablaba el señor Douglas? A ver... creo que teníamos una postal con ese cuadro. Si quiere, se la enseño».
+13.05|«Si lo desea, mire los cuadros con toda tranquilidad».
+38.00|Dicho esto, Maria Ferraro le dio a J.B. una postal con el cuadro "Retrato tentador".
+38.01|J.B. se la guardó en el bolsillo.
+1E.00|«No lo conozco».
+1E.04|«No la conozco».
+1E.08|«¿Quién es?».
+1E.12|«No, no lo conozco».
+1E.16|«No lo conozco».
+1E.20|«Sí, venía mucho a ver los cuadros. Aunque, ahora que lo dice, últimamente no viene».
+1E.24|«Sí, el señor Schultz tiene dinero invertido en la galería. A veces viene por aquí».
+1E.28|«No lo conozco».
+1E.32|«El señor Douglas vive en Nueva York y de vez en cuando se pasa por la galería».
+1E.36|«No lo conozco».
+1E.40|«No lo conozco».
+1E.44|«Sí, conocía al señor Henderson, pero me cuesta creer que le hayan matado».
+1E.48|«No lo conozco».
+1E.52|«¿Quién es?».
+1E.56|«No lo conozco».
+1F.00|«Ese día la galería cerraba y fui a casa de mis padres, que hacía tiempo que no iba».
+1F.03|«Estaba en la galería».
+1F.06|«A esa hora no estaba en Union Station».
+1F.09|«No le conozco mucho, pero, ahora que lo dice, creo que alguna vez quedó aquí con una mujer».
+1F.12|«Cuando viene aquí, siempre viene solo. Dicen muchas cosas de él, pero no creo que eso cuente cómo es de verdad...».
+1F.15|«Sí, tengo una hija y un hijo».
+1F.18|«Siempre me ha gustado la pintura. Soy muy feliz con este trabajo».
+1F.21|«¿Una llamada? ¿De qué me habla?».
+1F.24|«No sé nada».
+25.00|«No tengo ni idea».
+25.02|«Estos son el señor Schultz y el señor Henderson».
+25.04|«No tengo ni idea».
+25.08|«Este es el cuadro, el "Retrato tentador". Es de un pintor poco conocido, Richard Leslie. La sonrisa de la niña del cuadro es enigmática: no hay quien la mire sin sentir algo».
+25.10|«No tengo ni idea».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Ahora estoy sola».
+20.01|«Voy a llamar al encargado».
+20.03|«¿Qué desea?».
+24.00|«¿Qué desea?».
+26.00|«Mire con toda tranquilidad, por favor».
+27.00|J.B. decidió seguir registrando.

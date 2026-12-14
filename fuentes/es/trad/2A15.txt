@@ -1,0 +1,168 @@
+03.00|"Puesto de policía de Pennsylvania."  Al teléfono estaba Ron Kramer.
+03.01|"Ah, eres tú... ¿Qué? ¿Que si sé algo del caso?... Bueno, si quieres oír algo interesante, ven a ver mi cara fea."
+03.02|"Puesto de policía de Pennsylvania... Ah, eres tú. ¿Dónde te habías metido? Te estaba buscando. Te he llamado mil veces y no estabas."
+03.03|"Escucha con calma: ¡han matado a Nelson Melville!... Sí, es verdad. Me acaba de avisar un coche patrulla. Ha sido en Union Station. Ven aquí cuanto antes."
+03.04|"Puesto de policía de Pennsylvania... Ah, eres tú..."
+03.05|"¿Qué tal, avanza la investigación? Resolvamos el caso cuanto antes, aunque sea por Nelson."
+0B.00|«¿Qué se le ofrece?».  Al entrar J.B. en el puesto de policía, le habló un policía negro con gafas de sol. Al parecer, era el tal Ron Kramer.
+0B.01|«Ah, eres tú».  Apareció Ron Kramer.
+0C.00|J.B. salió del puesto de policía.
+0E.00|Ron Kramer era un policía de mediana edad, ancho de hombros y corpulento.
+0F.00|J.B. sacó la placa y la abrió delante de él.  «Un detective de Liberty Town... ¿Investigas el famoso caso? Qué paliza, venir desde tan lejos».  Ron Kramer lo dijo con tono seco.
+11.00|«Lo que yo sé de ese caso es más o menos lo mismo que sabes tú».
+11.01|«No sirve de nada que me preguntes por el caso. No lo llevo yo».
+12.00|«Sí, este es el hombre. El fiambre que encontré ante la tumba de Kennedy».
+13.00|«¿De verdad piensas investigar este caso? Vaya... qué entusiasmo. Todo un detective modélico».  Kramer lo dijo con tono irónico.
+13.01|«A los de la policía de Washington seguro que no les ha hecho ninguna gracia que aparezcas. Bueno, a un poli de a pie como yo le da igual lo que hagas, mientras no me estorbes en mi trabajo».
+13.02|«Y, ya que me meto donde no me llaman, te diré que este caso está lleno de complicaciones. Odio las complicaciones, y este caso está plagado. En fin, si pasa algo, llámame».  Kramer le dio el teléfono del puesto de policía.
+13.03|«Los del FBI se creen que somos sus recaderos. Seguro que tú también eres uno de esos blancos».  Kramer se lo dijo a J.B. con frialdad.
+13.04|«Vienes mucho por aquí. Preguntarme a mí no te va a servir de nada para el caso. ¿Qué? ¿Que no es verdad?... No querrás que te ayude a investigar, ¿no?».
+3B.00|«Ya veo... Parece que va en serio. Bueno, si tanto insistes, puedo echarte una mano, aunque sea un poquito».  Los ojos de Kramer brillaron tras las gafas de sol.
+3B.01|«Viéndote, me han entrado ganas de meterme donde no me llaman, como hacía tiempo. Vale, déjalo en mis manos».  Ron Kramer se ofreció a ayudar a J.B. en la investigación.
+1E.00|«Es desagradable que maten a un colega».
+1E.04|«¿La mujer de la víctima? No, nunca le he visto la cara».
+1E.08|«Ah, el niño bien al que acusan. Dicen que el juicio es dentro de poco. Me lo dijo el detective que lleva el caso».
+1E.12|«¿El hermano de Frederick Edwards? No, nunca le he visto».
+1E.16|«No sé».
+1E.20|«¿Quién es ese?».
+1E.24|«No sé».
+1E.32|«El FBI... ¿Has visto a ese hombre? Es un tipo insoportable. Los que van de élite así se ríen de los policías de puesto como nosotros».
+1E.36|«No sé».
+1E.48|«Ah, el abogado entusiasta. También vino por aquí a investigar. No sé qué le pasa, pero tiene tanto empuje que agota».
+1E.52|«No sé».
+1E.64|«¿También has visto a Oliver? Yo también le conozco. Hace tiempo se metió en un lío y tuvo problemas con la policía, y yo le eché una mano».
+1E.68|«¿Has visto a Nelson? Seguro que andaba otra vez intentando timar a algún turista con la tarifa. Y si no, le habrá dado por escaquearse, como siempre, y andaría por ahí de paseo».
+1F.00|«Aquella noche me tocaba guardia. Qué mala suerte. Me mandaron a Arlington de noche a buscar el fiambre».
+1F.09|«¿Que si vi algo raro al encontrar el cadáver? Pues todo como siempre. Lo único que vi fue la cara de sufrimiento del muerto y los restos de una muerte sangrienta».
+1F.12|«Oye, Harold. Los de la policía de Washington están hartos de este caso. La policía de Liberty Town protesta por la detención de Frederick Edwards, el FBI mete las narices y el detective encargado no sabe por dónde salir».
+1F.15|«No sé si será una investigación secreta o qué, pero parece cierto que los del FBI andan moviéndose a escondidas en este caso. Y encima se mete el abogado y la prensa. Lo tienes difícil».
+1F.18|«Cuando encontré el fiambre, eso no estaba por ninguna parte».
+1F.21|«Tengo mujer y una hija preciosa. Así que, a mi edad, nada de trabajos peligrosos. No pienso hacer llorar a mi familia a estas alturas».
+1F.24|«¿Que si hay mucho trabajo aquí? Ja, ja, ja, casi todo es indicar el camino a los turistas. Y los detectives de por aquí no van preguntando de puerta en puerta con esa cara tan seria, como tú».
+1F.27|«Yo no te he llamado por teléfono».
+1F.30|«¿Pistola? Sí, la pistola que encontraron en el piso de Frederick Edwards era una Colt Mark IV 70».
+25.00|«No tengo ni idea».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Ahora estoy solo».
+26.01|«¿Qué quieres registrar en este puesto? ¿Qué estás pensando?».
+1B.00|«Por cierto, parece que la pistola del piso de Frederick Edwards la encontraron gracias a un chivatazo a la policía».
+1B.01|«Por cierto, sobre los documentos secretos del FBI que llevaba el jefe Edwards. La policía de Washington también los buscaba, claro. Pero, a mitad de camino, el FBI pidió que dejaran de buscarlos».
+1B.02|«Está claro que en el asesinato de Edwards tienen mucho que ver esos documentos secretos».
+1B.03|«La pistola que encontraste es el arma del crimen de Edwards, confirmado. La del cuarto de Frederick era un señuelo para inculparle. Gracias a ti, ya no sospechan de Frederick. Pero la verdad del caso todavía no ha salido a la luz».
+1B.04|«He oído que han matado a Henderson. Y, Harold, delante de tus narices... Los de la policía de Washington están furiosos. Dicen que por tu culpa la investigación de Edwards se complica otra vez».
+1B.05|«Desde luego, el que disparó a Henderson es todo un profesional. Un solo disparo, justo en el centro del corazón».
+1B.06|«Según la policía de Washington, Henderson había tenido últimamente mucho contacto con los federales del FBI. A lo mejor el que fue a por Henderson tiene que ver con eso».
+1B.07|«Ya veo... Así que fue Bresman quien lo mató...».
+1B.08|«Harold, encontraron el cuerpo de Nelson detrás de Union Station. Un disparo en el pecho; murió en el acto. Parece que el asesino le disparó y huyó».
+1B.09|«Parece que Nelson paró el coche en la antigua Union Station y estaba siguiendo a alguien. Esa zona es peligrosa incluso de día. Me cuesta decirlo, pero ¿no le descubrirían mientras le seguía y le dispararon?».
+1B.10|«En cualquier caso, por Nelson, hay que coger cuanto antes al asesino. Es la forma más rápida de mandarle al cielo».
+1B.11|«Ya veo... Así que fue Murady quien mató a Nelson... Te entiendo...».
+1B.12|«¿El caso de Atlantic City de hace 15 años?... Harold, ¿crees que tiene algo que ver con este?».
+1B.13|«Espera, ahora que lo dices, creo que hubo un caso así... Sí, ya me acuerdo. Mataron a cuchilladas a seis chicas jóvenes, una tras otra. Todas eran guapas y solteras, y las mataron con mucha crueldad. Fue un caso macabro».
+1B.14|«Un amigo mío vivía en Atlantic City por aquella época. Me habló de ese caso. Entonces aquello todavía era un pueblo tranquilo. Lo de convertirse en la Las Vegas del Este fue hace unos 10 años».
+1B.15|«Pero ¿qué tendrá que ver ese caso con este?».
+1D.00|«Una foto de Vietnam. Un recuerdo de allí... ¿Cuántos de los que salen aquí volverían sanos y salvos?».
+1D.01|«Si los hombres de esta foto están metidos en este caso, ¿tendrá algo que ver la guerra de Vietnam?».
+1D.02|«Así que Schultz, Henderson y Edwards estuvieron juntos en Vietnam...».
+1D.04|«La foto que hizo la chica de la cámara. Vaya, ¿así que el de la izquierda es ese tal George Henderson?».
+1D.05|«Se mire como se mire, estos dos estaban hablando de algo que no les convenía que oyera nadie».
+1D.06|«La relación entre Alfred Schultz y George Henderson. Parece que esa es una de las claves del caso».
+1D.08|«¿Qué? ¿¡Que encontraste esta pistola en la barbería Roosevelt!? Pero si es una Colt Mark IV 70. Es igual que la que encontraron en el piso de Frederick Edwards».
+1D.09|«Harold, la Colt Mark IV 70 lleva siete balas en total. Pero a esta solo le quedan cuatro. O sea... ya sabes lo que quiero decir».
+1D.10|«Parece que esta pistola puede ser el arma que acabó con Walter Edwards. Y Graham Young esconde algo sobre esta pistola».
+1D.11|«De acuerdo. Se la daré al detective que lleva el caso de Edwards».  Ron cogió la pistola que le daba J.B.
+1D.12|«¿Qué? ¿¡Que esta pistola estaba en el piso de Murady!? Es una Colt Mark IV 80. ¡Del mismo modelo que la del asesinato de Nelson!».
+1D.13|«Harold, ya lo sabes, ¿verdad?».
+1D.14|«Parece que no hay duda de que esta es el arma del asesinato de Nelson».
+1D.15|«De acuerdo. Yo llevaré esta pistola a la policía de Washington».
+1D.16|«Lo siento, pero por mucho que me enseñes este cuadro, no voy a entender nada. Para mí, el arte es como echarle margaritas a los cerdos. Ja, ja, ja».
+1D.17|«¿Este cuadro puede ser una pista del caso?».
+1D.18|«Aun así, qué guapa es la niña de este cuadro. Tiene una sonrisa que te ablanda el corazón».
+1D.20|«¿Esto no es una revista de venta por catálogo? Hay una marca junto al oso de peluche».
+1D.21|«¿Qué pasa con este oso de peluche?».
+1D.22|«Parece que ese peluche no lo compraron para lo normal».
+1D.23|«Meter cocaína en un peluche comprado por correo para transportarla... Es un truco muy viejo, pero para mover droga es un método rápido y seguro».
+1D.24|«Harold, esta es una jeringuilla ya usada para pincharse. Detrás de Union Station, en la antigua estación, se juntan los sin techo. Seguro que la tiró alguno de ellos».
+1D.25|«Cómo se extiende la droga últimamente no es normal. En D.C., este año los delitos de drogas han aumentado a un ritmo increíble. Así que no es raro que en la estación haya una o dos jeringuillas tiradas».
+1D.26|«La droga... Está claro que en este caso anda metido ese maldito asunto».
+1D.28|«Vaya, así que esta es el acta del juicio de los asesinatos en serie de Atlantic City. ¿Cómo has conseguido esto?».
+1D.29|«Anda... entre las víctimas de este caso también hay una mujer apellidada Edwards. Mira, aquí. Christina Edwards. Ya veo, entre las víctimas estaba la hermana de Walter Edwards».
+1D.30|«Al culpable de este caso lo cogieron por un chivatazo telefónico. Y encima siguió diciendo que era inocente y se suicidó en la cárcel...».
+1D.31|«Parece que este caso de hace 15 años tiene que ver con algo que hay detrás de este».
+1D.32|«La agenda de Henderson. Tiene apuntados los nombres de un montón de gente... ¿Qué será este "A.T. Adams" de esta página? Hay una marca encima del número de teléfono».  J.B. apuntó el número de teléfono.
+1D.33|«En esta agenda están los nombres de Alfred Schultz y Walter Edwards. Parece que Henderson tenía mucha relación con esos dos».
+1D.36|«Bonito mechero. ¿Te lo ha regalado alguna mujer?».
+1D.37|«Vaya, ¿así que Jessica Elliott te pidió que le devolvieras este mechero a Frederick?... Aunque, para ser de un estudiante, parece bastante caro».
+1D.38|«Parece que ese mechero se lo regaló a Frederick alguien del Miss Monroe».
+1D.39|«Que Florence estaba enamorada de Frederick... Esto sí que no me lo esperaba».
+1D.40|«No sé, por mucho que me enseñes eso, no sé qué decirte».
+1D.44|«¿Dónde has encontrado esto? Es cocaína».
+1D.45|«Así que metían la cocaína en estos cartuchos de monedas de 25 centavos para transportarla».
+1D.46|«Parece que Florence hacía de mula de la cocaína».
+1D.48|«¿Así que estos son los documentos secretos del FBI? Vaya... "Solicitud de colaboración en la investigación del asesinato de agentes antidroga a manos de un grupo terrorista financiado con la venta de cocaína"».
+1D.49|«¿Esto es lo que buscaba Bresman?».
+1D.50|«¿Serán estos documentos el motivo del asesinato del jefe Edwards?».
+1D.52|«¿Sabes qué significa esto? Es un billete que usan los malos como contraseña».
+1D.53|«Harold, ya te imaginarás cómo se usa. Eso es: al hacer el trato, se cambia la mercancía con el que tiene la otra mitad del billete. Así no hace falta conocerse la cara ni hablar el mismo idioma».
+1D.54|«Vaya, así que esto ha salido de entre las cosas de Florence Young... Los números de estos dos billetes coinciden».
+1D.55|«El problema es quién manejaba a Florence».
+1D.56|«Todavía no tienes ninguna prueba, ¿verdad?».
+1A.00|J.B. decidió pedirle a Ron Kramer que investigara a uno de los implicados.
+1A.01|«Vale. Investigaré a ese».
+1A.02|J.B. no eligió a nadie para investigar.
+1A.03|«Antes me pediste que investigara a otro. Pídeme el siguiente cuando tenga el resultado de ese».
+1A.04|J.B. dejó de pedirle investigaciones a Ron.
+33.00|«Nació en Maryland y se casó con Walter Edwards, la víctima, hace 23 años. Allí es socia de un club de señoras y tiene fama de mujer muy sensata. El matrimonio iba más o menos bien y, claro, no tiene antecedentes».
+33.02|«¿Ha vuelto a Liberty Town?».
+33.03|«Vino a Washington hace 3 años, al entrar en la universidad. Ha vivido todo el tiempo en Georgetown. Parece que se mudó a su piso actual hace unos 10 meses».
+33.04|«En la universidad saca notas normalitas, pero desde el otoño pasado va mucho menos a clase».
+33.05|«De joven pasan muchas cosas».
+33.06|«Es alumno del instituto de Liberty Town».
+33.09|«Lleva 10 años trabajando en el Hospital Metropolitan. Parece una mujer seria y trabajadora. No tiene ningún antecedente en las listas de la policía de Washington».
+33.11|«Me ha sorprendido que estuviera metida en el plan terrorista».
+33.12|«Estudia en la Universidad de Georgetown y desde hace un año hace prácticas con un congresista en el edificio de oficinas del Congreso. Parece que saca muy buenas notas».
+33.15|«No hay datos de esa mujer en la policía».
+33.21|«No hay nada que contar».
+33.27|«Es el dueño del Stardust y es de Illinois. No ha hecho nada para salir en las listas de la policía».
+33.30|«No hay nada especial que contar».
+33.33|«Es el presidente de las 20 empresas del Grupo Schultz, inmobiliaria Schultz incluida. Dicen que su fortuna llega a 3.000 millones de dólares. Hace poco compró varios hoteles con casino en Atlantic City».
+33.34|«Abrió oficina en Washington hace medio año y dicen que quiere pasar de los negocios a la política. Pero, aunque Schultz está forrado de dinero, en Washington tiene pocos contactos y le cuesta acercarse a la política».
+33.36|«En el FBI es conocido como hombre de acción. Dicen que tiene una puntería excelente. Se encarga de los casos de drogas».
+33.38|«Por fin el FBI se ha retirado...».
+33.42|«No hay nada especial que contar».
+33.45|«Hace tiempo cometió una pequeña estafa. Pero ahora ha cortado con las malas compañías y lleva honradamente una floristería».
+33.48|«Está en las listas de la policía, así que debe de ser alguien a vigilar. Yo no puedo conseguir información detallada de él. Pero al menos he averiguado dónde vive: en la calle P de Georgetown. Ese es el piso de Murady».
+33.50|«Así que han detenido a Murady».
+33.51|«Es camarera de cócteles en el "Miss Monroe". Hace tiempo estuvieron a punto de detenerla por sospechas de prostitución».
+33.52|«Parece que le encanta ir de compras. Varias veces ha comprado un montón a crédito y se ha retrasado en los pagos».
+33.54|«Lobbista, lleva 15 años en Washington. No tiene antecedentes, pero no parece un lobbista de categoría. Por lo visto, vive de venderles a los congresistas los cotilleos de Washington».
+33.56|«¿Quién le pediría a Henderson que se pusiera en contacto con Walter Edwards?».
+33.57|«No hay nada especial que contar».
+33.60|«Es un ex senador. Se retiró de la política hace 3 años».
+33.63|«De ella no hay nada especial que contar».
+33.66|«Lleva 5 años trabajando en el Hospital Metropolitan. Parece un médico muy competente. Hasta los de la policía de Washington le respetan».
+33.69|«Es redactor de la Washington Press y escribe una columna en el periódico».
+33.72|«Tiene un antecedente por lesiones. Un cliente le dijo que su salsa de chile estaba malísima, se pelearon a lo grande y acabó haciéndole una herida en la barbilla que necesitó tres puntos».
+33.75|«No hay nada especial que contar. Es una niña bien».
+33.78|«Graham nació en D.C. Bebe como un cosaco y por eso le dejó su mujer. Aunque ya es mayor, cuando se emborracha se pone violento. Ha tenido problemas con la policía varias veces. Y encima debe bastante en los bares de la zona».
+33.79|«Parece que la noche del caso de Walter Edwards no estaba en la barbería. Esa noche, uno de un bar donde Graham debía dinero fue a reclamarle el pago y no había nadie».
+33.80|«Dicen que Graham Young se ha entregado. Pero su declaración tiene demasiadas cosas raras. Parece que la policía de Washington no lo da por culpable».
+33.81|«Es el dueño del Miss Monroe. Antes tenía otros negocios además de ese local, pero parece que ahora solo lleva ese».
+33.83|«Así que Johnson escondía algo».
+33.84|«Trabaja para Henderson desde hace medio año».
+33.87|«Nada especial».
+33.90|«Al viejo Mohler se le murió su único hijo en Vietnam hace 20 años y se vino a vivir de Connecticut a D.C. La tienda va modesta pero bien. Parece que no tiene deudas».
+33.93|«No hay nada que contar».
+33.96|«Todavía no me has pedido que investigue a nadie».
+33.97|«Todavía no tengo el resultado».
+16.00|«¿Qué tal? ¿Avanza la investigación?».
+16.01|«Oye, Harold, por cierto, antes un compañero me ha traído una cosa interesante. ¿Has visto algo así alguna vez?».  Ron le dio a J.B. un billete de 1 dólar roto por la mitad.
+16.02|«Harold, en este caso hay que investigar con mucho cuidado. Nunca se sabe qué puede salir de detrás».
+16.03|«Harold, yo creo que detrás de este caso, sin duda, hay droga».
+16.04|«Pero me ha sorprendido que mataran a Henderson. ¿Qué querría contarte Henderson para citarte?».
+16.05|«Harold, no pongas esa cara. Si te veo así, me vas a poner triste a mí también».  Ron le dio a J.B. una palmada en el hombro con su manaza.
+16.06|«Encontremos pronto al asesino, aunque sea por Nelson».
+16.07|«Harold, ahora por fin Nelson podrá descansar tranquilo en el cielo».
+16.08|«Lo demás depende de ti. El asesino ya está acorralado».
+38.00|J.B. miró fijamente el billete roto de 1 dólar que le había dado Ron Kramer. ¿Qué significaría aquel billete roto?
+38.01|«Harold, me lo ha dado un detective que va detrás de los camellos de cocaína. Parece que estaba tirado donde hacían un trato».

@@ -1,0 +1,66 @@
+0B.00|J.B. pidió ver a Maxwell. Cuando la secretaria le dio el nombre de J.B., Maxwell aceptó recibirle enseguida. Y, al ver la cara de J.B., dijo:  «¡Pero si es J.B.! ¿Cuándo has venido?».
+0B.01|Robert Maxwell recibió a J.B. con una sonrisa.
+0C.00|J.B. salió de casa de Maxwell.
+0E.00|Robert Maxwell miraba a J.B. con emoción.
+0F.00|«J.B., ¿te ha ido bien? Sigues tan vagabundo como siempre. Hace ya un año que me escribiste. Da señales de vida de vez en cuando».
+0F.01|«Qué rápido pasa el tiempo. Ya hace 10 años que te fuiste de Washington».
+11.00|«¿El hombre al que mataron ante la tumba de Kennedy? No conozco bien el caso, pero ¿has venido a Washington a investigarlo?».
+11.01|«No sabía que la víctima era Walter Edwards. Me has dejado de piedra. Edwards se graduó en la academia de policía de la que yo era consejero».
+11.02|«¿Y avanza algo la investigación?».
+11.05|«¿Qué? ¿¡Que han matado a Henderson!?».
+11.06|«¿Por qué habrán matado a ese hombre?».
+11.09|«Pues no conozco bien ese caso».
+11.13|«Ah, ese caso lo recuerdo muy bien».
+11.14|«Si no me equivoco, entre las víctimas de aquel caso estaba la hermana de Edwards».
+11.15|«Edwards entonces, igual que tú ahora, se plantó en Atlantic City, fuera de su jurisdicción, y buscó desesperadamente al que mató a su hermana».
+11.16|«Creo que a aquel asesino lo cogieron gracias a la colaboración de Edwards. Pero ¿tiene algo que ver ese caso con este?».
+12.00|«Vaya, ¿así que este hombre es la víctima?... ¡Anda! ¿Este no es Walter Edwards? Me sorprende que hayan matado a Edwards».
+13.00|«Tu padre y yo éramos íntimos desde la universidad. Seguimos caminos distintos, pero tu padre era el único amigo en quien confiaba de verdad. Cuando me dijeron que había muerto de servicio, fue lo más duro que me ha pasado...».
+13.01|«Pero ahora, hablando contigo después de tanto tiempo, me parece estar viendo a Billy de joven. J.B., hablas cada vez más como tu padre».
+13.02|«J.B., ¿sigues soltero? Ya va siendo hora de que sientes la cabeza, ¿no?».
+13.03|«Cuando murió tu padre, juré ante su tumba que haría de ti un hombre hecho y derecho. Por eso te animé a estudiar en una universidad de Washington, donde vivo yo. Aunque entonces eras un chico difícil. Cada vez que te veía, acababa echándote un sermón».
+13.04|«Pero para mí, que no tengo hijos, es un buen recuerdo. Quizá pensaba, por mi cuenta, que tú me sucederías. Pero al final eras el hijo de Billy. Decidiste tu camino tú solo, sin más».
+13.05|«J.B., ahora que eres detective, ¿entiendes un poco más lo que pensaba tu difunto padre?».
+13.06|«No pasa nada... No hace falta que contestes. No quiero que me digas que ya entiendes lo que sentía tu padre. Solo quería decirte, J.B., que a veces, al dejar pasar un poco la vida, sale otra respuesta».
+13.07|«J.B., seguro que ahora eres un hombre duro y curtido. Pero, si algún día tienes un problema, a mí cuéntamelo todo».
+13.08|«Que sigo siendo como un padre para ti no ha cambiado ni cambiará».  Robert Maxwell miró fijamente a J.B. con cariño.
+13.09|«¿Qué tal? ¿Va bien la investigación?».
+13.10|«J.B., en el oficio de detective a veces uno se topa con situaciones inesperadas».
+13.11|«Tu padre también chocó contra muchos muros y lo pasó mal. Pero el que supera esos muros es un detective de verdad. Tú podrás, seguro».
+13.12|«He venido corriendo en cuanto he oído que han matado a Henderson. J.B., el caso se está poniendo muy feo».
+13.13|«Además, he preguntado a varios contactos del FBI y, al parecer, el caso que lleva un agente llamado Max Bresman es una red criminal que usa los beneficios del tráfico de droga».
+08.00|Allí estaba Robert Maxwell.
+35.00|Dicho esto, Robert Maxwell salió del bar.
+1E.00|«Recuerdo que Edwards se entregaba a todo, para bien y para mal. Era muy apasionado, pero a veces parecía autoritario. Era serio hasta la torpeza».
+1E.04|«La mujer de Edwards... Ah, ya me acuerdo. Habrá envejecido. La primera vez que la vi era una recién casada».
+1E.08|«¿Así que acusan a su hijo? ¿El hijo odiaba a Edwards? Si es así, ese joven simplemente está muy equivocado. Todos los hijos se equivocan alguna vez».
+1E.12|«No, no lo conozco».
+1E.16|«¿Un estudiante que quiere ser congresista? A Washington llegan sin parar los futuros congresistas. Y, mientras se curten en la dura política, sueñan con el Capitolio blanco».
+1E.20|«¿Norma? Ah, me acuerdo. ¿La mejor amiga de Jacqueline? Una vez viniste a pedirme el coche para llevarlas a una fiesta. Todavía me acuerdo de la cara que ponías, ja, ja, ja».
+1E.24|«Schultz... Hay opiniones para todos los gustos sobre sus negocios, pero creo que su forma de hacer también es una cara de los negocios en América. He hablado con él, aunque solo una vez».  Maxwell le dio el teléfono de la oficina de Schultz.
+1E.28|«¿Un agente del FBI?... ¿El FBI también está metido en este caso? Bien, buscaré información del caso entre mis contactos».
+1E.32|«¿Alguien de Oriente Medio? Sus movimientos siempre son un quebradero de cabeza para América».
+1E.36|«No, no conozco a esa mujer».
+1E.40|«Es un lobbista de tercera. En Washington hay más de 5.000 personas que se llaman lobbistas. Algunos son como gorrones que malviven vendiendo información».
+1E.44|«No lo conozco».
+1E.48|«No lo conozco».
+1E.52|«¿Quién es?».
+1E.56|«Jacqueline... Claro que me acuerdo. Era una chica de buen corazón».
+1F.00|«Cuando pasó eso, yo estaba en Londres. ¿Qué? ¿Que si no di una fiesta? Ah, eso fue el día antes».
+1F.03|«Cuando pasó eso, yo estaba en este despacho».
+1F.06|«No he ido a Union Station».
+1F.09|«Los lobbistas como él son, en cierto modo, un mal necesario en Washington. Bueno, si investigas sus amistades, seguro que acabas en sitios inesperados».
+1F.12|«Sí, gracias a Dios, mi mujer está bien. Cuando sepa que te he visto, le dará rabia no haber estado. Siempre habla de ti».
+1F.15|«Desde que dejé la política vivo tranquilo. Washington es el sitio ideal para que viva un viejo».
+1F.18|«¿Una llamada? No, no recuerdo haberte llamado».
+1F.21|«La droga... La cocaína sigue entrando a raudales desde Sudamérica. Dicen que de contrabando entran más de 150 toneladas al año. Y esa droga carcome el cuerpo y el alma de los americanos. El contrabando es la guerra de la cocaína a la que se enfrenta América».
+1F.24|«Vietnam... Una época dolorosa de la historia de América».
+1F.27|«El terrorismo no tiene perdón».
+1F.30|«Por cierto, J.B., tu padre también era un tirador excelente».
+1F.33|«Ese hombre quiere entrar en política y dicen que está repartiendo mucho dinero entre los poderosos de Washington. Dudo que en Washington se pueda triunfar solo a base de dinero».
+25.00|«Una foto de Vietnam...».
+25.02|«Pero si son George Henderson y Alfred Schultz... No sabía que Henderson conociera a Schultz».
+25.04|«No sabría decirte nada».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Ahora estoy solo».
+26.01|J.B. pensó que no hacía falta registrar aquel sitio.

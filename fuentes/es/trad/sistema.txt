@@ -1,0 +1,14 @@
+# Mensajes del sistema del programa (22FEh, por la rutina de texto nueva). n|castellano
+1|Inserte el disco 1 en la unidad A.
+2|Inserte el disco 2 en la unidad A.
+3|Inserte el disco 3 en la unidad A.
+4|Inserte el disco en el que guardar o del que cargar la partida.
+5|Disco equivocado. Inserte el disco correcto.
+6|Error al acceder al disco.
+7|El disco está protegido contra escritura.
+8|Error de suma de control en los datos.
+9|No se puede cargar: el modo de deducción es distinto.
+10|Partida cargada.
+11|Partida guardada.
+12|Te moverás por el mapa.
+13|Te moverás por la lista de lugares.

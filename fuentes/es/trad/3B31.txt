@@ -1,0 +1,10 @@
+0B.00|J.B. fue al piso de Murady.
+0B.03|J.B. fue a la habitación de Murady, pero la puerta estaba cerrada con llave y nadie contestó.
+0B.04|J.B. llamó varias veces a la puerta de Murady, pero nadie contestó. Y la puerta, claro, estaba cerrada con llave.
+0C.00|J.B. salió del piso de Murady.
+21.00|J.B. registró la habitación de Murady, pero no encontró nada que pudiera ser una pista del caso.
+21.02|J.B. registró uno a uno los cajones de la mesa del rincón. En el último cajón encontró algo envuelto en un trapo negro.
+21.03|¡Era una pistola!
+21.04|J.B. registró la habitación, pero ya no encontró nada más.
+22.00|Al registrar la habitación de Murady, a J.B. le extrañó algo. Alguien había registrado aquella habitación... J.B. intuyó que otra persona había estado allí antes que él y la había registrado.
+26.00|J.B. decidió registrar la habitación.

@@ -1,0 +1,200 @@
+# Etiquetas de menú y listas (programa 66ABh). índice|castellano. Vacías: se dejan vacías.
+0|Salir a investigar
+1|Ir al bar
+2|Telefonear
+4|Descansar
+5|Seguir la pesquisa
+6|Deducir culpable
+7|Pedir una copa
+8|Volver al cuarto
+10|Moverse
+11|Salir
+12|Marcharse de aquí
+13|Observarle
+14|Saludar
+15|Escuchar
+16|Preguntar del caso
+17|Enseñar una foto
+18|Escucharle
+19|Escuchar a John
+20|Escuchar a Nelson
+21|Escuchar a Ron
+22|Hablar del caso
+23|Ver las relaciones
+24|Pedir seguimiento
+25|Pedir que averigüe
+26|Datos del caso
+27|Datos: implicados
+28|Datos: pruebas
+29|Sobre implicados
+30|Sobre los datos
+31|Llamar a otro
+32|Buscar pruebas
+33|Examinar algo
+35|Llamar a alguien
+36|Sobre las pruebas
+37|Registrar dentro
+38|Seguir registrando
+39|Apretarle
+40|Mostrar una prueba
+41|Llegar a la verdad
+42|¿Por qué mataste?
+43|¿Qué pretendías?
+44|¿Y la verdad?
+45|Escuchar a Norma
+46|Cargar partida
+47|Guardar partida
+48|Valorar pesquisa
+49|Ver el seguimiento
+50|Ver lo averiguado
+51|Modo de movimiento
+52| Arlington 
+53| El Mall 
+54| Georgetown 
+55|Hotel de J.B.
+56|Tumba de J.F. Kennedy
+57|Soldado Desconocido
+58|Monumento a Lincoln
+59|West Potomac Park
+60|Sede del F.B.I.
+61|Ante la Casa Blanca
+62|Ante el Capitolio
+63|Union Station
+64|Univ. de Georgetown
+65|Hospital Metropolitan
+66|D.C. Taxi
+67|Puesto de policía
+68|Stardust
+69|Tienda de Arlington
+70|Oficina de Henderson
+71|Barbería Roosevelt
+72|Hotel Watergate
+73|Bufete de Woolrich
+74|Washington Press
+75|Oficina de Schultz
+76|Camelot Alley
+77|Oficinas del Congreso
+78|Eagle Champion
+79|Casa de Maxwell
+80|Puerto deportivo
+81|Mercado de pescado
+82|Miss Monroe
+83|Mohler's Store
+84|A.T. Adams
+85|Piso de Florence
+86|Casa de John y Norma
+87|Piso de Murady
+88|Casa de Gloria
+89|Piso de Frederick
+90|Hotel de J.B.
+91|Policía de Liberty Town
+92|Walter Edwards
+93|Dolly Edwards
+94|Frederick Edwards
+95|Jay Edwards
+96|Gloria Forrest
+97|Daryl Wilcox
+98|Jessica Elliott
+99|Lindy Leafield
+100|Dave Ryan
+101|Nelson Melville
+102|John Hamilton
+103|Norma Bradley
+104|Alfred Schultz
+105|Max Bresman
+106|Ron Kramer
+107|Douglas Adams
+108|Oliver Ritz
+109|M. Murady
+110|Florence Young
+111|George Henderson
+112|Brian Woolrich
+113|Robert Maxwell
+114|Ginny Brock
+115|Richard Brenner
+116|Alan Heywood
+117|Mickey Wenders
+118|Rachel Elliott
+119|Graham Young
+120|Jack Johnson
+121|Ruth Schmidt
+122|Maria Ferraro
+123|Donald Mohler
+124|Betty Mohler
+125|Jacqueline Anthony
+126|Richard Leslie
+130|Thomas Taylor
+131|Catherine White
+132|Foto del jefe
+133|Foto de la guerra
+134|Foto de la cita
+135|Colt Mark IV 70
+136|Colt Mark IV 80
+137|Retrato tentador
+138|Revista de catálogo
+139|Jeringuilla
+140|Acta del juicio
+141|Agenda
+142|Mechero
+143|Llave
+144|Droga
+145|Documentos secretos
+146|Billete roto de 1$
+147|Dolly Edwards
+148|Frederick Edwards
+149|Gloria Forrest
+150|Daryl Wilcox
+151|Norma Bradley
+152|Alfred Schultz
+153|Max Bresman
+154|M. Murady
+155|Florence Young
+156|George Henderson
+157|Graham Young
+158|Jack Johnson
+159|Donald Mohler
+160|Asesinato de Edwards
+161|Asesinato de Henderson
+162|Asesinato de Nelson
+163|Hallazgo del cuerpo
+164|Lo que presenció
+165|Coartada (Edwards)
+166|Coartada (Henderson)
+167|Coartada (Nelson)
+168|Arresto de Frederick
+169|Marcha del caso
+170|La pesquisa secreta
+171|Papeles perdidos
+172|Amistades del jefe
+173|Amistades de Henderson
+174|Amistades de Schultz
+175|Su matrimonio
+176|Su vida de estudiante
+177|Su familia
+178|Su trabajo
+179|La llamada
+180|Su fortuna
+181|El juicio
+182|Su pareja
+183|Su padre
+184|La foto
+185|El tráfico de droga
+186|El peluche
+187|La guerra de Vietnam
+188|El plan terrorista
+189|La pistola
+190|El casino
+191|El presidente
+192|Su patria
+193|Crimen Atlantic City
+195|Relaciones de Edwards
+196|Relaciones de Henderson
+197|¿Qué sabes?
+198|¿Quién te mandó?
+199|¿A quién encubres?
+200|S-RAM
+201|DISCO
+202|Fichero 1
+203|Fichero 2
+204|Fichero 3
+205|Fichero 4

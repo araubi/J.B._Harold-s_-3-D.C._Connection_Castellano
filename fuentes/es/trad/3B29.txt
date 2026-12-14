@@ -1,0 +1,10 @@
+0B.00|J.B. llegó al piso de Florence Young, que trabaja en el "Miss Monroe".
+0B.01|J.B. recorrió una estrecha calle empedrada y se detuvo ante el edificio de Florence Young.
+0B.03|J.B. llamó a la puerta de su piso, pero no contestó nadie.
+0C.00|J.B. salió del piso de Florence.
+21.00|J.B. registró su habitación, pero no parecía haber nada relacionado con el caso.
+21.02|J.B. registró una pequeña cómoda con cajones junto a la cama. Allí encontró algo curioso: un cartucho de papel con 10 dólares en monedas de 25 centavos, de los que se usan en los casinos.
+21.03|J.B. abrió el cartucho de monedas. De dentro cayó un polvo blanco. J.B. supo enseguida que aquel polvo blanco era droga.
+21.04|J.B. registró la habitación, pero ya no encontró nada más.
+22.00|J.B. abrió el armario de Florence. Había muchos vestidos llamativos, pero todos eran baratos.
+26.00|J.B. decidió registrar la habitación.

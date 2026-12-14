@@ -1,0 +1,60 @@
+0B.00|«Bienvenido».  Ante J.B. apareció un hombre de cara extraña.
+0B.01|«Vaya, es usted, jefe...».  Ante J.B. apareció Oliver Ritz.
+0C.00|J.B. salió de Arlington Shop.
+0E.00|El hombre parecía algo nervioso y miraba a J.B. de arriba abajo.
+0F.00|J.B. le enseñó la placa y le dijo que quería hacerle unas preguntas. Al momento, el hombre contestó con una voz chillona:  «Vaya, jefe, ya me parecía a mí que no era usted cualquiera... Así que es detective. Pase, pase al fondo sin cumplidos. Soy Oliver Ritz».
+10.00|J.B. decidió escuchar a Oliver Ritz.
+11.00|«¿El hombre que mataron ante la tumba de Kennedy? Sí, claro que lo sé».
+11.01|«¿Qué? ¿Que el jefe conocía al muerto?... Ya veo... Por eso anda buscando pistas del caso».
+11.02|«Yo no tengo nada que ver con el caso. De verdad. Aunque no lo parezca, lo único que tengo es la honradez».
+11.05|«Me he enterado. Dicen que han vuelto a matar a alguien ante la tumba de Kennedy. Parece que allí ronde el fantasma de Kennedy».
+11.09|«Jefe... ¿por qué mataron a Nelson?».
+11.13|«¿Qué? ¿Algo de hace 15 años? Jefe, ¿cómo voy a saber yo algo tan antiguo?».
+12.00|«Vaya, ¿así que este es el muerto? Jefe, déjeme verlo mejor... No, es que me parece haberlo visto en algún sitio. O a lo mejor me equivoco... Me suena de algo».
+13.00|«Jefe, ¿por qué ha entrado en esta tienda? No, no, es libre de entrar. A lo mejor le ha dado por entrar, sin más... ¿Qué? ¿Que le ha hablado de mí ese Nelson?».  El hombre se quedó mirando fijamente a J.B.
+13.01|«Pero qué bocazas el Nelson, hablarle de mí a un desconocido. ¿Qué? ¿Que yo sé algo del caso? ¡Qué va! No sé nada...».
+13.02|«La verdad... se lo cuento porque me fío de usted, pero que quede entre nosotros, ¿eh?... Lo vi. Aquella noche vi la espalda de un hombre que huía de delante de la tumba de Kennedy. Eso es lo que le conté al Nelson».
+13.03|«¿Qué? ¿Que si fui yo el del chivatazo al puesto de policía? No, de verdad, lo juro por Dios, no fui yo. Tenía tanto miedo que después ni me bajé del coche. Ni siquiera vi el cadáver».
+13.04|«Se lo he contado porque el Nelson me dijo que usted era de fiar. Por favor, guárdeselo para usted. Yo no tengo nada que ver con el caso».
+13.05|«Jefe, por favor, pille al que mató al Nelson».
+13.06|«Jefe, por fin el Nelson descansa en paz».
+1E.00|«Lo leí en el periódico: a ese hombre lo mató su hijo, ¿no?».
+1E.04|«No, no conozco a esa persona».
+1E.08|«Lo vi en el periódico. Dicen que ese es el asesino. ¿Qué? ¿Que no...? ¿En serio?».
+1E.12|«No lo conozco».
+1E.16|«No lo conozco».
+1E.20|«Somos colegas de toda la vida. De copas, digamos. Ese, en cuanto hay alcohol, no tiene fondo. ¡La de veces que he tenido que cuidar de él borracho! Con ese corpachón, cargar con el Nelson cuando se emborracha es una paliza».
+1E.22|«Jefe, ¿es verdad que ese le está ayudando en su trabajo?».
+1E.23|«Que hayan matado al Nelson...».
+1E.24|«A Norma la conozco. Es de un bar al que voy mucho. Para ser de un local así es un poco estirada, pero eso es lo que gusta, ¿no? He oído que hay estudiantes de por allí que van al local solo por ella».
+1E.28|«No lo conozco».
+1E.32|«¿Quién es?».
+1E.36|«No conozco a ese hombre».
+1E.40|«Sí, la conozco. La del bar, ¿no? Con los guapos se vuelve loca y les da trato de rey. Y encima se enamora enseguida, y dicen que siempre la engañan y acaba llorando».
+1E.44|«Pues no lo conozco».
+1E.48|«¿El padre de Florence? Ah, ese viejo borracho. Una vez, estando yo de copas en el local, le vi en la puerta sacándole dinero a su hija. Con un padre así, esa no dejará nunca la noche».
+1E.52|«Ese hombre es de cuidado. Cuando se ríe, es para disimular. No se fíe de sus carcajadas».
+1E.56|«No lo conozco».
+1E.60|«¿Qué? ¿Conoce usted al señor Kramer? Al Nelson y a mí nos ha echado muchas manos. Es un hombre seco, pero en el fondo se preocupa por la gente».
+1F.00|«Aquel día estábamos reformando la tienda. Normalmente cierro a las 6, pero justo aquel día me quedé hasta pasadas las 9».
+1F.03|«Pues aquí, en la tienda, claro».
+1F.06|«¿Por qué me pregunta por mi coartada cuando mataron al Nelson? El Nelson era colega mío».
+1F.09|«Me da vergüenza contarlo, pero aquella noche mi mujer, que vino a ayudar con la reforma, cogió una llamada de una mujer para mí. Luego tuvimos una bronca de las gordas, mi mujer se fue furiosa, y yo estaba que echaba humo. Así que me puse a correr con el coche por dentro del cementerio».
+1F.10|«Fue entonces. Oí un disparo por la zona de la tumba de Kennedy. Así que acerqué el coche. Del coche no me bajé, claro, que tenía miedo, pero vi que había alguien tirado delante de la tumba».
+1F.11|«Después vi que alguien salía corriendo de delante de la tumba. Sí, era un hombre, seguro. Estaba oscuro y no le vi la cara, pero seguro que ese era el asesino».
+1F.12|«Con lo que gano yo comen una mujer vieja y gruñona y tres críos que no valen para nada».
+1F.15|«Abrí la tienda hace 2 años. La puse aquí pensando en los turistas de Arlington y en los que vienen a visitar las tumbas, pero una floristería da muy poco».
+1F.18|«No, yo no le he llamado, jefe».
+1F.21|«El hermano de mi mujer también volvió de Vietnam, y con heridas muy graves. Esa guerra ha dejado cicatrices tremendas por todas partes».
+1F.24|«Yo no tengo eso».
+25.00|«Una foto de Vietnam».
+25.02|«Pues no sé nada».
+25.04|«Ay, jefe, guarde esas cosas tan peligrosas».
+25.08|«No tengo ni idea».
+25.12|«¿Esto no lo ha usado un drogadicto? Dicen que últimamente en D.C. se trafica con droga por todas partes».
+25.14|«No tengo ni idea».
+25.22|«Jefe, ¿esto no es cocaína? ¿De dónde ha sacado...? Ahora que lo pienso, he oído rumores de que en el "Miss Monroe" se trafica con droga...».
+25.24|«No tengo ni idea».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Estoy solo».
+26.01|«Jefe, ¿tiene orden de registro? Si no la tiene, me niego».

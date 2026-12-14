@@ -1,0 +1,112 @@
+0B.00|J.B. pidió en la recepción del FBI ver a alguien con quien hablar del caso del jefe Edwards. Tras hacerle esperar un buen rato en la entrada del edificio, apareció un hombre ante J.B.
+0B.01|«Así que eras tú».  Ante J.B. apareció Max Bresman.
+0C.00|J.B. se despidió de Max Bresman.
+0D.00|J.B. se despidió de Max Bresman.
+0E.00|El hombre que tenía delante era fornido, como cabía esperar de un agente del FBI. Miraba fijamente a J.B. con ojos fríos.
+0E.01|Max Bresman miraba fijamente a J.B. con ojos penetrantes.
+0F.00|J.B. le enseñó la placa al agente del FBI y se presentó. «El detective Harold, de la policía de Liberty Town... Soy Max Bresman. Soy quien le encargó la investigación secreta al jefe Edwards».
+11.00|«Este caso ha sido algo muy lamentable. Por culpa de él, nuestra investigación ha sufrido un contratiempo».
+11.01|«La investigación sobre el jefe Edwards hay que dejársela a la policía de Washington. No hace ninguna falta que venga usted desde Liberty Town a trabajar a Washington».
+11.02|«Termine cuanto antes y vuélvase».
+11.05|«Parece que han matado a George Henderson. Y dicen que usted estaba allí...».
+11.06|«Con tanto dar vueltas por el caso, mire lo que ha pasado. ¡No nos estorbe más!».
+11.09|«¿El taxista al que mataron en Union Station? ¿El negro al que usted le pidió que siguiera a alguien?».
+11.10|«Esto ha pasado porque usted investiga por su cuenta».
+11.13|«¿Por qué investiga usted eso?».
+12.00|«Una foto de Walter Edwards. ¿Piensa buscar testigos con ella? Qué investigación tan concienzuda».
+13.00|«Harold, ¿verdad? ¿Qué sabe usted de la investigación secreta que encargamos? Le dije a la policía de Liberty Town que esto debía llevarse con el máximo secreto».
+13.01|«Ya veo... A su nivel, no le han contado nada. Me quedo tranquilo. Temíamos que este caso echara a perder la investigación secreta. En cualquier caso, deje la investigación del caso a la policía de Washington. Esto no es asunto suyo».
+13.02|«No nos dé más trabajo. Vuélvase a Liberty Town cuanto antes».
+13.03|«Harold, en el FBI estamos siempre en primera línea contra el crimen. Quizá a un detective que trabaja tranquilamente en un pueblo le cueste entenderlo, pero investigar sobre el terreno es muy duro».
+13.04|«Sobre todo aquí, en D.C. Al ser la capital de América, pueden darse crímenes muy especiales. Por eso, quien investiga necesita estar preparado para crímenes más complejos de lo que piensa alguien como usted. Para eso estamos los del FBI. En cualquier caso, déjenos el caso y vuélvase».
+13.05|«Harold, qué hombre tan pesado. Vuélvase cuanto antes a Liberty Town. No tengo tiempo para hablar con usted».
+13.06|«Parece que no para de moverse de un lado a otro. No me ha hecho caso y está empeñado en seguir investigando. Qué hombre tan difícil».
+13.07|«Harold, ¿sabe cuántos policías antidroga han matado en los últimos 6 años en Medellín, una ciudad de Sudamérica? Más de 200, de largo. Y solo en Medellín, el año pasado, las víctimas de asesinatos relacionados con la droga llegaron a 3.000».
+13.08|«Harold, desde esa ciudad sudamericana el polvo blanco llega con el viento del sur y cae sobre toda América. Y va carcomiendo el cuerpo y el alma de los americanos. Para América es como una "guerra" en la que lleva las de perder».
+13.09|«Harold... no...».
+13.12|«Harold, le he hecho trabajar mucho. Ahora, a mi manera, se lo agradezco».
+13.13|«Me espera otro trabajo. Quizá algún día volvamos a encontrarnos en una investigación. Hasta entonces, suerte a los dos».
+3B.00|J.B. decidió apretar a Max Bresman para que le contara la verdad.
+3B.01|«...».  Bresman no dijo nada.
+35.00|Dicho esto, Max Bresman desapareció de la vista de J.B.
+1E.00|«Colaboró mucho con nuestro trabajo. Hemos perdido a un gran hombre».
+1E.04|«Nunca he visto a la mujer del jefe Edwards».
+1E.08|«Qué lío ha armado ese muchacho. Por su culpa, nuestros planes se han ido al traste».
+1E.12|«¿Qué tiene que ver esa mujer con el caso?».
+1E.16|«No tengo nada que contarle de ese hombre».
+1E.20|«No conozco a esa mujer».
+1E.24|«Alfred Schultz... Un hombre muy astuto. En el FBI todos queremos destapar algún día sus fechorías».
+1E.28|«¿El agente del puesto de policía?... Para nosotros, son de envidiar. Trabajar disfrutando de la siesta... Me quito el sombrero».
+1E.32|«¿Cómo sabe usted lo de Murady...?».  Max Bresman soltó una exclamación de sorpresa.
+1E.36|«¿Una mujer de bar? No me interesa».
+1E.40|«¿Qué pasa con ese hombre?».
+1E.44|«¿El abogado de Frederick Edwards? Sí, pidió verme, pero me negué».
+1E.48|«No conozco a ese hombre».
+1E.52|«No lo conozco».
+1E.56|«¿También ha ido a Mohler's Store?».
+1E.60|«¿Conoce a esa mujer? Escuche: un policía no debe tratar con esa gente de la prensa».
+1F.00|«¿Por qué me pregunta eso?».
+1F.01|«Es cierto que el día del crimen me vi con el señor Edwards, pero fue para hablar de trabajo. Yo creía que después había vuelto a Liberty Town. No le volví a ver».
+1F.03|«No estoy obligado a contarle eso».
+1F.04|«¿Por qué me pregunta eso?».
+1F.05|«¡No tengo por qué contestarle a eso!».
+1F.06|«¿De qué habla? No tengo nada que ver con ese caso».
+1F.09|«En el asesinato de Walter Edwards, el FBI también colabora con la policía de Washington. Así que la policía de Liberty Town no tiene de qué preocuparse».
+1F.12|«Ya se lo dije: si se lo cuento, habrá más problemas. Es mejor para usted no saberlo».
+1F.13|«No pienso contarle eso».
+1F.15|«¿Dónde están los documentos secretos que llevaba el jefe Edwards? ¿Para qué quiere saberlo? No pienso hablarle de eso».
+1F.16|«No es asunto suyo. Eso hay que dejárselo al FBI».
+1F.18|«¿Una charla? Los agentes del FBI también tenemos familia. Aunque no lo parezca, para mí la familia es lo primero».
+1F.21|«Nuestro trabajo es proteger a los ciudadanos de América y evitar los crímenes antes de que ocurran».
+1F.24|«Yo no le he llamado por teléfono».
+1F.27|«La droga... Siempre que avanzamos en una investigación, acabamos chocando con ese maldito asunto».
+1F.30|«La guerra de Vietnam fue para América una experiencia valiosa y terrible».
+1F.33|«El terrorismo no tiene perdón, sean cuales sean las circunstancias. Nuestro deber es impedirlo».
+1F.36|«Los agentes del FBI luchamos siempre contra el peligro. Por supuesto, yo nunca me separo de mi pistola».
+25.00|«¿Y eso qué?».
+25.02|«Vaya... George Henderson y Alfred Schultz... Así que ese hombre...».  Max Bresman se quedó mirando la foto mientras murmuraba.
+25.03|«¿Qué sabe usted de la relación entre estos dos?».
+25.04|«¿Dónde ha encontrado esta pistola?».
+25.08|«¿Y esto qué?».
+25.12|«¿Lo tiraría un drogadicto?... Entre los negros que viven en el centro, al norte de Union Station, hay muchos drogadictos».
+25.14|«¿Y eso qué?».
+25.16|«¿Y eso qué?».
+25.18|«No es mío».
+25.22|«Esto es...».
+25.24|«Eso es...».  Bresman intentó arrebatarle los documentos a J.B.
+25.26|«¿Y eso qué?».
+25.27|«¿Dónde ha encontrado eso?».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«El responsable de esta investigación soy yo. ¿No había venido a verme a mí?».
+28.00|«No pienso contarle nada».
+28.01|«...».
+28.02|«...».
+28.03|«¿Qué está diciendo?».
+28.04|«...».
+28.05|«...».
+28.06|«Ya está bien».
+28.07|«...».
+28.08|«...».
+29.00|«¿Cree que esto tiene que ver con el caso?».
+29.03|«Henderson estaba compinchado con Schultz».
+29.06|«No tiene nada que ver con el caso».
+29.09|«Esa es la pistola que mató a Nelson Melville».
+29.12|«Eso no tiene nada que ver con el caso».
+29.15|«Es el peluche que Gloria Forrest le pasaba a Murady».
+29.18|«¿Y eso qué?».
+29.24|«Henderson...».
+29.27|«¿Y eso qué?».
+29.33|«Parece que Schultz sabía que esa droga se traficaba en su casino».
+29.36|«Estábamos buscando esos documentos. Devuélvamelos».
+29.37|«Murady iba detrás de eso...».
+29.39|«Es la contraseña que se usa en el tráfico de droga».
+2A.00|«No puedo hablar de secretos de la investigación...».
+2A.01|«Harold, nos pusimos a investigar porque obtuvimos información sobre los rumores de tráfico de droga en el hotel de Alfred Schultz».
+2A.02|«Pero, siguiendo ese tráfico, también nos llegó información de un plan terrorista que se financiaba con él. Nuestro objetivo era desmantelar esa organización terrorista».
+2A.03|«Harold, la verdad es que, si le encargamos la investigación a Walter Edwards en secreto, fue porque tenía una relación personal muy estrecha con algunos de los que aparecieron en nuestra investigación».
+2A.04|«George Henderson y Gloria Forrest, que aparecieron en nuestra investigación; Florence Young, que transportaba la droga, y Alfred Schultz... Hicimos venir a Walter Edwards a Washington y seguíamos también sus movimientos».
+2A.05|«Pero ocurrió un imprevisto y mataron a Walter Edwards. Creí que la investigación se atascaría ahí, pero gracias a que usted ha recorrido D.C. de punta a punta, descubrimos los movimientos de Murady y los suyos, y la investigación avanzó bastante. Ja, ja, ja».
+2A.06|«Harold, a Henderson lo mató Murady. Tiene un instinto de guerrero extraordinario. En fin, con la detención de Murady, el FBI se retira de este caso».¶
+2A.07|Mientras miraba la cara de Bresman, que seguía hablando delante de él, J.B. sintió que le subía desde lo más hondo una rabia indescriptible. Este hombre fue quien le disparó a Henderson... J.B. apretó el puño.
+2A.08|«¡Uf!...».  J.B. le dio a Bresman un puñetazo en el pecho con aquel puño apretado.
+36.00|J.B. se marchó del FBI.

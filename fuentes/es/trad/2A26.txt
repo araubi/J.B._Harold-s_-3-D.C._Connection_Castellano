@@ -1,0 +1,63 @@
+0B.00|«¡Bienvenido!».  Ante J.B. apareció un hombre que parecía el dueño del local.
+0B.01|«Vaya, eres tú».  Mickey Wenders salió del fondo del local.
+0C.00|J.B. salió de "Eagle Champion".
+0E.00|El dueño tenía cara de descarado, pero no parecía mala persona.
+0F.00|J.B. sacó la placa del bolsillo del pecho y se la enseñó.  «Vaya, el detective Harold, de la policía de Liberty Town. ¿Así que tú eres el que viene a salvar al hermano de Jay?... Yo soy Mickey Wenders. A ver de qué pasta estás hecho».
+11.00|«Leí en el periódico que el FBI está metido en lo del padre de Jay. ¿Es verdad? ¿Tú qué crees?».
+11.01|«En ese caso está metido el FBI, seguro. Y detrás anda la CIA. Seguro, y además...».  Wenders lo decía muy convencido, como si contara el argumento de una serie de la tele.
+11.04|«¿Qué tal? ¿Avanza la búsqueda del asesino?».
+11.05|«Vaya, ¿que han matado al sospechoso que seguías?».
+11.06|«¿Ese tenía algo que ver con lo del padre de Jay?».
+11.09|«¿El taxista al que mataron en Union Station? Sí, me he enterado. Ahora que lo dices, antes lo comentaba algún cliente».
+11.10|«¿El taxista que mataron era amigo tuyo?».
+11.13|«¿Qué? ¿Un caso de hace 15 años? Yo no sé nada».
+12.00|«¿Este es el padre de Jay? Sale mucho mejor que en el periódico. Como era jefe de policía, me lo imaginaba con más cara de malo».
+13.00|«Bueno, ya que has venido, prueba nuestra pizza. Si no te gusta, no pagas».  Wenders le puso delante a J.B. una pizza gruesa con un montón de queso. J.B. disfrutó del sabor intenso de la salsa de chile.
+13.01|«¡Me gusta cómo comes! ¡Para ser blanco, tienes agallas! Así seguro que encuentras al que mató al padre de Jay. Ja, ja, ja».
+13.02|«¿Es la primera vez que vienes a D.C.? Vaya, ¿así que de estudiante estuviste en Georgetown? Entonces esta es la ciudad de tus recuerdos de juventud. ¿Qué? ¿Que no es tan bonito? Ja, ja, ja, claro. Esas historias románticas no te pegan nada».
+13.03|«Comparado con cuando estabas tú, D.C. habrá cambiado mucho, ¿eh? ¿Qué? ¿Que sigue habiendo muchos negros y muchos policías? Ja, ja, ja, eso es verdad. Pues di otra cosa: que la Casa Blanca y el Capitolio siguen tan blancos como siempre».
+13.04|«¡Bien hecho! Dicen que Frederick Edwards se ha librado. Buen trabajo».
+13.05|«¿Qué tal? ¿Avanza la investigación? Cuando tengas hambre, cómete la pizza especial de "Eagle Champion" para coger fuerzas. Con el estómago vacío no hay quien tenga ánimo».
+13.06|«Por cierto, lo comentaban unos clientes: dicen que últimamente hay amenazas de bomba por toda la ciudad. Parece que todavía no ha habido grandes daños, pero dicen que el FBI se ha puesto en marcha. Ojalá no sea un gran plan terrorista».
+13.07|«A lo mejor detrás de lo del padre de Jay también hay algo gordo».
+1E.00|«A mí no me preguntes, que no sé nada. Ni le conocía».
+1E.04|«Esa no tiene remedio. Mientras crea que su hijo es el mejor niño del mundo, no entenderá nada de sus hijos».
+1E.08|«Ese también venía por aquí. Cuando estaba comiendo pizza, no parecía capaz de hacer nada malo».
+1E.11|«Me alegro de que ya no sospechen de Frederick».
+1E.12|«Ese es más divertido de lo que parece. Es un buen amigo de Dave».
+1E.16|«No conozco a esa mujer».
+1E.20|«¿Un amigo de Frederick? Pues no, no me acuerdo de nadie con ese nombre».
+1E.24|«¿Qué? ¿Norma? ¿No será la guapa del "Miss Monroe"? Vaya, qué callado te lo tenías. Ya le has echado el ojo... ¿Qué? ¿Que conoces a Norma de toda la vida? ¿En serio?».
+1E.28|«Claro que le conozco. El especulador que se ha forrado con terrenos, ¿no? Ahora que lo dices, el periódico decía que había llegado a D.C. desde Nueva York. Todos son iguales: después del dinero, quieren poder. ¿Ese también irá a por un escaño?».
+1E.32|«No le conozco».
+1E.36|«¿Murady? Eso suena a nombre de Oriente Medio. Últimamente se está metiendo en D.C. gente de todos los países».
+1E.40|«¿También has visto a Florence? La chica es buena gente, pero es de las que se van con cualquiera. Bueno, es la mujer perfecta para trabajar en un sitio así. Tú también lo habrás pensado al verla, ¿no?».
+1E.44|«No le conozco».
+1E.48|«No le conozco».
+1E.52|«¿Qué? ¿El dueño del "Miss Monroe"? ¿Cuál será? Cuando voy a ese local solo miro las caras de las chicas. De los hombres ni me acuerdo. Ja, ja, ja».
+1E.56|«No le conozco».
+1E.60|«Es mi sobrino querido».
+1E.64|«Sí, claro que le conozco. El que se ha forrado con terrenos, ¿no?».
+1F.00|«¿La noche del crimen? Claro, estaba aquí trabajando. Este local abre hasta las 10 de la noche».
+1F.03|«Estuve aquí todo el rato».
+1F.09|«La verdad, yo no sé si Frederick es el asesino o no. Bueno, eso lo sabrá el propio Frederick».
+1F.11|«Dicen que encontraste la pistola que hacía falta y que Frederick ya no es sospechoso».
+1F.12|«¡Ejem! Aunque no lo parezca, todavía estoy soltero».
+1F.15|«Abrí este local hace 7 años. Mira las fotos pegadas en el techo. Son todos famosos que han comido aquí pizza. Habrá por lo menos 100. Es mi orgullo. ¿Qué? ¿Te pongo a ti también ahí?».
+1F.18|«¿De qué hablas? Yo no te he llamado».
+1F.21|«Aquella guerra absurda se acabó hace 20 años».
+1F.24|«Yo no tengo pistola».
+25.00|«No sé nada».
+25.04|«¿Qué pasa con esta pistola? No saques cosas peligrosas en el local».
+25.06|«¿Qué pasa? ¿Esta pistola tiene que ver con el caso?».
+25.08|«No tengo ni idea».
+25.12|«Esto seguro que lo ha tirado un drogadicto. Últimamente D.C. se ha vuelto peligrosísimo. Drogas, asesinatos... están a la orden del día».
+25.14|«No sé nada».
+25.22|«¿Esto no es cocaína? ¿Así que detrás de este caso está esto?».
+25.24|«No lo sé».
+25.26|«¿Qué es esto?».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«¡Eh, Dave! Te llama el detective».
+20.03|«¿Querías algo de mí?».
+20.04|«Dave ha salido».
+26.01|«Molestas a los clientes. Ni hablar».

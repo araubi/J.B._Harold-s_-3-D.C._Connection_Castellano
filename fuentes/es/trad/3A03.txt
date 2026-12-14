@@ -1,0 +1,122 @@
+34.00|Ante J.B. apareció un joven. Frederick Edwards, 21 años, hijo mayor del jefe Edwards, estudiante de Derecho en la Universidad de Georgetown y principal sospechoso del asesinato del jefe. Ese era él.
+0B.00|Frederick no quería mirar a J.B. a la cara.
+0B.02|Frederick Edwards no quería mirar a J.B. a la cara.
+0B.04|Frederick tenía una expresión sombría y sus ojos azules estaban vacíos.
+0C.00|J.B. salió del piso de Frederick.
+0E.00|Frederick evitaba la mirada de J.B., que le observaba.
+0F.00|J.B. sacó la placa del bolsillo de la chaqueta y se la enseñó a Frederick Edwards.|«J.B. Harold... Es detective de la policía de Liberty Town», dijo Frederick, mirando fijamente a J.B.
+10.00|J.B. decidió escuchar a Frederick.
+11.00|«"Asesino"... Por fin sé lo que se siente cuando te llaman así».
+11.01|«No quiero hablar de nada...».
+11.02|«Total, nadie va a creerse lo que diga...».
+11.03|«Señor Harold... ¿de verdad cree usted que soy inocente?».  Frederick se quedó mirando fijamente a J.B.
+11.05|«¿Que han matado a un conocido de la tía Gloria?».
+11.06|«No, no tengo ni idea».
+11.09|«¿¡Que han matado al taxista al que le pidió que siguiera a alguien!?».
+11.10|«Señor Harold, ¿a quién estaba siguiendo ese hombre cuando le mataron?».
+11.13|«Yo... no sé nada...».
+11.14|«¿Ese caso tiene algo que ver con lo de mi padre?».
+12.00|«...».  Frederick Edwards se quedó mirando en silencio la foto de su padre que le enseñaba J.B.
+13.00|«Señor Harold. ¿De verdad cree que no fui yo quien mató a mi padre?».
+13.01|«Todos a mi alrededor fingen, de una forma u otra, creer en mi inocencia, pero nadie se atreve a preguntarme directamente si maté a mi padre. A todos les da miedo preguntarlo».  Frederick lo dijo con voz de quien ya no espera nada.
+13.02|«Señor Harold... el padre que usted conoce y el padre que conozco yo son dos personas distintas...».
+13.03|«Cada vez que me veía, mi padre me decía siempre lo mismo... No soy policía porque no me quede más remedio. He elegido como oficio lo que debo hacer como hombre y como persona. Y tú decide pronto tu camino, con firmeza, como yo...».
+13.04|«Pero yo no quería decidir todavía mi camino, ni tenía ganas de elegir... Por eso, cada vez que nos veíamos, acabábamos peleándonos...».
+13.05|«Ya me da igual lo que me pase. Deje usted también de investigar este caso y vuélvase pronto a Liberty Town».
+13.06|«Señor Harold, ¿por qué se hizo usted detective? ¿De verdad el de policía es un oficio digno que defiende la justicia? Ahora mismo, yo no lo creo».
+13.07|«No sirve de nada seguir hablando conmigo».
+13.08|«Señor Harold, usted no puede entender lo que pienso».
+13.09|«Yo...».  Frederick iba a decir algo, pero se calló.
+13.14|«Señor Harold... ¿cómo estará Florence?».
+13.15|Frederick no dijo nada más y bajó la cabeza.¶
+3B.00|J.B. decidió apretar a Frederick Edwards para que le contara la verdad.
+3B.01|«...».  Frederick miró fijamente a J.B. sin decir nada.
+1E.00|«Mi padre siempre ponía cara de saberlo todo sobre mí. Pero en realidad no entendía nada de mí...».
+1E.01|«No quiero seguir hablando de mi padre».
+1E.04|«A mi madre le da miedo verme la cara... Confío en ti... Es lo único que es capaz de decirme cuando me ve».
+1E.05|«Mi madre no cree en mí...».
+1E.08|«Jay todavía es un niño. No entiende nada de lo que pasa de verdad».
+1E.12|«Es amiga de mi madre».
+1E.16|«Ese ya no es amigo mío ni nada».
+1E.20|«¿Quién le ha hablado de ella? Señor Harold, ella no tiene nada que ver con el caso».  Frederick lo dijo con un tono algo duro.
+1E.21|«Jessica se equivoca. A la única que quiero de verdad es a Jessica...».
+1E.24|«No pienso ver a gente así».
+1E.28|«Es amigo de Jay».
+1E.32|«Ya veo, así que es usted amigo de John...».
+1E.36|«¿Usted también la conocía...?».
+1E.40|«No conozco a ese hombre».
+1E.44|«No conozco a esa persona».
+1E.52|«Señor Harold, ya está bien, ¿no? Estoy cansado. Hablemos en otro momento».
+1E.53|«Señor Harold, ¿por qué me pregunta por esa persona?...».
+1E.56|«No conozco a ese hombre».
+1E.59|«¿Por qué le mataron?».
+1E.60|«Es médico del Hospital Metropolitan».
+1E.64|«¿La ha visto usted?».
+1E.68|«No le conozco».
+1E.72|«No conozco a ese hombre».
+1E.76|«No le conozco».
+1E.80|«No tengo ganas de contarle nada a ese hombre».
+1F.00|«No hay nadie que pueda confirmar mi coartada para cuando mataron a mi padre. Mi coartada... no sirve de nada preguntar».
+1F.01|«Yo... aquel día fui con mi padre hasta el Monumento a Lincoln. Y... allí me separé de él...».
+1F.02|«Yo... no fui a Arlington».
+1F.03|«No salí de esta habitación».
+1F.06|«Estaba aquí».
+1F.09|«No tengo nada que contarle».
+1F.12|«De mi familia sabrá usted más que yo».
+1F.15|«No tengo nada que contarle».
+1F.18|«Yo... no le he llamado por teléfono».
+1F.21|«El juicio empieza pronto... Y... me van a convertir en el culpable...».
+1F.22|«He oído que han suspendido el juicio. Supongo que tendré que darle las gracias...».
+1F.24|«Eso no tiene nada que ver con el caso».
+1F.25|«Yo...».  Frederick iba a decir algo, pero se calló.
+1F.27|«A mi padre... lo mataron...».
+1F.30|«No tengo nada que contarle».
+1F.33|«Esa pistola no es mía...».  Las palabras de Frederick se cortaron ahí.
+1F.34|«...».  Por muchas veces que J.B. le preguntó si sabía de dónde había salido la pistola, Frederick no quiso contestar.
+25.00|«No sé nada».
+25.04|«Señor Harold, esto es... ¿Qué? ¿Que esto apareció en casa de un tal Graham Young...?».
+25.06|«¿Qué es esto...?».
+25.08|«No sé nada».
+25.18|«¿Jessica le dijo que me lo devolviera? Eso... ya no lo quiero...».
+25.22|«Eso es...».
+25.24|«No sé nada».
+25.26|«No sé qué es eso».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Ahora estoy solo».
+20.01|J.B. llamó a Jay.
+20.03|Avisado por Jay, apareció Frederick.
+24.00|«¿Qué pasa, señor Harold?».
+26.00|«Registre lo que quiera. Total, los de la policía de Washington ya han puesto patas arriba toda la habitación».
+27.00|J.B. decidió seguir registrando, y Frederick salió de la habitación.
+29.00|«No sé nada».
+29.03|«No sé nada».
+29.06|«No sé nada».
+29.09|«No lo sé».
+29.12|«No lo sé».
+29.15|«No sé nada».
+29.18|«No lo sé».
+29.24|«No lo sé».
+29.27|«Eso me lo regaló Florence...».
+29.28|«Yo, a Florence...».
+29.29|«...».
+29.33|«No sé nada».
+29.36|«Yo...».
+29.39|«No tengo ni idea».
+28.00|«Yo no...».
+28.01|«Yo, con Florence...».
+28.02|«...».
+28.03|«Eso...».
+28.04|«...».
+28.05|«...».
+28.06|«Yo...».
+28.07|«Ella...».
+28.08|«Yo ya...».
+2A.00|«Señor Harold, ¿no creía usted en mi inocencia? ¿Por qué me acorrala? Me peleé con Jessica por culpa de una mujer de bar. Pero eso no tiene nada que ver con el caso».
+2A.01|«Este último año siempre he estado indeciso. Mi futuro, mi padre... y Jessica... Fue entonces cuando conocí a Florence... Era sencilla, natural, y me hacía sentir tranquilo».
+2A.02|«Me dejé mimar por ella y seguí saliendo con ella sin más. Pero poco a poco Florence se me hizo una carga. Empezó a decir que quería casarse conmigo en serio. Pero yo... no la quería de verdad...».
+2A.03|«Señor Harold... todo lo que hay en esta habitación me lo compró Florence. Se desvivió por mí. Pero eso fue convirtiéndose en un peso para mí... No soy capaz de corresponder a lo que siente».
+2A.04|«Le dije a Florence que lo dejáramos. Pero no quiso aceptarlo... Y, cuando supo que mi padre venía a Washington, dijo que le hablaría de lo nuestro para que aprobara la boda. Parece que llamó a Liberty Town».
+2A.05|«Cuando mi padre llegó a Washington, aquel día me echó la bronca. Que qué hacía enredado con una cualquiera... Tuvimos una pelea muy fuerte por eso. Y mi padre dijo que iría a ver a Florence para arreglarlo».
+2A.06|«Aquel día, al separarse de mí, mi padre fue a verse con Florence. Así que... señor Harold, si... si fue Florence quien mató a mi padre... la culpa es mía...».
+2A.07|«La pistola que encontraron en mi habitación... seguro que ella la dejó en mi cuarto... No, eso ya da igual... Señor Harold, me pasaba el día criticando a mi padre, pero en realidad... el que no valía nada era yo...».
+2A.08|«Si Florence ha hecho algo, la culpa no es solo suya. Es mía, por aprovecharme de su amor y dejarme mimar...».¶

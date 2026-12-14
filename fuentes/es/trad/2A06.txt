@@ -1,0 +1,111 @@
+0B.00|J.B. fue a la oficina donde trabaja Daryl Wilcox.
+0B.01|J.B. fue a ver a Daryl Wilcox.
+0C.00|J.B. salió del edificio de oficinas del Congreso.
+0E.00|A Daryl Wilcox no parecía hacerle ninguna gracia la visita de J.B.
+0F.00|J.B. sacó la placa del bolsillo de la chaqueta y se la enseñó. «¿Un detective de Liberty Town...? ¿Y qué quiere de mí?», dijo Daryl con voz fría.
+10.00|J.B. decidió escuchar a Daryl.
+11.00|«No tiene nada que ver conmigo. No tengo nada que contarle».
+11.01|«Yo no sé si Frederick mató de verdad a su padre. Y, si me pregunta por el caso, no tengo nada que contestarle».
+11.02|«¿Por qué viene a preguntarme a mí? Hablando claro, me molesta».
+11.05|«¿Qué? ¡¿Que han matado a George Henderson?!».
+11.07|«Los lobbistas tienen muchos enemigos. Puede que alguien quiera verles muertos».
+11.09|«¿El taxista al que mataron en Union Station? No sé nada».
+11.10|«Por muchas veces que me lo pregunte, lo que no sé, no lo sé».
+11.13|«Yo no sé nada».
+12.00|«Es el padre de Frederick. Le vi solo una vez; era un hombre respetable. ¿Que si le vi el día del crimen? No, no le vi».
+13.00|«¿Por qué ha venido a verme? Yo no tengo nada que ver con este caso».
+13.01|«No tengo nada que contarle. Estoy trabajando y tengo mucho que hacer. Haga el favor de marcharse».
+13.02|«Señor Harold, es cierto que soy amigo de Frederick. Pero no tengo nada que ver con este caso. No vuelva más por aquí, se lo ruego».
+13.03|«Yo, a diferencia de Frederick, llevo una vida universitaria con un objetivo. Mi sueño es llegar a ser político y triunfar aquí, en Washington. Por eso me esfuerzo tanto por ese sueño».
+13.04|«Siempre he actuado pensando en lo que me beneficia. Para mí, la relación con los amigos es parte de eso. Por eso, lo de Frederick me perjudica».
+13.05|«No tengo nada que contarle».
+13.06|«Diga la gente lo que diga de mí, yo tengo mi forma de pensar y de vivir. Así que no me importa lo que opinen los demás».
+13.07|«Señor Harold, ser congresista es muy duro. Pero le aseguro que seré alguien capaz de mover América; no, de mover el mundo».
+13.08|«Superaré cualquier dificultad para ser alguien que mueva el mundo de la política. No pienso llevar una vida como la suya, de detective de pueblo, yendo todo el día de puerta en puerta haciendo preguntas».
+13.09|«No tengo nada que decirle. Señor Harold, márchese, por favor».
+13.14|«Ya se lo he contado todo».
+13.15|«Estoy muy ocupado con el trabajo. No vuelva a venir a verme, por favor».
+3B.00|J.B. decidió apretar a Daryl Wilcox para que le contara la verdad.
+3B.01|«...».  Daryl no dijo nada.
+1E.00|«He oído que el padre de Frederick se esforzó mucho para llegar a jefe de policía. Es lo único que sé».
+1E.04|«Será la madre de Frederick».
+1E.08|«Nos conocemos desde que entramos en la universidad. Es torpe. Tanto que sale perdiendo. ¿Qué? ¿Que a qué fui a su casa? No era nada importante. Solo fui a saludarle, como amigo».
+1E.12|«¿El hermano pequeño de Freddy? Sí, lo conozco, pero nunca he hablado mucho con él».
+1E.16|«Sí, la conozco. Me han dicho que es amiga de la madre de Frederick. Parece que Frederick iba mucho a su casa».
+1E.20|«Ella y yo solo somos amigos. Nada más».
+1E.24|«¿La fotógrafa que va detrás de Frederick? No, no la conozco».
+1E.28|«Es el dueño de un bar de estudiantes. Yo no entiendo a esos estudiantes que se reúnen en un sitio así para armar jaleo».
+1E.32|«Bah, una mujer de la noche».
+1E.36|«Admiro al señor Schultz. Hay quien critica su manera de vivir, pero a mí me parece magnífica».
+1E.40|«¿Max Bresman? Pues no, no lo conozco».
+1E.44|«No conozco a nadie con ese nombre».
+1E.48|«Pues no, no lo conozco».
+1E.52|«¿Qué pasa con esa persona?».
+1E.56|«No lo conozco».
+1E.60|«No lo conozco».
+1E.64|«No lo conozco».
+1E.68|«¿Usted conoce al señor Maxwell?».
+1F.00|«Hace tiempo que olvidé qué hice aquella noche».
+1F.01|«Si fuera sospechoso, aún. Pero con quién estuviera aquella noche, dónde y haciendo qué, no tengo por qué contárselo».
+1F.03|«Estaba aquí, trabajando».
+1F.06|«No lo sé. Ese asunto no va conmigo».
+1F.09|«Fue un golpe. Que digan que tu amigo es un asesino... Sé muy bien que no es capaz de algo así, pero si han aparecido pruebas, no queda más remedio que aceptarlo».
+1F.10|«¿Ah, sí...? Así que Frederick ya no es sospechoso...».
+1F.12|«No pienso perder el tiempo en la vida. No voy a juntarme con los que se pasan el día divirtiéndose porque son estudiantes, ni a llevar una vida universitaria sin sentido. Yo me esfuerzo por mis metas, y punto».
+1F.15|«Mis padres se divorciaron cuando yo iba al instituto. Mi padre es abogado en Oregón y mi madre trabaja en una inmobiliaria en Colorado, donde vive su familia. Me quedé con mi madre. No tengo hermanos».
+1F.18|«Trabajo sin sueldo para un congresista aquí, en el edificio de oficinas del Congreso. Estoy aprendiendo a ser secretario».
+1F.21|«¿Una llamada? Yo no le he llamado por teléfono».
+1F.24|«No sé nada del juicio de Frederick».
+1F.27|«Hasta yo tengo una o dos chicas a las que invitar a un baile».
+1F.28|«Me guste quien me guste, no pienso contárselo».
+1F.30|«La droga... el gran problema de América. Pero quien se mete en la droga es, sencillamente, un débil».
+1F.33|«El terrorismo no tiene perdón. Sea cual sea el motivo, a los terroristas no hay que perdonarlos».
+1F.36|«Yo no tengo ninguna pistola».
+25.00|«¿Una foto de Vietnam? Vietnam, para la gente de mi edad, ya no es más que un hecho histórico».
+25.02|«Pues no, no sé nada».
+25.04|«Yo no sé nada».
+25.06|«¿Y esto qué? Yo no sé nada».
+25.08|«No lo sé».
+25.10|«No sé nada».
+25.12|«No lo sé».
+25.14|«Eso no va conmigo».
+25.16|«No lo sé».
+25.18|«Será de Frederick. Me contó que se lo regaló una mujer de un bar que estaba loca por él».
+25.22|«Yo no sé nada».
+25.24|«No... no sé nada».
+25.26|«¿Pasa algo con esto?».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Ha venido a preguntarme a mí, ¿verdad?».
+26.00|«Esto es el edificio del Congreso. No puede investigar a su antojo».
+28.00|«Yo no sé nada».
+28.01|«No escondo nada».
+28.02|«E-eso es...».
+28.03|«¿De qué me está hablando?».
+28.04|«Nadie me ha pedido nada».
+28.05|«...».
+28.06|«Señor Harold, ¿qué está diciendo?».
+28.07|«¿A quién se supone que encubro?».
+28.08|«...».
+29.00|«¿Y eso qué?».
+29.03|«Eso no va conmigo».
+29.09|«Yo no sé nada».
+29.15|«¿Y esto qué?».
+29.18|«No lo sé, eso no lo conozco».
+29.21|«Eso no va conmigo».
+29.24|«No lo sé».
+29.27|«Eso es de Frederick».
+29.28|«Eso...».
+29.33|«Yo no sé nada».
+29.35|«Henderson, con la droga...».
+29.36|«Yo no sé nada».
+2A.00|«Señor Harold, ya basta. No tengo absolutamente nada que ver con este caso».
+2A.01|«Es verdad que Frederick y yo discutimos por Jessica... Pero fue porque no soportaba que Frederick saliera con otras mujeres aparte de Jessica».
+2A.02|«Señor Harold, soy muy recto. Por eso no podía consentir que Frederick engañara a Jessica. No lo hice, ni mucho menos, para que Jessica tuviera mejor opinión de mí».
+2A.03|«La verdad es que yo...».
+2A.04|«Max Bresman, del FBI, me pidió en secreto que investigara a aquella mujer con la que salía Frederick. Bresman me prometió que, si le ayudaba, me presentaría a gente influyente del Congreso».
+2A.05|«Señor Harold, la mujer que iba detrás de Frederick traficaba con droga. Y parecía tener relación con Gloria Forrest y con George Henderson».
+2A.06|«Frederick no parecía saber nada. Yo no sabía si contárselo o no. Pero, justo después, mataron a su padre».
+2A.07|«Fui a su piso a decírselo, pero Frederick creía que yo le había traicionado por lo de Jessica y no quiso escucharme. No estaba en condiciones de escuchar lo que yo tuviera que decirle».
+2A.08|«Señor Harold, eso es todo lo que sé».¶
+2A.14|«Ya le he contado todo lo que sé».
+2A.15|«No tengo nada más que contarle».

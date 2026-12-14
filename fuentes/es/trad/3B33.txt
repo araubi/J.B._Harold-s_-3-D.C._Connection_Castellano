@@ -1,0 +1,7 @@
+0B.00|J.B. llegó al piso de Frederick Edwards, en Georgetown.
+0B.01|J.B. llegó al piso de Frederick.
+0B.03|J.B. llamó varias veces a la puerta de Frederick. Pero nadie contestó.
+0C.00|J.B. salió del piso de Frederick.
+21.00|J.B. registró la habitación de Frederick. Pero no encontró nada relacionado con el caso.
+22.00|J.B. miró a su alrededor: era una habitación demasiado amplia y lujosa para un estudiante. A J.B. le pareció que todos los muebles y aparatos de la habitación de Frederick eran nuevos y caros.
+26.00|J.B. decidió registrar la habitación.

@@ -1,0 +1,34 @@
+# Fichas de las personas en las pantallas de caras (bloque A01: 5 campos por persona, en letra de menú de 6 puntos)
+# código|nombre|edad|sexo|cargo o lugar de trabajo|dirección   (campo vacío = vacío en el original; máximo 24 letras, sexo 6)
+25|Walter Edwards|46|Hombre|Policía de Liberty Town|Liberty Town
+26|Dolly Edwards|42|Mujer||Liberty Town
+27|Frederick Edwards|21|Hombre||Georgetown
+28|Jay Edwards|17|Hombre||Liberty Town
+29|Gloria Forrest|42|Mujer|Hospital Metropolitan|Georgetown
+2A|Daryl Wilcox|21|Hombre|Oficinas del Congreso|
+2B|Jessica Elliott|20|Mujer|Camelot Alley|
+2C|Lindy Leafield|27|Mujer||
+2D|Dave Ryan|18|Hombre||
+2E|Nelson Melville|35|Hombre|D.C. Taxi|
+2F|John Hamilton|32|Hombre|Stardust|Georgetown
+30|Norma Bradley|30|Mujer|Miss Monroe|Georgetown
+31|Alfred Schultz|42|Hombre|Oficina de Schultz|
+32|Max Bresman|35|Hombre|Sede del F.B.I.|
+33|Ron Kramer|45|Hombre|Puesto de policía|
+34|Douglas Adams|65|Hombre|A.T. Adams|
+35|Oliver Ritz|42|Hombre|Tienda de Arlington|
+36|M. Murady|28|Hombre|Mohler's Store|Georgetown
+37|Florence Young|25|Mujer|Miss Monroe|Georgetown
+38|George Henderson|48|Hombre|Oficina de Henderson|
+39|Brian Woolrich|30|Hombre|Bufete de Woolrich|
+3A|Robert Maxwell|58|Hombre||Calle I
+3B|Ginny Brock|24|Mujer|Oficina de Schultz|
+3C|Richard Brenner|44|Hombre|Hospital Metropolitan|
+3D|Alan Heywood|32|Hombre|Washington Press|
+3E|Mickey Wenders|38|Hombre|Eagle Champion|
+3F|Rachel Elliott|17|Mujer||
+40|Graham Young|65|Hombre|Barbería Roosevelt|Georgetown
+41|Jack Johnson|45|Hombre|Miss Monroe|
+42|Ruth Schmidt|21|Mujer|Oficina de Henderson|
+43|Maria Ferraro|36|Mujer|A.T. Adams|
+44|Donald Mohler|70|Hombre|Mohler's Store|

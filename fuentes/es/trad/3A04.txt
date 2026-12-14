@@ -1,0 +1,92 @@
+0B.00|«¿Quién es?».  Al llamar J.B. a la puerta de Frederick Edwards, apareció un muchacho rubio.
+0B.01|Apareció Jay Edwards.
+0B.02|«Ah, el señor Harold».  Quien salió fue Jay.
+0C.00|J.B. se despidió de Jay y se fue.
+0D.00|J.B. dejó a Jay y se marchó de allí.
+0E.00|La cara del muchacho todavía conservaba rasgos de niño.
+0E.02|Jay miraba fijamente a J.B.
+0F.00|Cuando J.B. iba a presentarse, el muchacho le dijo:|«Tú eres J.B., ¿no? El detective Harold, de Liberty Town. Te conozco. Yo soy Jay, el hermano de Frederick».
+10.00|J.B. decidió escuchar a Jay.
+11.00|«Es como estar viendo la tele. Matan a tu padre y el asesino es tu hermano... Creía que eso solo pasaba en las series».
+11.01|«Señor Harold, del caso el que quiere saber soy yo. ¿Por qué mataron a papá? El periódico decía que el FBI está metido en esto. ¿Es verdad?».
+11.02|«Señor Harold, tú sí crees que Frederick no es el asesino, ¿no? Si de verdad lo crees, coge al que de verdad mató a papá».
+11.04|«Gracias a ti, ya no sospechan de Frederick, pero ¿quién mató a papá?».
+11.05|«¿Qué? ¿¡Que han matado a uno de los sospechosos!? ¿Es verdad?».
+11.06|«Yo no sé nada de ese caso».
+11.09|«¿Un asesinato en Union Station? No sé nada de eso».
+11.10|«Yo no sé nada».
+11.13|«¿Un caso de hace 15 años? ¿Cómo voy a saber yo eso?».
+11.14|«Yo no sé nada».
+12.00|«Es papá... En las fotos siempre sale con cara de mandón».
+13.00|«Desde que detuvieron a Frederick, hasta a mí me acosaban los de las revistas y los periódicos. Fue horrible. Así no hay quien vaya al instituto. Por eso aquí se está un poco mejor que en Liberty Town. Además, aquí tengo un amigo».
+13.01|«Ya lo sé. Quieres ver a Frederick como sea. Voy a llamarle. Eso sí, no te garantizo que tenga ganas de hablar contigo en serio».
+13.02|«Me aburro. Frederick solo está de morros y sin hablar... Ah, por cierto, ayer vino un amigo de Frederick, un tal Daryl Wilcox. Pero Frederick dijo que no quería verle y lo echó».
+13.03|«¡Ah, señor Harold! Si te apetece una buena pizza, ve a un local que se llama "Eagle Champion", en la avenida Pennsylvania. Las pizzas de allí están buenísimas. Lo lleva el tío de un amigo mío».
+13.04|«¿Ves? Te lo he dicho antes, que tengo un amigo aquí en Washington. Se llama Dave Ryan y es mi mejor amigo».
+13.05|«Señor Harold, ¿has ido a probar la pizza del tío de Dave? ¿A que estaba buenísima, como te dije?».
+13.06|«Mamá siempre me dice: tu padre es un gran hombre, tienes que ser como él. Pero Frederick dice que lo último que quiere es ser como papá. Y últimamente me parece que los dos mienten».
+13.07|«Oye, señor Harold. ¿Alguien le guardaba rencor a papá? Dave dice que no hay policía al que nadie le guarde rencor».
+13.08|«Señor Harold, tú también habrás detenido a un montón de culpables. Pero esos culpables también tienen familia y novias. ¿Nunca has pensado que ellos te odian?».
+13.09|«Señor Harold, ¿quién habrá matado a papá? ¿Qué esconde Frederick?».
+13.14|«Señor Harold, me vuelvo a Liberty Town con mamá».
+13.15|«Bueno, todo esto es duro, pero de mayor habrá cosas peores, así que para mí esto también es una buena experiencia... Señor Harold, espero que encuentres pronto al que mató a papá».
+1E.00|«No sirve de nada que me preguntes por papá. Yo no sé nada de él. Más de la mitad de su vida era la policía, un mundo del que yo no sabía nada».
+1E.01|«Por cierto, antes de irse de viaje a Washington, papá entró en mi cuarto, cosa rara, y me dijo: Jay, ¿todo bien? Si tienes algún problema, cuéntaselo a papá. No sé, aquel día papá parecía muy triste».
+1E.04|«A la que más le ha afectado lo de Frederick es a mamá, claro. Pero, con lo preocupada que está, Frederick ni le habla».
+1E.05|«Mamá cree en Frederick, y en papá también, claro».
+1E.08|«Que Frederick mató a papá es una mentira ridícula».
+1E.09|«Al entrar en la universidad, Frederick volvía a casa todas las vacaciones. Pero desde hace un año ya no vuelve».
+1E.12|«Es amiga de mamá. La tía Gloria y mamá son íntimas desde el instituto».
+1E.16|«Un repelente que va de empollón. Ser amigo de alguien así... Frederick está mal de la cabeza. ¿Será que en la universidad cambias hasta de amigos? Dijo que hacía prácticas con un congresista en el "edificio del Congreso" o algo así».
+1E.20|«¿La novia de Frederick? No la conozco. Frederick nunca me habla de su novia. Seguro que no quiere contárselo a su hermano pequeño».
+1E.24|«Ah, la fotógrafa que va detrás de Frederick. También vino aquí».
+1E.28|«Es mi mejor amigo».
+1E.32|«No le conozco».
+1E.36|«No conozco a esa persona».
+1E.40|«No le conozco».
+1E.44|«¿Murady? Qué nombre tan raro».
+1E.48|«No le conozco».
+1E.52|«No le conozco».
+1E.56|«Es el tío de Dave. Presume de saberlo todo sobre Washington».
+1E.60|«¿La hermana de Jessica Elliott? No la conozco».
+1E.64|«No conozco a esa persona».
+1E.68|«No le conozco».
+1E.72|«No le conozco».
+1E.76|«Ah, el abogado de mi hermano. No soporto a la gente de ese tipo. Tiene una energía muy rara».
+1F.00|«Cuando pasó, yo estaba en Liberty Town. ¿Qué? ¿Que si pasó algo raro aquel día? Ahora que lo dices, aquella tarde llamó papá desde el viaje. No lo cogí yo, pero mamá habló mucho rato».
+1F.03|«Estuve aquí todo el rato».
+1F.06|«Estaba aquí».
+1F.09|«Frederick no es el asesino. Hasta yo lo tengo clarísimo».
+1F.10|«Al final, detener a Frederick fue un error de la policía de Washington».
+1F.12|«El instituto no me disgusta, pero con todo esto me he hecho famoso. Tampoco pensaba pasármelo bien en el instituto, pero ahora está claro que es más difícil que antes».
+1F.15|«De mi familia ya sabes bastante».
+1F.18|«Todavía no he pensado en qué trabajaré de mayor. Pero, pase lo que pase, nunca haré el trabajo de papá. Porque ser de la familia de un policía no tiene nada bueno».
+1F.21|«Yo no te he llamado por teléfono».
+1F.24|«El juicio de Frederick todavía no empieza».
+1F.25|«Me alegro de que ya no sospechen de Frederick. Pero aun así, Frederick está muy decaído».
+1F.27|«Ya no soy un niño, me apaño. Sé cómo tratar a las chicas. Soy mucho más maduro de lo que cree mamá».
+1F.30|«Todos los padres son iguales. Se esfuerzan por hacer de padre para que la familia reconozca que son el padre. Papá también era así».
+1F.31|«Señor Harold, ¿cómo era tu padre? ¿Tu padre también era detective?».
+1F.33|«Frederick me dijo que aquella pistola no era suya, seguro. Que alguien la dejó a escondidas en esta habitación».
+1F.34|«Oye, ¿quién dejaría la pistola que encontraron en el cuarto de Frederick? Por mucho que le pregunte, Frederick no contesta nada».
+25.00|«No sé nada».
+25.02|«¿Quién es? No le conozco».
+25.04|«¿Qué es esto? Esta pistola... Oye, ¿no será...?».
+25.06|«¿Qué es esto...?».
+25.08|«¿Y eso qué?».
+25.12|«¿Qué es esto?».
+25.14|«No tengo ni idea».
+25.16|«No es mío».
+25.18|«No lo sé».
+25.22|«¿Eso... es cocaína? Es la primera vez que la veo».
+25.24|«No tengo ni idea».
+25.26|«¿Qué pasa con esto?».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Frederick dice que no quiere ver a nadie».
+20.01|«Voy a llamar a Frederick».
+20.03|«¿Querías algo de mí?».
+20.04|«Frederick dice que no quiere verte».
+24.00|«¿Querías algo?».
+26.00|«Adelante, como quieras».
+26.01|«No registres esto por tu cuenta».
+27.00|J.B. decidió seguir registrando.

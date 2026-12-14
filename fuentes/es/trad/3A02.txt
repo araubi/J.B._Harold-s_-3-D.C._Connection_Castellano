@@ -1,0 +1,126 @@
+0B.00|«Vaya, J.B.... gracias por venir».|Al tocar el timbre, Dolly Edwards abrió la puerta y le hizo pasar a casa.
+0B.01|«J.B., eras tú».  Dolly Edwards salió a recibir a J.B.
+0B.03|«J.B., ¿eres tú?...».
+0C.00|J.B. se despidió de Dolly y salió de casa de Gloria.
+0E.00|La cara de Dolly Edwards, a la que no veía desde el funeral, estaba agotada por el doble golpe de la muerte de su marido y la detención de su hijo.
+0E.02|Dolly miró a J.B. y sonrió con algo de tristeza.
+0F.00|«El comisario Taylor me avisó de que te había mandado a Washington. J.B., de verdad, gracias por venir...».
+10.00|J.B. decidió escuchar a Dolly.
+11.00|«¿Cómo puede pasar algo así? Todavía no me creo que hayan matado a mi marido aquí, en Washington, y encima dicen que Frederick es el asesino...».  A Dolly se le quebró la voz.
+11.01|«Yo creía saber lo peligroso que es el trabajo de policía... Pero nunca pensé que matarían a mi marido...».
+11.02|«J.B., ahora mismo solo puedo contar contigo. Detén cuanto antes al verdadero asesino de mi marido».
+11.03|«¿Qué? ¿Que si se me ocurre algo sobre el caso? No, no tengo ni idea...».
+11.04|«J.B., gracias a ti, ya no sospechan de Frederick. Pero ¿quién será el verdadero asesino de mi marido?».
+11.05|«¿Qué? ¿Que han matado a un conocido de Gloria? ¿Es verdad?».
+11.06|«¿Por qué habrán matado a ese tal Henderson? ¿Tiene algo que ver con lo de mi marido?».
+12.00|«Ya veo... Vas por Washington preguntando con esta foto... Seguro que mi difunto marido también iba así, preguntando de puerta en puerta, como tú ahora...».  Dolly lo dijo con la mirada perdida.
+13.00|«Con lo de Frederick, vine a Washington a toda prisa. Pero, aunque esté en casa de mi mejor amiga, vivir en un sitio desconocido da miedo. Al verte, me siento tranquila por primera vez desde que llegué».
+13.01|«Sí, el juicio de Frederick todavía no ha empezado. Pero, gracias a que lo pidió la policía de Liberty Town, Frederick puede quedarse en su piso hasta el juicio».
+13.02|«Hay quien dice que mi marido y Frederick se llevaban mal, pero ¿no es normal que un padre y un hijo discutan? Tú también habrás discutido alguna vez con tu padre, ¿no?».
+13.03|«En fin, todo es como una pesadilla. Si sigo así, me voy a volver loca».
+13.04|«J.B., coge cuanto antes al que mató a mi marido. Si no, no podré volver nunca a Liberty Town».
+13.05|«J.B., con todo esto me arrepiento mucho. ¿Por qué mandaría a Frederick a una universidad de Washington?... Si le hubiera mandado a una cerca de Liberty Town, habría podido estar más pendiente de él...».
+13.06|«No sabía nada de cómo le ha ido a Frederick este último año. Soy su madre y no sabía nada: qué pensaba, con quién salía, qué le preocupaba...».
+13.07|«J.B., te agradezco que te esfuerces tanto en el caso de mi marido, pero no investigues también los cotilleos absurdos sobre él y sobre Frederick».
+13.08|«Mi marido se tomó en serio su trabajo de policía toda la vida. No quiero que manchen su honor con habladurías».
+13.09|«J.B., no tengo nada que contarte».
+13.14|«Con todo esto, me he dado cuenta de que había facetas de mi marido y de mis hijos que yo no conocía. J.B., he decidido volver a Liberty Town. Volveré a casa y pensaré otra vez en mis hijos».
+13.15|«J.B., estaré en Liberty Town esperando que me digas que has detenido al asesino».
+3B.00|J.B. decidió apretar a Dolly Edwards para que le contara la verdad.
+3B.01|«Yo...».  Dolly iba a decir algo.
+1E.00|«Mi marido siempre decía que su misión en la vida era acabar con el crimen. Y precisamente él ha sido víctima de un crimen...».
+1E.01|«¿Que si alguien le guardaba rencor a mi marido? Qué va. Mi marido era un hombre ejemplar: la gente le estaba agradecida, no tenía motivos para odiarle».
+1E.02|«J.B., ¿es que crees que mi marido hizo algo?».
+1E.04|«A Frederick no le gusta tenerme cerca. Y a mí me duele verle esa cara. Por eso estoy aquí, en casa de Gloria».
+1E.05|«A mí no me cuenta nada. J.B., ¿a ti te ha contado algo?».
+1E.06|«J.B., Frederick no ha hecho nada. De verdad que no ha hecho nada».
+1E.08|«Jay es un buen chico. Esta vez también ha venido conmigo a Washington porque estaba preocupado por mí».
+1E.12|«Le estoy muy agradecida. Qué alivio que Gloria esté aquí, en Washington... Sí, ahora está trabajando. Trabaja en el "Hospital Metropolitan", en Georgetown».
+1E.13|«Por cierto, Gloria está un poco rara. Desde que llegaste tú a Washington. Por muy amigas que seamos, quizá Frederick y yo le estemos causando molestias».
+1E.16|«Es amigo de Frederick, ¿no? He oído que hace prácticas con un congresista. Parece un chico de buena familia. Un amigo digno de Frederick».
+1E.20|«¿Jessica Elliott? ¿Quién es? No la conozco».
+1E.21|«¿Qué? ¿Que esa chica es la novia de Frederick? No será una de esas de bar... ¿Qué? ¿Que estudia en la misma universidad? Ah, ya... No lo sabía. No sabía que tuviera novia».
+1E.24|«Esa fotógrafa. También vino a verme, pero la eché enseguida. Tú también ten cuidado. No quiero que vuelvan a escribir sobre mi marido y sobre Frederick a costa de nuestra desgracia».
+1E.28|«Es amigo de Jay. Pero no me gusta mucho que Jay se junte con un chico así».
+1E.32|«No, no le conozco».
+1E.33|«¿El dueño de un bar? Desde luego, mira que tratarse con gente que trabaja en sitios así... ¿Qué? ¿Que es amigo tuyo? Huy, perdona. No sabía que era amigo tuyo...».
+1E.36|«No le conozco. ¿Quién es?».
+1E.40|«No, no le conozco».
+1E.44|«No conozco a esa persona».
+1E.48|«No le conozco».
+1E.52|«No conozco a esa mujer».
+1E.56|«¿Un amigo del difunto hermano de Gloria? Gloria nunca me había hablado de él».
+1E.59|«J.B., ¿por qué le mataron?».
+1E.60|«Sí, he oído su nombre. Es el médico que trabaja en el mismo hospital que Gloria, ¿no? Parece que a veces la llama por teléfono».
+1E.64|«No, no le conozco».
+1E.68|«No le conozco».
+1E.72|«No le conozco».
+1E.76|«Dicen que es un abogado muy competente. Espero que, con su ayuda, absuelvan a Frederick».
+1E.77|«Si se ha demostrado la inocencia de Frederick, ha sido gracias a ti y al señor Woolrich».
+1F.00|«¿La noche que mataron a mi marido? Estaba en una reunión del club de señoras de Liberty Town».
+1F.01|«¿Qué? ¿Que si me llamó mi marido aquel día? Sí... me llamó, pero no era nada importante. No pretendía ocultarlo, pero no creía que valiera la pena contártelo».
+1F.02|«J.B., la verdad es que... no, nada».  Dolly iba a decir algo, pero se calló.
+1F.03|«Estuve aquí todo el tiempo».
+1F.04|«¿Por qué me preguntas eso tantas veces? J.B., hablando claro, me molesta».
+1F.09|«Que mi hijo sea el asesino tiene que ser un error. Seguro que alguien le ha tendido una trampa».
+1F.10|«J.B., al final detenerle fue un error de la policía de Washington».
+1F.12|«Los amigos de mi marido eran todos personas con una buena posición social. Mi marido siempre supo elegir a la gente a su altura».
+1F.13|«¿Que si mi marido conocía a alguien en Washington? Pues... ahora que lo dices, mi marido me contó que en este viaje iba a volver a ver a un viejo amigo. No, lo siento, no me dijo su nombre».
+1F.15|«Me casé con mi marido a los 19 años. Entonces ya sabía que le mandaban a Vietnam, y mis padres se opusieron rotundamente a la boda. Pero me casé con él en contra de su voluntad. Nos queríamos muchísimo».
+1F.18|«Mi familia eran mi difunto marido y mis dos hijos, Frederick y Jay».
+1F.21|«Me casé con mi marido nada más salir del instituto. Así que nunca he trabajado».
+1F.24|«¿Una llamada? No, yo no te he llamado».
+1F.27|«Según el abogado, la policía de Washington va con retraso en la verificación de las pruebas. Por eso el juicio todavía no empieza».
+1F.28|«Gracias a que encontraste la pistola del crimen, la fiscalía retiró la acusación y se suspendió el juicio. Gracias, J.B. Todo ha sido gracias a ti».
+1F.30|«¿Que Gloria compraba peluches? Qué raro. En esta casa no hay ni un peluche, y nunca le he oído hablar de juguetes así».
+1F.33|«Mi marido fue a Vietnam justo con la edad que tiene ahora Frederick. Para los que fuimos jóvenes entonces, Vietnam es una guerra inolvidable. Pero mi marido nunca nos contó a mí ni a los niños lo mal que lo pasó en Vietnam. No quería ni acordarse».
+1F.36|«Dicen que la pistola que disparó a mi marido apareció en el cuarto de Frederick, pero él dice que no sabe nada».
+1F.37|«¿Qué sería la pistola que encontraron en el cuarto de Frederick?».
+25.00|«J.B., ¿dónde has...? Es mi marido. Sí, seguro. El de la derecha es mi marido... No, no sé quiénes son los otros dos».
+25.02|«¿Quién es? No le conozco».
+25.04|«¿Qué es esto? Esta pistola... Oye, ¿no será...?».
+25.05|«J.B., ¿esta es la pistola que mató a mi marido...?».
+25.06|«No sé nada».
+25.10|«Eso es de Gloria, ¿no? Parece que compra mucho por catálogo».
+25.12|«No tengo ni idea».
+25.16|«¿Que el nombre de mi marido estaba en la agenda de ese tal Henderson? ¿Mi marido le conocía?».
+25.18|«¿Es de Frederick? Bueno, ¿y qué?».
+25.22|«No sé nada».
+25.26|«¿Qué pasa con esto?».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Ahora estoy sola. Gloria está trabajando».
+20.01|«Quieres hablar con Gloria. Voy a llamarla».
+20.03|«¿Qué pasa?».  Apareció Dolly Edwards.
+20.04|«Gloria ha salido».
+24.00|«¿Qué pasa, J.B.?».
+26.00|«De acuerdo, J.B. Registra la casa hasta que te quedes tranquilo».
+26.01|«Esta es la casa de mi mejor amiga. No hace falta registrarla, ¿no?».
+27.00|J.B. decidió seguir registrando, y Dolly se marchó de allí.
+28.00|«J.B., ¿qué te pasa?».
+28.01|«Yo no sé nada...».
+28.02|«E-eso es...».
+28.03|«¿Qué estás diciendo?».
+28.04|«¿De qué hablas?».
+28.05|«...».
+28.06|«No digas tonterías».
+28.07|«Yo...».
+28.08|«Frederick...».
+29.00|«Cuando mi marido volvió vivo de Vietnam, dijo... que viviría con todas sus fuerzas, también por los amigos que murieron en el frente. Que por eso quería ser alguien útil para el mundo...».
+29.03|«Por mucho que me lo enseñes, es lo mismo. No sé nada».
+29.12|«No tengo ni idea».
+29.15|«Es de Gloria. Yo no sé nada».
+29.18|«No sé nada de eso».
+29.24|«No tengo ni idea».
+29.27|«No tengo ni idea».
+29.33|«No sé nada de eso».
+29.36|«No tengo ni idea».
+29.39|«Yo no sé nada».
+2A.00|«J.B., ¿qué crees que te estoy ocultando? Ya está bien. La que más quiere saber quién mató a mi marido soy yo».
+2A.01|«J.B., no sé quién te habrá dicho qué sobre mi marido o sobre Frederick, pero no te lo creerás todo tal cual, ¿verdad?».
+2A.02|«Si eres detective, lo sabrás: cuando la gente habla de una víctima o de un sospechoso, qué rumores y qué cosas tan irresponsables llega a decir...».
+2A.03|«...Está bien, J.B. No sirve de nada seguir ocultándotelo».
+2A.04|«La verdad es que... antes de que mi marido se fuera a Washington, llamó varias veces a casa, en Liberty Town, una mujer joven. Llamaba desde Washington».
+2A.05|«Al parecer, aquella mujer dijo que salía con Frederick y que estaba embarazada de él. Y que quería verse con mi marido, que iba a ir a Washington de viaje, para hablar del tema».
+2A.06|«Dijo que trabajaba en un bar de Georgetown. Pero mi marido no me dijo su nombre. Me dijo: Frederick solo se ha dejado engañar por una mala mujer; yo lo arreglaré todo, tú no necesitas saber nada...».
+2A.07|«Así es, J.B. Mi marido tuvo que verse en Washington con la mujer de las llamadas... Se lo pregunté a Frederick, pero no me contestó nada...».
+2A.08|«Perdóname, J.B., por no habértelo contado... Pero es todo lo que sé».¶Dolly Edwards lo dijo con tristeza.

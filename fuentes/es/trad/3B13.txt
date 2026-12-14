@@ -1,0 +1,3 @@
+0B.00|J.B. llegó ante una floristería llamada "Arlington Shop".
+0B.01|J.B. llegó a Arlington Shop para ver a Oliver Ritz.
+0B.04|Oliver Ritz había salido a comer.

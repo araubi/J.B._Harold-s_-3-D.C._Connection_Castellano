@@ -1,0 +1,96 @@
+08.00|Allí había una joven con una cámara en la mano.
+34.00|Ante J.B. apareció una joven con vaqueros.
+0B.00|«Vaya, si es el detective Harold. No esperaba que fueras tú quien viniera a verme».
+0B.01|«Hola, señor Harold».  Ante J.B. apareció Lindy Leafield, la chica a la que había conocido en el bar.  «¿Visitando la Casa Blanca? Pareces un colegial recién llegado del pueblo, ji, ji».
+0B.02|J.B. llamó a la puerta de la habitación de Lindy. La puerta se abrió y apareció ella. «Vaya, si es el señor Harold».
+0C.00|J.B. se marchó de allí.
+0D.00|J.B. dejó a Lindy y se marchó de allí.
+0E.00|Ella llevaba una cámara en la mano.
+11.00|«¿Que por qué sigo este caso? "Un jefe de policía, asesinado por su propio hijo". Eso despierta el interés de los lectores, seguro. ¿Por qué mató el hijo a un padre que era jefe de policía? Quiero llegar a la psicología y a la verdad que esconde el caso».
+11.01|«Señor Harold, tengo muchas ganas de ver cómo investigas ahora que has venido hasta Washington».
+11.02|«La policía de Washington, el FBI... Esta investigación va a ser dura, ¿eh? Ánimo, señor Harold».
+11.03|«Oye, por cierto, ¿cómo va la investigación?».
+11.05|«¿Qué? ¿Que han matado a Henderson? ¿Es verdad?... Parece que el caso está tomando un rumbo inesperado».
+11.06|«Oye, conozco una revista que tiene un periodista muy bueno. ¿Por qué no vas a hablar con él? A lo mejor tiene alguna pista sobre el caso».  Lindy le dio a J.B. el teléfono de una revista llamada Washington Press.
+11.07|«La clave del caso es cómo se relaciona la muerte de Henderson con la del jefe Edwards».
+11.09|«¿Qué? ¿Que han matado al taxista al que le habías pedido que siguiera a alguien?».
+11.10|«Mmm, esto se complica cada vez más. ¿Cómo se relaciona este caso con los de Edwards y Henderson?... Qué lío».
+11.13|«¿Un caso de hace 15 años...? ¿Tiene algo que ver lo que pasó en Atlantic City?».
+12.00|«Ya veo. Piensas ir enseñando esta foto por ahí, a ver si encuentras a un testigo. Qué entusiasmo. Pero es una forma de investigar muy poco vistosa».
+13.00|«¿Qué? ¿Que si perseguir escándalos es buscar la verdad? Bueno... a veces sí, ¿no? Huy, no pongas esa cara. Parece que no te caigo bien. En fin, qué se le va a hacer».
+13.01|«Si sigo hablando, me vas a odiar todavía más, así que me voy. Oye, señor Harold, si alguna vez te apetece verme, ven al Hotel Watergate. Me alojo allí. Pues nada, ánimo con la investigación».
+13.02|«Señor Harold, nunca pensé que vendrías tú a verme. ¿A qué se debe este cambio?».  Lindy se encogió de hombros.
+13.03|«¿Que por qué me hice fotógrafa? Seguro que fue por mi padre, que murió. Algún día quiero ser una fotógrafa capaz de hacer fotos como las suyas».
+13.04|«¿Qué? ¿Que si mi padre hacía fotos de escándalos?... Tienes razón, mi padre nunca hizo fotos así. Yo también quiero hacer un trabajo mejor. Pero para vivir no se puede elegir».
+13.05|«Señor Harold, ¿cómo va la investigación? Oye, por cierto, ¿quieres que te dé una cosa interesante?».
+13.06|«Señor Harold, ¿de verdad crees que Frederick Edwards es inocente?».
+13.07|«Oye, señor Harold. Al conocerte me he dado cuenta de que había olvidado algo importante... Yo... nunca había pensado que, solo con apuntar mi cámara, podía herir los sentimientos de alguien».
+13.08|«Es como con las palabras, ¿no? Cuando las dices, nunca me había parado a pensar que alguien las recibe al otro lado. Seguro que mi padre era distinto. Él hacía fotos que transmitían el corazón de la persona que estaba al otro lado de la cámara».
+13.09|«De pequeña, mi padre me decía que una persona nunca muere mientras alguien la recuerde con cariño... Oye, señor Harold, Nelson Melville seguirá vivo en tu corazón».
+13.12|«Encantada, señor Harold. Soy Lindy Leafield, fotógrafa. Estoy cubriendo el caso de Walter Edwards. Me he enterado de que has venido de Liberty Town a Washington a investigar, y he venido a saludarte».
+13.13|«Como sigo el asesinato del jefe de policía, no puedo perderle la pista al detective J.B. Harold, que se ha puesto a investigarlo. Pienso seguirte a todas partes. Encantada, señor Harold».
+35.00|Dicho esto, Lindy Leafield desapareció de la vista de J.B.
+1E.00|«Walter Edwards era tu jefe, ¿no, detective Harold? Sobre él, soy yo la que quiere hacerte preguntas. ¿Qué opinaban del jefe Edwards en la policía de Liberty Town?».
+1E.01|«Oye, detective Harold. ¿Crees que alguien le guardaba rencor al jefe? A un jefe de policía, gente que le odie habrá en todas partes, claro».
+1E.04|«La mujer de la víctima. Esa mujer es una histérica, seguro. Cuando fui a entrevistarla, ¡cómo me echó!».
+1E.05|«¿No sospechará ella de su propio hijo?».
+1E.08|«El parricida. Me gustaría entrevistarle, pero no lo consigo».
+1E.09|«Señor Harold, tú no crees que él sea el verdadero asesino, ¿verdad?».
+1E.11|«Parece seguro que él no es el verdadero asesino».
+1E.12|«Dicen que el hijo pequeño de los Edwards también ha venido a Washington».
+1E.16|«Amiga de Dolly Edwards. Vive en Georgetown. Soltera, mujer de carrera. Es lo que he averiguado».
+1E.20|«Amigo de Frederick Edwards. Un estudiante muy serio que quiere ser congresista. Odia los escándalos y finge que no le importa el lío en que se ha metido su amigo. Así es él, más o menos».
+1E.24|«El dueño del Stardust, un bar del barrio de estudiantes. Frederick Edwards era cliente habitual. Está muy bien informado».
+1E.25|«Señor Harold, no sabía que tú y el dueño erais amigos».
+1E.28|«Es la amante del dueño del Stardust, ¿no?».
+1E.32|«Es un empresario inmobiliario que llegó de Nueva York a Washington a bombo y platillo. Hoteles, casinos... Hace de todo. Y ahora, ¿qué relación tiene este hombre con Henderson? ¿Ves? Yo también investigo mucho».
+1E.36|«¿Quién es? No lo conozco. Oye, ¿esa persona tiene algo que ver con el caso?».
+1E.37|«Señor Harold, parece que esa persona es un agente del FBI. ¿Será quien tiene la clave de este caso?».
+1E.40|«Ah, el agente del puesto de policía. Es un tipo bastante raro».
+1E.44|«¿Quién es? No lo conozco».
+1E.48|«No lo conozco».
+1E.52|«Vaya, ¿tú también le has seguido la pista? Siguiendo los movimientos del jefe Edwards en Washington, por algún motivo salió el nombre de ese hombre. Ese tal Henderson se vio con el jefe Edwards, seguro».
+1E.55|«¿Por qué lo habrán matado?».
+1E.56|«Le conozco. Hace tiempo cubrí varios casos que llevaba él. A ese abogado le gusta bastante salir en la prensa. La verdad es que fue él quien me dijo que venías a Washington».
+1E.60|«¿Robert Maxwell? ¿El famoso político, el señor Maxwell? Creo que se retiró de la política hace 3 años y lo echaron mucho de menos. ¿Le conoces?».
+1E.64|«Alan es un viejo amigo mío. Si puedo seguir con mi trabajo es gracias a él. Siempre le estoy agradecida. Señor Harold, si quieres, ve a verle algún día».
+1E.68|«No lo conozco».
+1E.72|«No lo conozco».
+1E.76|«No lo conozco».
+38.00|Dicho esto, Lindy le dio a J.B. una foto. Era una foto de George Henderson hablando con alguien.
+38.01|«Hice esta foto detrás del Capitolio el día que me pasé la jornada entera siguiendo a George Henderson. Señor Harold, ¿sabes quién es el hombre de la foto?».
+1F.00|«El día del crimen estaba en Nueva York por un reportaje. No estaba en Washington».
+1F.03|«Estaba en la Washington Press».
+1F.06|«Yo no he ido a Union Station».
+1F.09|«El crimen del hijo de un jefe de policía ya da mucho que hablar. Si encima la víctima es su padre, es un tema la mar de jugoso para los padres de hoy, que ven la familia en crisis».
+1F.10|«Así que ya no sospechan de él. Es mérito tuyo, detective Harold. Pero ¿quién intentó cargarle el muerto?».
+1F.12|«No tengo familia. Mi madre murió cuando yo era un bebé, y mi padre murió en un accidente mientras trabajaba».
+1F.15|«Mi padre también era fotógrafo. A diferencia de mí, era un reportero gráfico famoso. Pero murió en Saigón, en un reportaje, de un disparo de la guerrilla...».
+1F.16|«Quiero ser una fotógrafa como mi padre, que haga fotos que lleguen al corazón. Aunque, por ahora, solo soy fotógrafa de sucesos».
+1F.18|«¿Qué? Yo no te he llamado por teléfono».
+1F.21|«Parece que el juicio se está retrasando porque la policía de Washington tarda en presentar las pruebas. Dicen que el FBI también tiene algo que ver».
+1F.22|«Dicen que, gracias a tu investigación, han suspendido el juicio de Frederick. Mi reportaje se ha ido al traste. Pero quizá sea mejor así».
+1F.24|«Mi amor es la cámara. Por desgracia, todavía no he conocido a ningún hombre más atractivo que ella».
+1F.25|«Señor Harold, ¿estás soltero?».
+1F.27|«Las fotos son algo misterioso. Una sola foto cuenta más verdades que un montón de palabras».
+1F.30|«Mi padre también fue a Vietnam. Decía que aquella guerra no solo hirió a los soldados del frente. Que todos los americanos salieron heridos...».
+1F.33|«Es verdad que Washington siempre está lleno de amenazas terroristas».
+1F.36|«La pistola con la que mataron al jefe Edwards se consigue en cualquier parte».
+1F.37|«Entonces, la pistola que encontraron en el cuarto de Frederick era un señuelo».
+25.00|«Una foto de Vietnam. ¿Tiene algo que ver con el caso?».
+25.02|«El de la foto es un hombre llamado Alfred Schultz».
+25.04|«¿Esto no es la pistola del crimen?».
+25.06|«¿Y esto de dónde ha salido?».
+25.08|«No lo sé».
+25.10|«El osito del catálogo... ¿Tendrá algo que ver con el caso?».
+25.12|«¿Qué es esto? ¿Qué? ¿Que estaba tirado en Union Station? ¿No lo usaría algún drogadicto?».
+25.14|«¿Un caso que pasó hace 15 años en Atlantic City? ¿Por qué iba a tener que ver con este?».
+25.16|«¿Es la agenda que usaba Henderson?».
+25.18|«Qué mechero tan bonito. ¿Es un regalo de alguien?».
+25.20|«¿De dónde es esta llave?».
+25.22|«Eso es cocaína, ¿no? ¿Así que en este caso también hay droga de por medio?».
+25.24|«No lo sé».
+25.26|«No lo sé».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Estoy sola».
+26.01|«Señor Harold, por mucho que registres esta habitación, no vas a encontrar nada».

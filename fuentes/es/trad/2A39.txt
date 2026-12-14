@@ -1,0 +1,14 @@
+03.00|"...Policía de Liberty Town, Homicidios."  Al otro lado del auricular se oía una voz grave, como enfadada. Era, sin duda, la voz del comisario Taylor.
+03.01|"¿¡J.B.!? ¿Has cogido al asesino? ¿Qué? ¿¡Todavía no!? ¡Detén de una vez al que mató al jefe! ¡Llámame cuando sepas quién es! ¿Entendido?... (¡Clac!)"  El comisario Taylor colgó sin dejar hablar a J.B.
+03.02|"¡Policía de Liberty Town!"  Cogió el teléfono el comisario Taylor.
+03.03|"¿Qué? ¿Los casos que llevó el jefe? No sé nada de eso. ¿Qué? ¿Que se lo pediste a Catherine? Catherine ha salido... Vale, vale. Cuando vuelva, que te llame. Tú detén cuanto antes al verdadero asesino. ¿Entendido, J.B.?"
+03.04|"Policía de Liberty Town, Homicidios..."  Al otro lado del auricular se oía la voz del comisario Taylor. "J.B., ¿qué tal? ¿Sabes ya quién es el asesino?"
+03.05|"J.B., estoy esperando de un momento a otro que me digas que has detenido al asesino. Cógelo de una vez. ¿Qué? ¿Que te pase con Catherine? ¿Es que no puedes investigar si no oyes la voz de Catherine? ¡No seas niño y sal a investigar!"
+03.06|"Policía de Liberty Town."
+03.07|"¿Qué? ¿Que han retirado la acusación contra Frederick Edwards? ¿Es verdad?... Ya veo. Me quedo más tranquilo."
+03.08|"Hombre, J.B.... ¿Cómo va la investigación?"  Al otro lado del auricular se oía la voz del comisario Taylor.
+03.09|"¿Qué? ¿Los asesinatos en serie de Atlantic City de hace 15 años?... Sí, el jefe me habló de ese caso. Lo de que colaboró en un caso de fuera de su jurisdicción, ¿no? Pero ¿qué tiene que ver con este? Vale. Investigaré ese caso."
+03.10|"Policía de Liberty Town, Homicidios... Hombre, eres tú, J.B."  Contestó el comisario Taylor.
+03.11|"Mira, sobre lo de Atlantic City: el culpable de aquel caso se llamaba Richard Leslie. Creo que decían que era un perturbado que había vuelto de Vietnam mal de la cabeza."
+03.12|"Policía de Liberty Town, Homicidios..."  Al otro lado del auricular se oía la voz del comisario Taylor. "J.B., ¿qué tal? ¿Sabes ya quién es el asesino?"
+03.13|"Confío en que encontrarás al verdadero asesino de Edwards. Cuento contigo, J.B.... Ya, ya lo sé. Me ha salido una frase blanda que no me pega nada. ¡Eso, J.B., no vuelvas hasta que cojas al asesino! ¿¡Entendido!?"

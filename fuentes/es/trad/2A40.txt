@@ -1,0 +1,16 @@
+03.00|"...Policía de Liberty Town, dígame."  Contestó Catherine White.  "Vaya, J.B. ¿Qué tal? ¿Avanza la investigación?"  A J.B. le llegó la voz alegre de Catherine.
+03.01|"J.B., lo siento, pero por ahora no tengo nada que pueda servirte para el caso. Sí... Si me entero de algo, te llamo enseguida. Tú también, ánimo con la investigación."
+03.02|"Policía de Liberty Town, dígame. Vaya, eres tú, J.B. Sí... el comisario Taylor sigue de un humor de perros. ¿Qué tal la investigación? ¿Has encontrado alguna pista?"
+03.03|"¿Hay algo que quieras que investigue?... ¿Qué? ¿Que mire los casos que llevó el jefe Edwards?... OK, J.B. Tardaré un poco, pero reuniré toda la información que pueda."
+03.04|"Policía de Liberty Town, dígame."  Al otro lado del auricular se oía la voz de Catherine.
+03.05|"J.B., lo siento. Revisar los informes está llevando más tiempo del que pensaba. Espera un poco más."
+03.06|"¿Eres tú, J.B.?... Estás bien... Dicen que han matado a un tal Henderson..."  Al otro lado del auricular se oía la voz preocupada de Catherine.
+03.07|"Estaba preocupada. Qué mal rato has pasado. Pero me quedo tranquila al oír tu voz. El caso es importante, pero me preocupas tú. Ten cuidado, J.B."
+03.08|"Policía de Liberty Town, dígame. Anda, ¿eres tú, J.B.? ¿Qué tal la investigación? ¿Qué? ¿¡Cómo!? ¿Que han matado al hombre al que le pediste que siguiera a alguien? ¿Es verdad, J.B.?"
+03.09|"...No sé qué decirte, J.B., pero coge pronto al asesino, aunque sea por ese tal Nelson."
+03.10|"Policía de Liberty Town, dígame."  Al otro lado del auricular se oía la voz de Catherine.
+03.11|"¿Qué tal la investigación? Ánimo, J.B."
+03.12|"¿Eres tú, J.B.? ¿Qué te pasa? No tienes buena voz. ¿No estarás cansado, J.B.?"  Contestó Catherine.
+03.13|"...El caso se ha vuelto muy complicado... Pero tú seguro que lo resuelves."
+03.14|"Policía de Liberty Town, dígame."  Al otro lado del auricular se oía la voz de Catherine.
+03.15|"J.B., ya te falta poco para resolver el caso. Seguro que descubres el misterio que esconde el caso del jefe Edwards. Ánimo, J.B. Confío en ti."  La voz alegre de Catherine sonó con dulzura en el corazón de J.B.

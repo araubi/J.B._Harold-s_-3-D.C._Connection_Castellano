@@ -1,0 +1,68 @@
+0B.00|J.B. fue a recepción a pedir que avisaran a Gloria Forrest. Al oírle hablar con la recepcionista, un hombre que estaba allí se dirigió a él. «Perdone... ¿no será usted el detective J.B. Harold?».
+0B.01|«Hombre, si es el señor Harold».
+0C.00|J.B. salió del Hospital Metropolitan.
+0E.00|El hombre le sonreía a J.B. con cara de buena persona.
+0E.02|Richard Brenner miraba fijamente a J.B.
+0F.00|«Encantado. Soy Richard Brenner, amigo de Gloria. Sí, soy médico de este hospital. La verdad es que Gloria me había hablado de usted y tenía muchas ganas de conocerle».
+11.00|«Sí, claro que lo sé. A mí también me impresionó aquel caso. Conocía a Frederick, y Gloria también se ha llevado un buen disgusto».
+11.01|«¿Qué tal la investigación? Si puedo ayudarle en algo, dígamelo».
+11.04|«He oído que ya no sospechan de Frederick. Por ahora me quedo más tranquilo. Pero ¿quién será el verdadero asesino?».
+11.05|«¿Qué? ¿Que han matado a Henderson?».
+11.09|«¿Ha pasado algo así? Es la primera noticia que tengo».
+11.13|«Pues no, no sé nada».
+12.00|«¿Este es el señor Walter Edwards? No, nunca le he visto».
+13.00|«Señor Harold, conozco a Gloria desde hace mucho. Desde lo de Frederick está muy decaída. Quizá no me toque a mí decirlo, pero resuelva el caso, aunque sea por ella».
+13.01|«¿Mi especialidad? En este hospital investigo el aparato respiratorio. La medicina es un reto intelectual y científico. Mi meta es seguir investigando».
+13.02|«¿Avanza la investigación?».
+13.03|«La verdad es que tengo bastantes conocidos en la policía de Washington. De este caso también oigo rumores por aquí y por allá. Parece un caso de lo más complicado».
+13.04|«Señor Harold, veo que fuma usted muchísimo. Como médico del aparato respiratorio, le aconsejo que no se pase».
+13.06|«Señor Harold, ¿le ha contado algo Gloria?».
+13.07|«Señor Harold, Gloria se recuperará, ¿verdad?».
+13.12|«Verá... es sobre Gloria. Hace tiempo que me preocupa: Gloria está rara. A veces se ve a escondidas, en la puerta trasera del hospital, con un hombre de pelo negro. Hablan en voz baja y le da algo, como un paquete».
+13.13|«Me preocupé y se lo pregunté a Gloria, pero no quiso contarme nada. Señor Harold, no estará metida en el caso, ¿verdad?».
+13.14|«Señor Harold, ¿qué va a ser de Gloria?».
+13.15|«Esperaré a Gloria lo que haga falta. Ya estoy acostumbrado a esperarla».  Brenner sonrió.
+08.00|«Hombre, señor Harold».  Allí estaba Richard Brenner.
+1E.00|«Dicen que era un hombre muy trabajador y respetable».
+1E.04|«Es la mejor amiga de Gloria, ¿no?».
+1E.08|«Le he visto varias veces, y no parecía en absoluto un chico capaz de matar a su padre».
+1E.09|«¿Cómo está él?».
+1E.12|«¿El hermano de Frederick? No, nunca le he visto».
+1E.16|«A petición de la señora Edwards, hacía de madre de Frederick en Washington, así que este caso le ha dolido mucho».
+1E.20|«No, no lo conozco».
+1E.24|«A esa chica la conozco de oírsela nombrar a Gloria. Es la novia de Frederick, ¿no?».
+1E.28|«No, no conozco a esa persona».
+1E.32|«Ah, sí, la conozco. Es la novia del dueño del Stardust, ¿no? Yo también he estado allí, aunque solo una vez».
+1E.36|«¿Quién es ese hombre?».
+1E.40|«No, no lo conozco».
+1E.44|«Sí, le conozco. ¿Usted también le conoce? A ese hombre le atacaron unos matones hace tiempo y lo trajeron herido a este hospital. En D.C. hay gente llena de prejuicios que, con solo ver a alguien de origen iraní, le grita que se vaya de América».
+1E.48|«Pues no, no lo recuerdo».
+1E.49|«Espere un momento... ¿No será esa mujer que trabaja en un bar de Georgetown? Una vez, estando yo de visita en casa de Gloria, se presentó de repente. Sí, como yo estaba allí, se fue enseguida».
+1E.52|«Sí, le conozco. Es el que decía ser amigo del difunto hermano de Gloria, ¿no? Gloria parece fiarse de él, pero a mí no me parece de fiar...».
+1E.55|«Me ha sorprendido que le mataran. ¿Por qué le habrán matado?».
+1E.56|«No, no lo conozco».
+1E.60|«No lo conozco».
+1E.64|«El abuelo de Mohler's Store. La gente del hospital va mucho a comprar allí».
+1F.00|«Sí, aquel día me tocaba guardia de noche. Me quedé a dormir en el hospital».
+1F.03|«Estuve todo el tiempo en el hospital. Gloria también».
+1F.06|«No tenía nada que hacer por la zona de Union Station».
+1F.09|«No me fío de ese hombre en absoluto. Ojalá Gloria no se tratara con él».
+1F.12|«Estoy divorciado. Tengo una hija, pero se quedó con mi mujer, así que ahora vivo solo».
+1F.15|«Empecé a trabajar en este hospital hace 5 años. Aquí, Gloria tiene mucha más antigüedad que yo».
+1F.18|«¿Una llamada? ¿De qué me habla?».
+1F.21|«A mi edad, eso de jugar a los novios ya no tiene mucho sentido».  Richard Brenner lo dijo algo avergonzado.
+1F.24|«No, yo no fui a Vietnam».
+1F.27|«No tengo pistola».
+1F.30|«Sí, la droga también me trae de cabeza. Tengo un amigo especializado en tratar a drogadictos. Es un problema muy grave para este país. Últimamente han aparecido hasta las drogas de diseño, y existe incluso el oficio de diseñador de drogas».
+25.00|«Una foto de Vietnam».
+25.02|«No tengo ni idea».
+25.12|«Parece que esto lo usó un drogadicto».
+25.14|«No tengo ni idea».
+25.22|«Esto es cocaína. Últimamente la policía y el FBI vigilan cada vez más, así que los traficantes buscan nuevas formas de hacerlo».
+25.24|«No tengo ni idea».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Gloria no está».
+20.01|J.B. le pidió a Richard Brenner que llamara a Gloria Forrest.
+20.03|«¿Quería algo de mí?».
+20.04|«Gloria no está».
+26.01|Era imposible que J.B. registrara el hospital.

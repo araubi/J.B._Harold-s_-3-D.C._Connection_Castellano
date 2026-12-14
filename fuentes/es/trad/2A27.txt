@@ -1,0 +1,46 @@
+0B.00|Mientras J.B. daba vueltas por la tienda buscando a Jessica Elliott, se le acercó una chica.
+0B.01|En la tienda estaba Rachel Elliott.
+0C.00|J.B. salió de Camelot Alley.
+0E.00|La chica miraba fijamente a J.B. Se parece a alguien..., pensó J.B. de repente.
+0F.00|Antes de que J.B. pudiera hablarle, ella le dijo: «Hola, tú eres el señor Harold, ¿no? El detective que investiga lo de Frederick. Si vienes a ver a Jessica, lo siento, no está. Soy la hermana de Jessica, Rachel Elliott».
+10.00|J.B. decidió escuchar a Rachel.
+11.00|«Desde lo que pasó, Jessica no ha vuelto a nombrar a Frederick».
+11.01|«Si me preguntas por el caso, no tengo ni idea».
+11.02|«Lo único que puedo decirte es que, para Jessica, eso le da muy mala imagen. Porque que tu novio sea un asesino es un buen problema, ¿no?».
+11.05|«No sé nada de eso».
+12.00|«¿Este es el padre de Frederick? Mmm, es bastante guapo. A lo mejor Frederick ha salido a su padre».
+13.00|«Me lo pidió Jessica. Que si te veía, te dijera que no volvieras más por aquí. ¿Lo entiendes? A Jessica no le gusta que vengas a hacer preguntas. Así que vete, por favor».
+13.01|«Jessica quería faltar al trabajo para no verte. Pero si falta sin avisar, le causa problemas a la tienda. Así que me ha mandado a mí en su lugar».
+13.02|«¿Por qué vienes a hacerle preguntas a Jessica? Te lo digo claro porque soy su hermana: Jessica jamás se mete en casos, delitos ni nada que pueda perjudicarla. Porque es muy lista».
+13.03|«Oye, ¿cuántos años me echas?... ¿Qué? ¿15? ¡Qué falta de respeto! Aunque no lo parezca, tengo 17».  Rachel hizo un pequeño mohín.
+13.04|«¡Ah, sí! Jessica me pidió que, si venías, te diera esto».
+13.05|«La verdad, trabajar en una boutique es bastante aburrido. Creía que sería más divertido...».
+13.06|«Oye, tú eres detective, ¿no? ¿Al final Frederick es el asesino de verdad?».
+38.00|«Dice que es algo que se dejó Frederick. Quiere que se lo devuelvas».  Rachel Elliott le dio a J.B. un mechero de oro.
+38.01|J.B. cogió el mechero y se lo guardó en el bolsillo.
+1E.00|«El padre de Frederick, ¿no? Dicen que lo han matado».
+1E.04|«Nunca la he visto».
+1E.08|«Yo creía que Frederick era el de verdad para Jessica, pero con lo que le ha pasado, se acabó, claro».
+1E.12|«No lo conozco».
+1E.16|«Sí que le conozco. Está loco por Jessica. Desde lo de Frederick, parece que la llama todas las noches. Como lo de Freddy y Jessica se ha estropeado, creerá que es su oportunidad».
+1E.20|«Jessica siempre tiene a los chicos detrás y parece muy caprichosa, ¿verdad? Pero también tiene su lado tierno. Seguro que lo de Frederick le ha afectado y ahora no es capaz de ser sincera».
+1E.24|«No lo conozco».
+1E.28|«¿Quién es esa persona?».
+1E.32|«No lo conozco».
+1E.36|«No lo conozco».
+1E.44|«No lo conozco».
+1F.00|«Estaba en casa. Creo que esa noche Jessica dijo que había quedado con alguien y salió por la tarde, pero dijo que había cambiado de idea y volvió enseguida».
+1F.03|«Estaba aquí».
+1F.09|«A Jessica le ha afectado muchísimo».
+1F.12|«El instituto va regular. Si encima tuviera un novio estupendo, no me quejaría de nada».
+1F.15|«Jessica, papá y mamá».
+1F.18|«No trabajo mucho. Como mucho, alguna vez hago de canguro para los vecinos».
+1F.21|«¿Una llamada? No, yo no te he llamado».
+1F.24|«Yo también tengo ya edad para un amor de mayores. Los chicos de mi clase se me quedan cortos».
+1F.27|«No sé nada».
+25.00|«No sé nada».
+25.18|«Jessica me dijo que se lo devolviera a Frederick. No me dijo nada más».
+25.20|«No sé nada».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Jessica no ha venido».
+26.01|«No registres la tienda, ¿vale? Que molestas».

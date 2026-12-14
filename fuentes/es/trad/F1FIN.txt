@@ -1,0 +1,81 @@
+# Final del juego (disco 1): diálogo ante la tumba de Kennedy (bloque de los sectores 225-233, registros 1-46)
+# y epílogo (sectores 730-732, registros 1-104; los que no salen aquí son líneas en blanco, que se centran solas).
+# En el epílogo cada registro es UNA línea: máximo 44 letras (la ventana del epílogo empieza en la columna 10);
+# el montaje las centra en la columna 32, como el japonés.
+FD.01|Cuando J.B. llegó ante la tumba de Kennedy, allí estaba Norma Bradley. J.B. caminó despacio hasta ella y se detuvo a su lado.
+FD.02|«J.B., gracias. Has venido. La policía llegará aquí dentro de poco... Pero antes quería contártelo todo...». Norma lo dijo sin volverse hacia J.B.
+FD.03|Los hombros de Norma temblaban ligeramente. J.B. se quedó inmóvil, mirándola fijamente de espaldas.
+FD.04|«Desde siempre... cuando me sentía sola, venía aquí yo sola... Y miraba fijamente esa llama roja que nunca se apaga...». Norma lo murmuró como si hablara consigo misma.
+FD.05|«Sí, al mirarla me sentía tranquila, como si alguien me abrazara con ternura. Seguro que era porque esa llama... esa llama roja que arde para siempre... era lo único a mi alrededor que no cambiaba nunca...».
+FD.06|«Pero ahora... cuando miro esa llama, me duele tanto el pecho que no puedo soportarlo... ¿Por qué será?... Dime, J.B.».
+FD.07|Norma dejó de hablar. Y luego, despacio, se volvió hacia J.B., que estaba detrás de ella.
+FD.08|Norma estaba pálida. Y le preguntó a J.B., que estaba frente a ella: «J.B., tú... seguro que ya lo sabes todo... ¿Verdad que sí, J.B.?».
+FD.09|J.B. respondió con su silencio. Un silencio triste se hizo entre los dos.
+FD.10|«J.B., todavía me acuerdo muy bien de cuando te fuiste de Washington. Sí... de aquel día, hace diez años...».
+FD.11|«Mataron a Jacqueline y tú elegiste el camino de policía, que tanto odiabas. Y el día de la graduación desapareciste de la ciudad sin decírselo a nadie...».
+FD.12|«Desde aquel día, hace diez años, en que mataron a Jacqueline, cambiaste. Yo... lo supe desde que murió Jacqueline: que algún día te irías de esta ciudad...».
+FD.13|«J.B., todos llegamos alguna vez a una encrucijada en la vida. La tuya fue aquel día, hace diez años... Y la mía, un día de hace tres años...». Norma suspiró y siguió hablando con titubeos.
+FD.14|«...Hace tres años murió mi madre... Justo antes de morir, me contó una verdad. Sí, la historia de mi padre, un hombre llamado Richard Leslie...».
+FD.15|«Mi padre era un pintor con talento. Pero Vietnam lo cambió... Cuando yo tenía ocho años volvió de Vietnam con los nervios destrozados por aquel infierno; ya no era capaz de llevar una vida normal...».
+FD.16|«Cuando yo tenía trece años, se marchó de casa de repente. Mi madre y yo estábamos ya cansadas de cuidarlo. Recuerdo que, en el fondo, sentí alivio cuando se fue. Pero mi madre no: siguió buscándolo todo el tiempo sin decirme nada».
+FD.17|«Dos años después, mi madre por fin lo encontró. Vivía como un vagabundo en Atlantic City. Pero al reencontrarse con ella, que no había dejado de buscarlo, decidió volver a Washington. Y justo entonces se cometían en Atlantic City aquellos asesinatos en serie...».
+FD.18|«Sí... la hermana de Walter Edwards fue una de las víctimas. Edwards, desesperado por encontrar al asesino de su hermana, detuvo a mi padre como culpable solo porque, por casualidad, estaba cerca del lugar del crimen...».
+FD.19|«Nadie podía probar la coartada de mi padre. Y... con unas pruebas falsas que se fabricaron quién sabe cómo, lo convirtieron en el autor de los asesinatos en serie».
+FD.20|«La última vez que mi madre vio a mi padre fue de espaldas, cuando se lo llevaban detenido por asesino. Y... mi padre, que juraba que era inocente sin que nadie lo escuchara, se suicidó en la cárcel...».
+FD.21|«Mi madre nunca me lo contó cuando era niña. Me decía que mi padre había muerto en un accidente. Pero justo antes de morir, me dijo: ...tu padre era un pobre hombre al que la guerra le destrozó la vida y que murió cargando con un crimen que no había cometido...».
+FD.22|«Pocos días después de morir mi madre, entré por casualidad en una galería y encontré aquel "Retrato tentador" que pintó mi padre. En él estaba yo de pequeña, pintada por su pincel lleno de cariño. Y decidí comprar ese cuadro. Empecé a trabajar en el Miss Monroe después de eso».
+FD.23|«Supe de Walter Edwards por pura casualidad. George Henderson, al que conocí como cliente del local, me habló de que se había reencontrado con un viejo amigo al que no veía desde hacía veinte años... Ese viejo amigo de Henderson era Walter Edwards».
+FD.24|«Henderson y Edwards habían sido compañeros de armas en Vietnam. En el frente, en una situación límite en la que se piensa en la vida y la muerte, Edwards le confesó a Henderson algo que le pesaba en la conciencia: que había cargado a mi padre con un crimen...».
+FD.25|«Después de reencontrarse con Edwards, Henderson me lo contó sin darle importancia. Al oírlo, sentí que me mareaba. Porque no había duda: era el caso de los asesinatos en serie de Atlantic City. Lo que dijo mi madre era verdad...».
+FD.26|«Y resulta que aquel estudiante que venía al Miss Monroe, Frederick, era el hijo de Edwards. Qué ironías tiene la vida. Y encima, por culpa de ese hijo, mi amiga Florence había acabado metida hasta en el tráfico de drogas».
+FD.27|«Fue entonces. Entonces empezó a crecer en mí una rabia que no podía soportar... Mi padre murió inocente, y Edwards vivía como jefe de policía, respetado por todos. Y su hijo, aunque se rebelaba contra él, también pensaba solo en sí mismo y sacrificaba a los demás...».
+FD.28|«Cuando Florence me contó que Edwards venía a Washington por trabajo, decidí verme con ese hombre. Quería verlo, confirmar lo del caso y limpiar el nombre de mi padre. Cogí la pistola que le había quitado a Florence y esperé a ese hombre ante la tumba de Kennedy».
+FD.29|«Nada más verme, sin mirarme siquiera a la cara, ese hombre me dijo: ¿cuánto quieres para que esa tal Florence deje a mi hijo?... Es dinero lo que buscas, ¿no? ¿Cuánto tengo que pagar para que se aparte de él?...».
+FD.30|«Le dije que Florence no quería dinero. Entonces puso cara de apuro y se quedó callado. Y luego me dijo: te lo ruego, que se aparte de mi hijo. Para eso haré todo lo que esté en mi mano...».
+FD.31|«Entonces le pregunté a ese hombre. Por los asesinatos de Atlantic City, hace catorce años...».
+FD.32|«Le dije... Richard Leslie no fue el verdadero culpable de aquel caso, ¿verdad?... Él puso cara de sorpresa, pero enseguida me contestó con voz tranquila: ah, sí, creo que pasó algo así...».
+FD.33|«Y que ya no tenía sentido hablar de eso. Que aunque Leslie no hubiera sido el culpable, él no había hecho nada mal. Que un hombre como Leslie no le servía para nada a la sociedad. Que, aunque él no lo hubiera detenido, era mejor para todos que desapareciera...».
+FD.34|«J.B., ese hombre dijo que lo que hizo era lo natural en alguien que odia el crimen, que lo hizo para defender la justicia... Dime, J.B., ¿cómo se puede permitir algo así? ¡Odiar el crimen no puede ser sacrificar a un inocente!...».
+FD.35|«Sin darme cuenta, le estaba apuntando con la pistola. Y le dije que yo era la hija de ese Leslie...».
+FD.36|«En ese momento, Walter Edwards dijo... "No hagas tonterías. ¿Qué vas a conseguir matándome? Tengo familia. Te cogerán enseguida. ¡No hagas ninguna locura!"...».
+FD.37|«Un instante después, cerré los ojos y apreté el gatillo de la pistola con la que apuntaba a Edwards... Las tres balas que disparé eran la venganza por tres vidas: la de mi madre muerta, la de mi padre muerto en la cárcel... y la mía...».
+FD.38|«Walter Edwards cayó a mis pies y no volvió a moverse... Más allá de su cadáver, aquella llama eterna de Kennedy seguía ardiendo, roja».
+FD.39|«Sí... J.B., yo soy la que mató a Walter Edwards...».
+FD.40|«Dejé aquí a Edwards muerto y, de vuelta a Georgetown, en una esquina del centro, le pedí a un borracho que llamara al puesto de policía. Y le pedí a Florence que dejara la pistola en el cuarto de Frederick».
+FD.41|«Sí... J.B.... eso fue todo...». Norma lo dijo casi en un murmullo. J.B. miró fijamente su rostro triste. Desde algún lugar llegaba la sirena de un coche de policía.
+FD.42|«Pero entonces nunca me habría imaginado que mi venganza contra Walter Edwards te traería a ti de vuelta a Washington y provocaría los otros crímenes...».
+FD.43|Detrás de J.B. se oyó frenar un coche de policía. Un agente de uniforme se quedó de pie a poca distancia de J.B. y de Norma.
+FD.44|Norma miró fijamente a J.B. con los ojos húmedos. Luego se quitó el colgante que llevaba al cuello y, sin decir nada, se lo dio a J.B.
+FD.45|«J.B., lo he guardado como un tesoro hasta hoy. Sí, era... lo que más quería...».
+FD.46|«Adiós, J.B.....».
+FE.001|J.B. se quedó un buen rato
+FE.003|ante la tumba de Kennedy,
+FE.005|de pie, sin moverse.
+FE.014|Mientras miraba la llama roja
+FE.016|que ardía al otro lado de la tumba,
+FE.018|J.B. oyó largo rato la sirena
+FE.020|del coche de policía, cada vez más lejos.
+FE.030|Y...
+FE.032|el colgante que dejó Norma...
+FE.034|lo que guardaba dentro
+FE.036|era una foto de hace diez años
+FE.038|del propio J.B. Harold.
+FE.050|A la mañana siguiente,
+FE.052|J.B. Harold estaba de pie
+FE.054|en una esquina de Georgetown.
+FE.058|J.B. dejó en la puerta del local
+FE.060|una nota para John Hamilton
+FE.062|y se marchó del Stardust.
+FE.077|Con la confesión de Norma Bradley
+FE.079|el caso quedó resuelto.
+FE.081|·
+FE.082|·
+FE.083|·
+FE.085|Antes de irse de Washington, J.B. Harold
+FE.087|se quedó un rato en la colina de Arlington
+FE.089|mirando el blanco y altísimo
+FE.091|monumento a Washington.
+FE.098|La herida que queda en el corazón de Norma,
+FE.100|el dolor que queda en el corazón de John:
+FE.102|ningún monumento
+FE.104|podrá calmarlos nunca...

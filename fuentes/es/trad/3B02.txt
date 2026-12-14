@@ -1,0 +1,6 @@
+35.00|J.B. se quedó solo ante la estatua de Lincoln.
+0B.00|J.B. se detuvo ante un edificio como un templo griego, al oeste del Mall.
+0B.03|Dentro del monumento había una enorme estatua de Lincoln sentado. J.B. se acercó a los pies de la estatua blanca.
+0D.00|J.B. se marchó del Monumento a Lincoln.
+21.00|J.B. recorrió de punta a punta el amplio Monumento a Lincoln, pero no encontró ninguna pista del caso.
+22.00|J.B. miró la pared junto a la gran estatua. "Gobierno del pueblo, por el pueblo y para el pueblo"... Allí estaban grabadas las famosas palabras de Lincoln.

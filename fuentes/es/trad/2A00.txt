@@ -1,0 +1,155 @@
+01.00|J.B. salió a investigar para desvelar el misterio del caso.
+02.00|J.B. bajó al bar que hay en el sótano del hotel.
+03.00|J.B. se acercó al teléfono que hay junto a la cama.
+03.01|J.B. descolgó el auricular y marcó un número.
+03.02|El teléfono sonó y sonó, pero nadie contestó.
+03.03|J.B. colgó el auricular.
+04.00|J.B. decidió repasar el ÍNDICE.
+04.01|J.B. se llevó un Lucky Strike a los labios y lo encendió con el mechero.
+05.00|J.B. decidió tomarse un descanso en la investigación.
+06.00|J.B. decidió seguir con la investigación.
+07.00|J.B. se puso a pensar quién de los implicados en el caso podía ser el asesino.
+07.01|J.B. tomó una decisión sobre el asesino del jefe Edwards.
+07.02|J.B. tomó una decisión sobre el asesino de Henderson.
+07.03|J.B. tomó una decisión sobre el asesino de Nelson.
+07.04|J.B. todavía no sabía quién era el asesino.
+07.05|J.B. dejó de darle vueltas a quién era el asesino.
+08.00|J.B. se sentó en un rincón de la barra. Al poco rato, el camarero apareció delante de él.
+08.01|«Señor, hay un caballero que lleva un rato esperando para verle».  J.B. se volvió hacia donde señalaba el camarero.
+08.02|«Es usted el señor Harold, ¿verdad? Una joven lleva un rato esperándole».  J.B. desvió la mirada hacia la joven sentada al fondo de la barra.
+08.03|«¿Qué le pongo, señor?», le preguntó el viejo camarero desde el otro lado de la barra.|J.B. le contestó señalando, entre las botellas alineadas en la barra, una con una rosa en la etiqueta.
+08.04|"Four Roses"... El líquido ambarino del vaso sabía al recuerdo agridulce de la juventud.
+08.05|Cuando J.B. se sentó en la barra, el camarero le sirvió un bourbon sin decir palabra y se lo puso delante.
+08.06|"Jack Daniel's" con hielo... Era el bourbon que pedía la noche de J.B.
+08.07|«¿Qué va a ser esta noche, señor...?»  A la pregunta del camarero, J.B. pidió un "Early Times".
+08.08|El líquido del vaso tenía un sabor recio y salvaje, con un aroma algo floral. Un "Early" doble... Sin duda, la mejor medicina para calmar los nervios de J.B., tensos por la investigación.
+08.09|Al ver a J.B., el camarero le acercó el vaso de siempre, que ya se había convertido en costumbre.
+08.10|Esta noche el vaso llevaba "Jim Beam". Su sabor suave y ligero, hecho por el método sour mash, emborrachó a J.B. de una forma agradable.
+08.11|«Dicen que a George Washington le gustaba un cóctel caliente de whisky, el "Hot Toddy". ¿Y sabe usted cuál era el favorito del presidente Eisenhower?», dijo el camarero mientras le ponía el vaso delante.
+08.12|"Wild Turkey"... Sabía a la América más testaruda.
+08.13|«Esta noche parece usted algo cansado, señor...».  El camarero le acercó el vaso.
+08.14|Un licor seco con una gota de bitter... Esa noche, el vaso pedía un líquido así.
+08.15|«¿Qué va a tomar?»  A la pregunta del camarero, J.B. solo contestó: algo fuerte.
+08.16|Hay momentos en que un hombre quiere beber algo fuerte. Quiere emborracharse. Pero, por mucho que bebiera, esa noche J.B. no conseguía emborracharse. El líquido ambarino del vaso, por algún motivo, sabía a vacío.
+09.00|J.B. volvió a la habitación del hotel.
+3A.00|J.B. volvió a la habitación del hotel.
+37.00|Nada más abrir J.B. la puerta de la habitación, sonó el teléfono que había sobre la mesa.
+37.01|"...¿J.B. Harold...?"  Era una voz grave de hombre.
+37.02|"Deje la investigación...."  El hombre solo dijo eso y colgó de golpe.
+37.03|"¿J.B.? Soy yo."  Al coger el auricular, a J.B. le llegó la voz conocida de Catherine.|"Es sobre los casos que llevó el jefe Edwards que me pediste. Aquí tienes el primer informe."
+37.04|"Es bien sabido que, cuando el jefe Edwards trabajaba en la calle, resolvía casi todos sus casos. Apenas quedan casos suyos sin resolver... Sí, ahora miraré la lista de los que detuvo y ya han salido de la cárcel tras cumplir condena."
+37.05|"Harold, ¿verdad?..."  Era una voz de hombre que había oído en alguna parte.
+37.06|"Quiero hablarte de la investigación secreta de Walter Edwards. Ven a la tumba de Kennedy, en Arlington. Te espero..."
+37.07|"¡J.B.! ¿Es verdad que han matado a un sospechoso? Me acaban de avisar de la policía de Washington."  Al descolgar, a J.B. le llegó la voz del comisario Taylor.
+37.08|"Por suerte no sospechan de ti, menos mal... Pero así la investigación se complica aún más. Cuento contigo, J.B."
+37.09|"J.B., soy yo. ¿Cómo va todo?"  Al otro lado del auricular se oía la voz de Catherine.|"Revisando los casos que llevó el jefe, ha salido uno que me escama."
+37.10|"Fue hace 15 años: hubo una serie de asesinatos en Atlantic City. El jefe Edwards colaboró en la investigación, aunque no era de su jurisdicción, y le dieron una carta de agradecimiento. Aquí no tenemos los detalles de ese caso, pero creo que habría que investigarlo."
+37.11|"....."  Quien llamaba no contestó.
+37.12|"....."
+37.13|"...J.B., soy yo..."  Al otro lado del teléfono se oía la voz de Norma Bradley. Le temblaba la voz.
+37.14|"J.B.... te espero... en Arlington... ante la tumba de Kennedy."  Norma solo dijo eso y colgó.
+37.15|La llamada se cortó ahí.
+0A.00|J.B. prestó atención a la música que sonaba en el bar. El bourbon, bebido al son de aquella música de jazz, sabía al sueño americano y a sus fracasos.
+0B.00|J.B. estaba en su habitación del hotel.
+0C.00|J.B. salió de la habitación.
+0D.00|J.B. se marchó de allí.
+30.00|¿Guardar cómo va la investigación?
+2F.00|¿Cargar una investigación guardada?
+31.00|Se muestra cómo va la investigación.
+31.01|J.B. repasó cómo iba la investigación.
+07.06|Para J.B., el culpable es Dolly Edwards.
+07.07|Para J.B., el culpable es Frederick Edwards.
+07.08|Para J.B., el culpable es Jay Edwards.
+07.09|Para J.B., el culpable es Gloria Forrest.
+07.10|Para J.B., el culpable es Daryl Wilcox.
+07.11|Para J.B., el culpable es Jessica Elliott.
+07.12|Para J.B., el culpable es Lindy Leafield.
+07.13|Para J.B., el culpable es Dave Ryan.
+07.14|Para J.B., el culpable es Nelson Melville.
+07.15|Para J.B., el culpable es John Hamilton.
+07.16|Para J.B., el culpable es Norma Bradley.
+07.17|Para J.B., el culpable es Alfred Schultz.
+07.18|Para J.B., el culpable es Max Bresman.
+07.19|Para J.B., el culpable es Ron Kramer.
+07.20|Para J.B., el culpable es Douglas Adams.
+07.21|Para J.B., el culpable es Oliver Ritz.
+07.22|Para J.B., el culpable es M. Murady.
+07.23|Para J.B., el culpable es Florence Young.
+07.24|Para J.B., el culpable es George Henderson.
+07.25|Para J.B., el culpable es Brian Woolrich.
+07.26|Para J.B., el culpable es Robert Maxwell.
+07.27|Para J.B., el culpable es Ginny Brock.
+07.28|Para J.B., el culpable es Richard Brenner.
+07.29|Para J.B., el culpable es Alan Heywood.
+07.30|Para J.B., el culpable es Mickey Wenders.
+07.31|Para J.B., el culpable es Rachel Elliott.
+07.32|Para J.B., el culpable es Graham Young.
+07.33|Para J.B., el culpable es Jack Johnson.
+07.34|Para J.B., el culpable es Ruth Schmidt.
+07.35|Para J.B., el culpable es Maria Ferraro.
+07.36|Para J.B., el culpable es Donald Mohler.
+07.37|Para J.B., el culpable es Betty Mohler.
+07.38|Para J.B., el culpable es Dolly Edwards.
+07.39|Para J.B., el culpable es Frederick Edwards.
+07.40|Para J.B., el culpable es Jay Edwards.
+07.41|Para J.B., el culpable es Gloria Forrest.
+07.42|Para J.B., el culpable es Daryl Wilcox.
+07.43|Para J.B., el culpable es Jessica Elliott.
+07.44|Para J.B., el culpable es Lindy Leafield.
+07.45|Para J.B., el culpable es Dave Ryan.
+07.46|Para J.B., el culpable es Nelson Melville.
+07.47|Para J.B., el culpable es John Hamilton.
+07.48|Para J.B., el culpable es Norma Bradley.
+07.49|Para J.B., el culpable es Alfred Schultz.
+07.50|Para J.B., el culpable es Max Bresman.
+07.51|Para J.B., el culpable es Ron Kramer.
+07.52|Para J.B., el culpable es Douglas Adams.
+07.53|Para J.B., el culpable es Oliver Ritz.
+07.54|Para J.B., el culpable es M. Murady.
+07.55|Para J.B., el culpable es Florence Young.
+07.56|Para J.B., el culpable es George Henderson.
+07.57|Para J.B., el culpable es Brian Woolrich.
+07.58|Para J.B., el culpable es Robert Maxwell.
+07.59|Para J.B., el culpable es Ginny Brock.
+07.60|Para J.B., el culpable es Richard Brenner.
+07.61|Para J.B., el culpable es Alan Heywood.
+07.62|Para J.B., el culpable es Mickey Wenders.
+07.63|Para J.B., el culpable es Rachel Elliott.
+07.64|Para J.B., el culpable es Graham Young.
+07.65|Para J.B., el culpable es Jack Johnson.
+07.66|Para J.B., el culpable es Ruth Schmidt.
+07.67|Para J.B., el culpable es Maria Ferraro.
+07.68|Para J.B., el culpable es Donald Mohler.
+07.69|Para J.B., el culpable es Betty Mohler.
+07.70|Para J.B., el culpable es Dolly Edwards.
+07.71|Para J.B., el culpable es Frederick Edwards.
+07.72|Para J.B., el culpable es Jay Edwards.
+07.73|Para J.B., el culpable es Gloria Forrest.
+07.74|Para J.B., el culpable es Daryl Wilcox.
+07.75|Para J.B., el culpable es Jessica Elliott.
+07.76|Para J.B., el culpable es Lindy Leafield.
+07.77|Para J.B., el culpable es Dave Ryan.
+07.78|Para J.B., el culpable es Nelson Melville.
+07.79|Para J.B., el culpable es John Hamilton.
+07.80|Para J.B., el culpable es Norma Bradley.
+07.81|Para J.B., el culpable es Alfred Schultz.
+07.82|Para J.B., el culpable es Max Bresman.
+07.83|Para J.B., el culpable es Ron Kramer.
+07.84|Para J.B., el culpable es Douglas Adams.
+07.85|Para J.B., el culpable es Oliver Ritz.
+07.86|Para J.B., el culpable es M. Murady.
+07.87|Para J.B., el culpable es Florence Young.
+07.88|Para J.B., el culpable es George Henderson.
+07.89|Para J.B., el culpable es Brian Woolrich.
+07.90|Para J.B., el culpable es Robert Maxwell.
+07.91|Para J.B., el culpable es Ginny Brock.
+07.92|Para J.B., el culpable es Richard Brenner.
+07.93|Para J.B., el culpable es Alan Heywood.
+07.94|Para J.B., el culpable es Mickey Wenders.
+07.95|Para J.B., el culpable es Rachel Elliott.
+07.96|Para J.B., el culpable es Graham Young.
+07.97|Para J.B., el culpable es Jack Johnson.
+07.98|Para J.B., el culpable es Ruth Schmidt.
+07.99|Para J.B., el culpable es Maria Ferraro.
+07.100|Para J.B., el culpable es Donald Mohler.
+07.101|Para J.B., el culpable es Betty Mohler.

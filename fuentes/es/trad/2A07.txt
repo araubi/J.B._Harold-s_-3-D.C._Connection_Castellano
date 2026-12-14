@@ -1,0 +1,74 @@
+0B.00|J.B. entró en la tienda y preguntó por Jessica Elliott. «¿Es usted quien quiere verme?».  Ante J.B. apareció una joven.
+0B.01|Al entrar J.B. en la tienda, Jessica Elliott le vio y se acercó.
+0C.00|J.B. salió de Camelot Alley.
+0E.00|Era una rubia preciosa, de esas mujeres que saben muy bien lo que los demás piensan de su aspecto.
+0E.02|Jessica miró fijamente a J.B.
+0F.00|J.B. abrió la placa y se la enseñó.|«Un detective de Liberty Town... Sí, soy Jessica Elliott. ¿Qué quiere?».
+10.00|J.B. decidió escuchar a Jessica.
+11.00|«¿Lo del padre de Freddy? Lo siento, pero eso no tiene nada que ver conmigo. No tengo nada que contarle».  Jessica lo dijo con un tono sorprendentemente frío.
+11.01|«Por mucho que me lo pregunte, es lo mismo. No tengo nada que contarle sobre eso».
+11.02|«Yo no sé nada».
+11.04|«Señor Harold, ¿han cogido al que mató al padre de Frederick?».
+11.05|«Yo no sé nada».
+11.09|«¿De qué habla? No tengo ni idea».
+11.13|«Yo no sé nada».
+12.00|«Nunca he visto al padre de Freddy. Y Freddy tampoco me hablaba mucho de su padre».
+13.00|«Señor Harold, ¿no? ¿Cómo ha sabido que trabajo aquí? ¿Se lo dijo Freddy?».
+13.01|«Bueno, da igual quién le hablara de mí, pero lo del padre de Freddy me está causando muchas molestias. Por favor, no vuelva por aquí».
+13.02|«Ya le pedí que no volviera. ¿Por qué viene a hacerme preguntas?».
+13.03|«Para mí, Freddy era un buen amigo. Es muy buena persona, pero no siento nada especial por él».
+13.04|«Creo que en la universidad hay que divertirse a tope. Por eso quiero salir con mucha gente... Lo de Freddy es solo una de tantas».
+13.05|«Márchese, por favor. Me está molestando».
+13.06|«¿El nombre de la mujer del bar que iba detrás de Freddy? No, no sé cómo se llama. Solo que Daryl me dijo que Freddy era de los que andaban con mujeres de esas y que mejor no saliera con él».
+13.07|«Rachel me lo soltó: que yo, cuando salgo con un chico, siempre pienso en lo que gano o pierdo...».
+13.08|«Sí... con todo esto, yo también he cambiado un poco de idea. Querer a alguien no es hacer cuentas... Porque estoy preocupada por Frederick».
+13.09|«Señor Harold, ¿qué va a ser de Freddy?».
+13.12|«Yo... la noche que mataron al padre de Freddy había quedado con él. Quedamos a las 7 en el Monumento a Lincoln. Pero al poco rato nos peleamos. Por... la mujer del bar que iba detrás de Freddy».
+13.13|«El mechero que le di se lo regaló esa mujer a Freddy. Aquel día, después de separarme de Freddy, me fui derecha a casa, pero luego pasó lo que pasó... y ya no supe qué hacer».
+13.14|«Señor Harold, ¿cómo está Freddy?».
+13.15|«Dejaré pasar un poco de tiempo y luego iré a verle».
+35.00|Dicho esto, Jessica Elliott salió del bar.
+08.00|Quien esperaba a J.B. era Jessica Elliott. «Señor Harold, al final... Frederick me tiene preocupada... y he venido porque quiero contarle la verdad...».
+35.00|Dicho esto, Jessica salió del bar.
+1E.00|«Ya se lo dije. Nunca he visto al padre de Freddy».
+1E.04|«¿La madre de Freddy? He oído que ha venido a Washington, pero no la he visto».
+1E.08|«Solo somos amigos. Me da mucha pena que se haya visto metido en eso, pero yo no puedo hacer nada».
+1E.12|«El hermano de Freddy. ¿Le ha preguntado por mí?».
+1E.16|«Freddy me habló de ella, pero nunca la he visto».
+1E.20|«Daryl es amigo de Freddy. ¿Ha hablado con él?».
+1E.21|«Señor Harold, es difícil de decir, pero a Daryl le gusto... Eso dice él. Y no sé qué hacer».
+1E.24|«No la conozco».
+1E.28|«¿El dueño del Stardust? Sí, le conozco. Entre los estudiantes de por aquí, no hay ni uno que no haya ido a ese bar».
+1E.32|«La que se ve a veces en el Stardust. He oído que vive con el dueño».
+1E.36|«No le conozco».
+1E.40|«No conozco a esa persona».
+1E.44|«No le conozco».
+1E.48|«No le conozco».
+1E.52|«No le conozco».
+1E.56|«Rachel se ha ido a casa».
+1E.57|«Con todo esto, siento que ella me ha enseñado algo».
+1E.60|«No le conozco».
+1E.64|«No conozco a esa persona».
+1E.68|«¿Ruth Schmidt? Sí, la conozco. Hablé con ella en una fiesta de unos compañeros de clase».
+1E.69|«Ahora que lo dice, una vez Daryl me preguntó la dirección del lobbista para el que trabaja ella. En aquel momento no le di importancia, pero ahora me pregunto por qué me lo preguntaría así, de repente».
+1E.72|«No le conozco».
+1F.00|«¿La noche del crimen? Estaba en casa. ¿Qué? ¿Que si no había quedado con Freddy? Qué va. Esa noche no le vi».
+1F.03|«Cuando mataron a ese lobbista, yo estaba aquí trabajando».
+1F.06|«¿Eh? A esa hora estaba en mi habitación».
+1F.09|«Me llevé un buen susto. Pero si de verdad encontraron el arma en el cuarto de Freddy, no me queda más remedio que creer a la policía».
+1F.10|«Así que ya no sospechan de él... Me alegro».
+1F.12|«En lo que me queda de universidad, quiero llevarme solo buenos recuerdos. No quiero recuerdos desagradables».
+1F.15|«Vivo con mis padres y mi hermana pequeña».
+1F.18|«Empecé a trabajar en esta boutique hace medio año. El trabajo me gusta».
+1F.21|«¿Que si le llamé por teléfono? No, yo no he hecho eso».
+1F.24|«Claro que hay un chico que me gusta. Pero para mí el amor y el matrimonio son cosas distintas. Así que, por muy buena persona que sea alguien, eso solo no basta para enamorarme».
+1F.27|«Nunca he tenido una pistola en la mano».
+25.00|«Yo no sé nada».
+25.08|«No tengo ni idea».
+25.12|«No sé nada».
+25.18|«La mujer que le regaló ese mechero a Frederick le hacía también un montón de regalos más».
+25.22|«Yo no sé nada».
+25.26|«No tengo ni idea».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|J.B. miró por la tienda, pero no parecía haber nadie más con quien hablar.
+26.01|«Molesta a la tienda. No se pasee por aquí».

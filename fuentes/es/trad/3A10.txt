@@ -1,0 +1,100 @@
+34.00|Detrás de J.B. sonó una voz. Al volverse hacia ella, J.B. vio allí al taxista que había conocido en el Monumento a Lincoln.
+0B.00|J.B. entró en el monumento y se acercó a los pies de la enorme estatua blanca de Lincoln. Entonces, un negro corpulento que estaba a su lado le habló de repente. «Hola, qué buen día, ¿eh? ¿Tú también estás de paseo?».
+0B.01|Ante J.B. apareció Nelson.
+0B.02|«Hombre, eres tú».  Allí estaba Nelson.
+0B.03|«J.B., has venido».  Apareció Nelson.
+0B.04|«Vaya, otra vez nos encontramos. ¿Qué haces tú por aquí?».
+3B.00|«Te has tomado en serio lo que te dije. Gracias, J.B.».
+3B.01|Dicho esto, Nelson le sonrió a J.B.
+0C.00|J.B. se marchó de D.C. Taxi.
+0D.00|J.B. dejó a Nelson y se marchó de allí.
+0E.00|El hombre era alto y ancho de hombros. Hablaba de forma algo brusca, pero sin mala intención.
+0E.01|Nelson miraba a J.B. con una sonrisa.
+0F.00|«¿Eres turista? Si quieres, te enseño Washington en mi taxi. La Casa Blanca, el Capitolio, Arlington, el Jefferson... El recorrido que tú quieras. Te hago buen precio».
+0F.01|«¿Qué...? ¿No eres turista? Vaya... bueno, qué se le va a hacer. Mala suerte la mía con a quién le hablo. ¿Qué? ¿Mi nombre? Ah, soy Nelson Melville, un pobre diablo».
+11.00|«¿Qué? ¿Que si sé lo del hombre que mataron ante la tumba de Kennedy? Claro que lo sé. Mataron a un jefe de policía de algún pueblo, ¿no? Aunque no lo parezca, yo también leo el periódico».
+11.01|«¿Así que también trabajas aquí? Qué tío más serio. ¿Qué? ¿Has encontrado alguna pista en este parque?».
+11.02|«No, no me preguntes por el caso, que no sé nada. Pero vaya oficio duro el de detective. Uno tan vago como yo no podría ni de broma. Ja, ja, ja».
+12.00|«¿Qué? ¿Que si conozco a este hombre? Pues no, no me suena. Pero ¿por qué haces esto? No serás detective... ¡Ya lo tengo, lo eres! Esta sí que es buena. Toparme con un detective aquí, ja, ja, ja».
+13.00|«Entonces te voy a dar un buen consejo. Ve a una floristería que se llama "Arlington Shop", a la entrada del cementerio de Arlington. A lo mejor el tipo de la cara rara de allí te cuenta algo interesante».
+13.01|«Pero qué mal ojo tengo para la gente. Hablarle a un detective... es para reírse. Buscaré cliente en otro sitio. Hasta luego, ya nos veremos si el destino quiere».
+13.02|«¿Que qué hago aquí? Pasear, hombre, pasear. Con un día tan bueno, como para ponerse a trabajar. Por cierto, ¿cómo te llamas? Vaya, J.B. Harold... Así que te llamas J.B.».
+13.03|«Oye, Harold... ¿o era señor Harold? ¿Qué? ¿Que te llame J.B.? Vale, ya nos conocemos, ¿eh? Por cierto, J.B., últimamente me aburro como una ostra. No pasa nada interesante. ¿No habrá algo emocionante por ahí?».
+13.04|«Oye, estoy bastante en forma, ¿eh? Aunque no lo parezca, antes jugaba al fútbol americano. Pero en un partido me destrozaron el hombro en un placaje. Me retiré justo cuando empezaba. Ay, me gustaría hacer algo que me encendiera como el fútbol».
+13.05|«Me caes bien. No sé por qué, pero mirándote me acuerdo de las agallas que tenía antes. Oye, ¿qué te parece? Te propongo una cosa: ¿me dejas ayudarte a investigar ese caso?».
+13.06|«Conozco D.C. como la palma de mi mano. Y con ese cacharro de coche puedo seguir a quien te parezca sospechoso. Oye, J.B., si de verdad quieres encontrar al asesino, pásate por "D.C. Taxi", donde trabajo. Te espero».
+35.00|Dicho esto, el hombre que dijo llamarse Nelson desapareció de la vista de J.B.
+1E.00|«A ese hombre solo lo conozco por los periódicos. Vaya, ¿así que trabajabas a sus órdenes?».
+1E.04|«No la conozco».
+1E.08|«Es el hijo, el asesino, ¿no? Los chavales de hoy, no hay quien sepa qué piensan... ¿Qué? ¿Que no? ¿En serio? ¿Que no es el asesino? Ya veo, por eso te esfuerzas tanto en investigar el caso... Vaya, chapó. Eres todo un hombre».
+1E.12|«No le conozco».
+1E.16|«No la conozco».
+1E.20|«No le conozco».
+1E.28|«No le conozco».
+1E.32|«¿Has ido a verle? Me alegro. Que me hicieras caso y fueras a verlo... Oliver es colega mío. ¿No te contó nada? Me dijo que aquel día había visto algo en el cementerio».
+1E.36|«No la conozco».
+1E.44|«No le conozco».
+1E.60|«¿Conoces a ese poli...? Bueno, a Kramer. Parece despistado, pero se entera de todo, y dicen que conoce a mucha gente en la policía. La verdad, me ha echado una mano unas cuantas veces».
+1F.00|«¿Que qué hacía yo la noche del crimen? Déjalo. Yo no tengo nada que ver con el caso».
+1F.09|«Estoy soltero. ¿Tú ya tienes mujer? ¿Ah, sí? ¿Tú también estás como yo...? Las mujeres de hoy no tienen ojo. Con lo buenos mozos que somos tú y yo, y aquí estamos, solos».
+1F.12|«Lo de taxista no tiene mucha gracia. Encima, con ese cacharro no hay quien coja clientes, y el negocio está fatal».  Nelson señaló el coche amarillo aparcado al otro lado de la calle.
+1F.15|«¿Una llamada? No recuerdo haberte llamado por teléfono».
+1F.18|«Aunque no lo parezca, odio las cosas peligrosas».
+25.00|«Yo no sé nada».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|No había nadie más que ellos dos.
+17.00|«J.B., tú crees que el niño bien ese, Frederick, no es el asesino, ¿verdad? Pero si el culpable es otro, ¿quién demonios será?».
+17.01|«¿Cómo era ese jefe tuyo? Si te esfuerzas tanto por encontrar al asesino, sería un buen hombre».
+17.02|«¿Tú quién crees que es el asesino?».
+17.04|«¿Qué? ¿Que han matado a Henderson? ¿Es verdad?... Yo creía que ese tipo era el que mató a tu jefe. ¿Quién lo habrá matado?».
+17.05|«¿Quién habrá matado a Henderson, y por qué?».
+17.12|«¿Qué tendrá que ver un caso tan antiguo con este?».
+19.00|«J.B., si puedo hacer algo, tú dímelo. Yo también te puedo ser útil».  J.B. decidió pedirle a Nelson que siguiera a alguien.
+19.01|«¡Entendido, J.B.! Me pongo ahora mismo a seguirlo».  Nelson salió a hacer el seguimiento.
+19.02|J.B. se marchó de D.C. Taxi.
+19.03|J.B. no eligió a nadie para que Nelson lo siguiera.
+19.04|«J.B., creo que no sirve de nada seguir más a ese tipo».
+19.05|«J.B., si lo sigo tantas veces se va a dar cuenta. ¿No hay otra forma de investigarlo?».
+19.06|J.B. dejó de pedirle a Nelson que siguiera a gente.
+32.00|«La madre de Frederick fue a comprar por el barrio y luego pasó por el piso de su hijo. Pero salió enseguida y volvió a casa de Gloria».
+32.02|«Frederick no puso un pie fuera de su piso».
+32.04|«El niño bien fue a una librería y a una tienda de discos del barrio, paseó un poco por la ciudad y volvió a su piso».
+32.06|«Esperé a esa mujer delante del hospital, pero por mucho que esperé, no salió».
+32.08|«Salió varias veces del edificio del Congreso, pero lo siento, le perdí la pista».
+32.10|«No conseguí encontrar a esa chica».
+32.12|«Esperé a esa mujer en el vestíbulo del hotel, pero mientras estuve allí no bajó».
+32.14|«El chaval solo fue a llevar una pizza a un edificio de la avenida Louisiana».
+32.20|«Estuve todo el rato esperando delante de la casa, pero ella no salió».
+32.22|«Seguir a ese tipo es una paliza. Aparece y desaparece: el puerto deportivo, su oficina, inmobiliarias de varios edificios... no paró quieto».
+32.24|«Lo siento, J.B. Me dio esquinazo por el camino. Se nota que es del FBI».
+32.25|«J.B., ese tipo parecía estar vigilando una tienda de Georgetown que se llama "Mohler's Store". ¿Habrá allí alguien relacionado con el caso?».
+32.26|«Ese hombre fue a comer a un restaurante del barrio. Y a la vuelta llevaba en brazos una montaña de bolsas de patatas fritas. ¿Se las comerá todas él solo?».
+32.28|«Salió con un cliente de la tienda y se tomaron algo en una cafetería cercana».
+32.30|«Oliver fue un momento a su casa y volvió enseguida».
+32.32|«Ese tipo es sospechoso. Iba y venía entre la droguería y su piso, mirando con miedo por si alguien lo seguía. Lo mires como lo mires, algo raro le pasa».
+32.34|«Esa mujer solo fue a una peluquería del barrio».
+32.35|«J.B., a esa mujer le pasa algo. Al volver a su piso salió otra vez, la seguí y fue al mercado de pescado de la orilla del Potomac. Y allí estaba, dando vueltas por el mercado con un oso de peluche en brazos».
+32.36|«Ese hombre no paraba de salir, y se vio con un tipo de mirada afilada».
+32.38|«Cuando fui a su despacho, ese hombre ya se había ido».
+32.40|«Estuve esperando delante de la casa sin moverme, pero no salió».
+32.42|«Ella estuvo comprando en una perfumería cerca de la oficina».
+32.44|«Parece que estaba dentro del hospital, pero no lo encontré».
+32.46|«Salió a algún sitio en el coche de reportajes, pero volvió enseguida».
+32.48|«Ese tipo está recorriendo una a una las otras pizzerías de Pennsylvania».
+32.50|«Cuando llegué a la tienda, ya no estaba».
+32.52|«El abuelo fue a la puerta de un local de Georgetown llamado "Miss Monroe" y no sabía si entrar o no. Se le veía muy angustiado; al final se quedó allí plantado un rato y, sin entrar, volvió a la barbería».
+32.54|«Ese salió una vez, pero volvió enseguida».
+32.56|«Salió de la oficina y se fue de cita con su novio».
+32.58|«Estuvo comiendo en un restaurante del barrio».
+32.60|«El abuelo solo salió una vez. Parece que fue a llevar vino y pan a un vecino».
+32.62|«La abuela no se movió de la tienda ni un momento».
+32.64|«J.B., todavía no me has pedido que siga a nadie».
+15.00|«Me alegro de que hayas venido. Es como si estuviera a punto de empezar la temporada de fútbol. J.B., tú y yo vamos a pillar al asesino».
+15.01|«¿Qué? ¿Que si no me afecta al trabajo? Qué más da. Total, cuando subo a alguien al taxi, solo me atracan para quitarme la recaudación».
+15.02|«Este mes ya me han atracado tres veces. Subo a uno creyendo que es un cliente y por detrás me pone una pistola: si quieres vivir, suelta la pasta. Es como si trabajara para que ganen dinero los atracadores».
+15.03|«J.B., cuando me destrocé el hombro en un partido y tuve que dejar el fútbol, pensé que mi vida se había acabado. Desde entonces, hiciera lo que hiciera, pensaba que total, para qué. Pero en cuanto te conocí, todo eso se esfumó».
+15.04|«Mirándote, me parece que puedo volver a ser el de antes».
+15.05|«Oye, J.B., persiguiendo al asesino contigo me he dado cuenta de una cosa: aunque intentara olvidarlos, en el fondo de mi pecho los sueños y la esperanza seguían vivos».
+15.06|«Gracias, J.B. Tirar los sueños por la borda es muy fácil. Después de mucho tiempo, vuelvo a oír una voz dentro de mí: ¡enciende tu espíritu ante los problemas! ¡No te rindas!».
+15.07|«J.B., por eso quiero serte útil».  Nelson sonrió, algo avergonzado.
+15.08|«J.B., ánimo, vamos a pillar al asesino».

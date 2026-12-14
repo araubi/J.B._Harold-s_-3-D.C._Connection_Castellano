@@ -1,0 +1,7 @@
+0B.00|J.B. se detuvo ante un pequeño bar de estudiantes en una esquina de Georgetown.
+0B.01|J.B. llegó al "Stardust".
+0B.03|En el bar no había nadie. ¿Adónde habría ido John?
+0B.04|Cuando J.B. llegó al Stardust, John no estaba.
+0C.00|J.B. salió del Stardust.
+21.00|J.B. no quería pensar que en el Stardust hubiera algo relacionado con el caso.
+22.00|J.B. miró la barra. Allí estaba la pipa de John, muy gastada por el uso.

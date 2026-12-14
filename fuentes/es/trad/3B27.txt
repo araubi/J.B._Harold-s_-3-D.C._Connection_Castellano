@@ -1,0 +1,10 @@
+0B.00|J.B. se detuvo ante una pequeña droguería en las afueras de Georgetown.
+0B.01|J.B. llegó a Mohler's Store.
+0B.03|La puerta de la tienda estaba cerrada y había un cartel de "Vuelvo enseguida".
+0C.00|J.B. salió de Mohler's Store.
+21.00|J.B. registró la pequeña droguería. Pero, por desgracia, allí no encontró nada.
+21.02|J.B. miró debajo del mostrador de la caja. Allí había unos documentos en un sobre marrón.
+21.03|J.B. hojeó los documentos. El emblema del FBI y la firma del jefe Edwards... Eran los documentos de la investigación secreta que habían desaparecido.
+21.04|J.B. registró la tienda una y otra vez, pero no encontró ninguna prueba del caso.
+22.00|J.B. recorrió la tienda. En los estrechos estantes había toda clase de artículos, desde medicinas hasta cosas para la casa.
+26.00|J.B. decidió registrar el local.

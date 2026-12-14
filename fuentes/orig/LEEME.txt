@@ -1,0 +1,2 @@
+Copia aquí los tres discos japoneses originales con los nombres F1.dsk, F2.dsk y F3.dsk.
+Sus sumas SHA-1 están en el README.

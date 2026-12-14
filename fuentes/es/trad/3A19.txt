@@ -1,0 +1,127 @@
+36.00|La mujer echó a J.B. del local.
+0B.00|Al abrir J.B. la puerta del local, se le acercó una joven. Con mirada insinuante y voz zalamera, le dijo: «Bienvenido. Eres nuevo por aquí, ¿no?».
+0B.01|«Anda, eras tú».
+0B.02|«Ah, eras tú».
+0C.00|J.B. se marchó.
+0E.00|Era una rubia atractiva y guapa de cara, pero su maquillaje cargado y su ropa barata no eran precisamente elegantes.
+0E.02|Al ver a J.B., Florence se echó a llorar.¶
+0F.00|J.B. sacó la placa y se la enseñó. En ese momento, la mujer cambió de tono de golpe y le dijo, seca:  «Vaya, eres poli... ¡Lárgate! Aquí no hay nadie que haga nada para que tú lo investigues».
+10.00|J.B. decidió escuchar a Florence.
+11.00|«Qué pesado eres. ¿Qué quieres? ¿Qué? ¿El hombre que mataron en la tumba de Kennedy? No sé nada de eso».
+11.01|«Ya te he dicho que no lo sé».
+11.02|«No sé qué le pasó a ese tal Edwards, pero a mí no me importa».
+11.05|«¿Qué? ¿¡Que han matado al señor Henderson!? ¿Es verdad...?».
+11.06|«No tengo ni idea. Ni de por qué ha pasado algo así».
+11.09|«No lo sé».
+11.13|«¿De qué hablas?».
+12.00|«Este hombre... Tengo bastante buena memoria, pero no me acuerdo de ningún cliente con esa cara».
+13.00|«¿Mi nombre? Florence, Florence Young. Bonito, ¿eh? Oye, ¿por qué no dejas el trabajo y te diviertes un rato aquí? Te voy a tratar de maravilla».
+13.01|«¿Qué? ¿Eres amigo de Norma?... Vaya, haberlo dicho. Ahora que lo pienso, Norma decía algo de que un estudiante que conocía John se había metido en un lío. Ya, ¿así que tú investigas eso...?».
+13.02|«Oye, mirándote bien, eres guapo. Seguro que los como tú van por ahí haciendo llorar a las chicas. Anda, qué cara pones. Seguro que he dado en el clavo».
+13.03|«Oye, ¿a que me parezco a Marilyn Monroe? Me lo dijo el otro día un cliente. Que hasta tengo la misma figura que la Monroe...».
+13.04|«Es que en este local trabajan chicas que se parecen a Marilyn Monroe, como yo. Los hombres que vienen aquí siguen pensando, pasen los años que pasen, que no hay nada como una mujer tipo Monroe».
+13.05|«Me he puesto mala de repente. Le he pedido al jefe que me dejara irme pronto. Perdona que hayas venido para nada, pero estoy cansada. Vete».
+13.06|«No tengo nada que contarte. Vete».
+13.07|«Lo siento, pero odio el oficio de poli, eso de ir husmeando en la vida de la gente. Así que vete de una vez».
+13.08|«No tengo nada que contarte».
+13.09|«¿Qué se supone que he hecho? No quiero hablar más contigo, ni verte la cara. Por favor, vete».
+13.14|«Ya te lo he contado todo. No tengo nada más que contarte».
+13.15|«Papá no es el asesino. Solo me encubre porque cree que fui yo».
+3B.00|J.B. decidió apretar a Florence Young para que le contara la verdad.
+3B.01|«Yo...».  Florence iba a decir algo.
+1E.00|«¿El cliente del Stardust? ¿Es ese al que mataron el otro día? ¿Qué? ¿Que no? Ya... el que murió fue su padre. Bueno, a mí no me importa, pero pobre hombre».
+1E.01|«Nunca le he visto».
+1E.04|«No la conozco».
+1E.08|«No conozco a ese tío».
+1E.12|«¿Quién es? No le conozco».
+1E.16|«Nunca olvido a un cliente que me haya pedido aunque sea una vez. Pero nunca he tenido ningún cliente con ese nombre».
+1E.20|«¿John? ¿Conoces a John? Anda, ¿que sois amigos? ¿En serio? Que John, que odia la autoridad, tenga un amigo poli... cuesta creerlo».
+1E.24|«Norma es amiga mía. Por cierto, Norma me contó una vez que tenía un viejo amigo que se había hecho poli. ¿Eras tú?».
+1E.28|«No conozco a esa persona».
+1E.32|«No la conozco».
+1E.36|«¿Quién es?».
+1E.40|«El señor Henderson es de nuestros mejores clientes. Siempre trae a congresistas importantes. Tiene gracia, ¿eh? Gente que va de importante por ahí, en un antro de copas baratas como este. Pero en el fondo les encantan los sitios cutres como este».
+1E.43|«Oye, ¿por qué han matado al señor Henderson? Tú sabes algo, ¿verdad?».
+1E.44|«Es papá. Mi padre. No habrás venido a investigar a mi padre, ¿no? Ya habrá vuelto a irse sin pagar las copas por ahí... ¿Qué? ¿Que no? Ah, entonces vale».
+1E.46|«¿Qué se supone que ha hecho papá?».
+1E.47|«Papá no es capaz de matar a nadie».
+1E.48|«Jack solo piensa en el dinero. Para él, los clientes son billetes y nosotras, el cebo para pescarlos».
+1E.52|«No conozco a esa persona...».
+1F.00|«Esa noche estaba aquí trabajando, claro. Aquel día vino un cliente muy pesado y lo pasé fatal».
+1F.01|«¿Por qué me preguntas eso? ¿Quieres decir que tengo algo que ver con el caso? Lo siento, pero no sé nada».
+1F.03|«¿Que qué hacía? Mira, soy tan tonta que no me acuerdo ni de lo que hice hace una hora. Así que no me acuerdo de qué hacía cuando mataron al señor Henderson, claro».
+1F.06|«¿Union Station? Yo no he ido por allí».
+1F.09|«Me da igual a quién detengan».
+1F.10|«Ah... así que ya no sospechan de ese chico...».
+1F.12|«Mi familia es solo papá, que quiere más a la bebida que a su hija. ¿Su nombre? Graham Young. Por aquí todos le llaman "Graham el Borracho"».
+1F.15|«En realidad quería ser actriz. Anda, que no es mentira. Una vez me habló un productor de Broadway. De verdad, es verdad, ¿eh?».
+1F.18|«¿Una llamada? Me encanta pasarme horas al teléfono, pero no me acuerdo de haberte llamado».
+1F.21|«Gracias a Dios, siempre he tenido suerte con los hombres».
+1F.22|«A ti qué te importa quién me guste».
+1F.24|«Anda ya, ¿y ahora sales con la droga? El que se mete en eso está acabado. Y yo todavía no quiero acabar. Así que de esas cosas tan peligrosas, ni hablar».
+1F.27|«Mira que preguntas cosas raras. ¿Ahora peluches? Ah, los ositos monos que llevo a veces en brazos. Son mis herramientas de trabajo. Ya sabes, ¿no? A los hombres les pierden las chicas con un punto de niña».
+1F.30|«Yo no tengo cosas tan peligrosas».
+1F.31|«La pistola que encontraron en la tienda de papá... No, nada».  Florence iba a decir algo, pero se calló.
+1F.33|«Si hay algo que odio es el juego. Los que se vuelven locos por eso son lo peor».
+1F.36|«No hay que fiarse de los padres. Por haberte criado se creen con derecho a todo. Viven a costa de su hija como si nada».
+25.00|«¿Y eso qué? No sé nada».
+25.02|«¿Este no es el señor Henderson? El que está a su lado, ni idea de quién es».
+25.03|«De verdad, no lo sé».
+25.04|«¿Qué? ¿¡Una pistola encontrada en la tienda de papá!? Eso... será de papá, seguro».
+25.05|«...».
+25.06|«No tiene nada que ver conmigo».
+25.08|«¿Qué es eso?».
+25.10|«No sé nada».
+25.12|«No lo sé».
+25.18|«¿Y eso qué? No sé nada».
+25.22|«¡Ah, eso...!».  Florence se quedó sin palabras.
+25.23|«Yo... eso...».
+25.24|«No lo sé».
+25.26|«¿Qué es eso? No sé nada».
+25.27|«E-eso... no lo sé...».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Estoy sola».
+20.01|«¡Jefe! El poli quiere hablar con usted».
+20.03|«¿Qué? ¿Qué quieres de mí?».
+20.04|«El jefe ha salido».
+24.00|«¿Querías algo?».
+26.00|«Registra hasta que te quedes tranquilo».
+26.01|«Ni hablar».
+27.00|J.B. decidió seguir registrando.
+29.00|«No lo sé».
+29.03|«¿Y esto qué?».
+29.06|«Esto...».
+29.09|«No lo sé».
+29.12|«¿Y eso qué?».
+29.15|«No sé qué es eso».
+29.16|«Eso, yo...».
+29.18|«No sé qué es eso».
+29.21|«No tengo ni idea».
+29.24|«¿Y esto qué?».
+29.27|«Eso...».
+29.29|«Se lo regalé yo a Frederick».
+29.33|«Yo...».
+29.34|«Me lo pidió Gloria...».
+29.35|«No lo sé... de verdad».
+29.36|«No sé nada».
+29.39|«Eso...».
+29.40|«Eso... en el trato de la droga...».
+29.41|«Sí. A un hombre que tenía eso...».
+28.00|«No sé nada».
+28.01|«Que ya te he dicho que no sé nada...».
+28.02|«Eso...».
+28.03|«¿De qué hablas? No sé de qué me hablas».
+28.04|«Nadie me ha pedido nada...».
+28.05|«E-eso...».
+28.06|«¿De qué hablas?».
+28.07|«¡Vete ya!».
+28.08|«Sí... la que dejó la pistola en el cuarto de Frederick fui yo...».
+2A.00|«¿Qué se supone que he hecho?».
+2A.01|«Sí, la mujer que iba detrás de Frederick era yo».
+2A.02|«Pero ¿y qué? ¿Es que una mujer como yo no puede enamorarse de verdad de alguien?».
+2A.03|«Quería a Frederick de verdad. Por él habría hecho cualquier cosa... Le compraba todo lo que quería. Es lo único que se le ocurre a alguien como yo...».
+2A.04|«Si hice de mula de la droga para Gloria, fue porque quería dinero para gastármelo en Frederick. Pero no sirvió de nada... Frederick nunca iba a querer de verdad a una mujer como yo...».
+2A.05|«Yo siempre me he enamorado de verdad de los hombres... Pero ellos siempre decían que una mujer como yo no es para tomársela en serio...».
+2A.06|«La pistola que encontraron en la Barbería Roosevelt... la escondí yo. Es la pistola de papá. Desesperada, pensé en matar a Frederick y matarme yo también. Pero ella me lo impidió».
+2A.07|«Detective... no quería contárselo a nadie. Llamé al padre de Frederick y pensaba verle aquella noche. Pero quien vio al padre de Frederick no fui yo... La que fue a Arlington a ver a Walter Edwards en mi lugar fue ella...».
+2A.08|«Ella... después de ver a Edwards, me dijo que dejara aquella pistola en el cuarto de Frederick... Pero no fui capaz de dejarla en su cuarto. Sí, aquella noche quien vio a Edwards fue ella...».¶

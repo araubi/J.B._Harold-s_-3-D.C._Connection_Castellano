@@ -1,0 +1,67 @@
+0B.00|Ante J.B. apareció un joven negro.
+0B.01|Ante J.B. apareció Dave Ryan.
+0B.02|«Hola, señor Harold».  Apareció Dave Ryan.
+0E.00|El joven miraba fijamente a J.B. con sus ojos negros.
+0F.00|«¿Tú eres J.B.? Vaya, como eres detective, creía que serías alguien que da miedo, pero no pareces tan temible. Soy Dave Ryan, amigo de Jay. Jay me dijo por teléfono que a lo mejor venías».
+10.00|J.B. decidió escuchar a Dave.
+11.00|«Es horrible. Que hayan matado al padre de Jay...».
+11.01|«Tú eres detective, ¿no? Coge pronto al que de verdad mató al padre de Jay».
+11.04|«Dicen que ya se sabe que Frederick no es el asesino».
+11.05|«No sé nada».
+11.09|«No lo sé».
+11.13|«Nunca lo había oído».
+12.00|«¿Que si vi al padre de Jay el día del crimen? Qué va, ni sabía que el padre de Jay estaba en Washington».
+13.00|«Hasta el año pasado vivía en Liberty Town. Iba al mismo instituto que Jay. Pero mi madre se divorció. Así que nos vinimos a Washington, donde vive su familia».
+13.01|«Aunque es la tercera vez que se divorcia mi madre. Qué mala suerte tiene con los hombres».
+13.02|«¿Te gusta el béisbol? Soy un fanático de los Baltimore Orioles. Yo juego al béisbol. De mayor seré bateador de home runs en las grandes ligas, ya verás».
+13.03|«Empecé con el béisbol cuando mi madre se divorció la primera vez. Dicen que mi padre de verdad era un loco del béisbol. No sé dónde estará ni qué hará, pero a lo mejor lo del béisbol lo llevo en la sangre».
+13.04|«Señor Harold, Jay está más tocado de lo que parece. Siempre se estaba quejando, pero en el fondo quería a su padre. Lo sé. Yo también, diga lo que diga, no puedo odiar a mi madre».
+13.05|«Señor Harold, coge pronto al que mató a su padre, aunque sea por Jay».
+13.06|«Dicen que gracias a ti se ha sabido que Frederick era inocente. Bien hecho».
+13.07|«Señor Harold, coge pronto al que mató al padre de Jay».
+0C.00|J.B. salió de "Eagle Champion".
+1E.00|«El padre de Jay era jefe de policía, ¿no? Siempre tenía cara de pocos amigos. Cuando estaba en casa, no me apetecía nada ir a jugar con Jay».
+1E.04|«Jay me cae genial, pero, la verdad, a su madre no la soporto».
+1E.08|«Hace mucho, volviendo del entrenamiento de béisbol, me caí de la bici y me hice daño en la pierna. Frederick me llevó a cuestas hasta casa sin decir nada. Todavía me acuerdo».
+1E.12|«Va un poco de chulito, ¿verdad? Sí, siempre quiere quedar bien. Pero es mucho más torpe de lo que parece, y es buen tío de verdad».
+1E.16|«¿La amiga de la madre de Jay? No, nunca la he visto».
+1E.20|«¿El amigo de Frederick? Sí, vino una vez con Frederick. No le gustan los negros. Me di cuenta enseguida».
+1E.24|«Claro que la conozco. Es la novia de Frederick, ¿no? Es su tipo. Rubia, niña bien, empollona... Por aquí no hay chicas así».
+1E.28|«No le conozco».
+1E.32|«No le conozco».
+1E.36|«No le conozco. ¿Quién es ese?».
+1E.40|«Nunca he oído ese nombre».
+1E.44|«No conozco a nadie con un nombre tan raro».
+1E.48|«¿No será la del "Miss Monroe"? ¡Lo sabía! Yo lo conozco. Mi tío me llevó una vez a escondidas, solo una. Aquello mola. Lleno de chicas guapas».
+1E.49|«Por cierto, una vez vi a esa mujer andando con Frederick».
+1E.52|«No le conozco».
+1E.56|«Mi tío es el hermano pequeño de mi madre. Parece duro, pero es buena gente. Y la pizza que hace es la mejor de Washington».
+1E.60|«Esa es la hermana de la novia de Frederick, la tal Jessica, ¿no? La he visto antes por aquí. ¿Qué? ¿Que es mi tipo? Qué va, esa... no me gusta».
+1E.64|«No conozco a esa persona».
+1F.00|«¿La noche que mataron al padre de Jay? Estaba en casa».
+1F.03|«Cuando pasó eso, yo estaba aquí, en el local».
+1F.06|«Estaba aquí».
+1F.09|«Me quedé de piedra. No me lo podía creer».
+1F.10|«Ya decía yo que Frederick no era el asesino».
+1F.12|«No se me dan bien los estudios. Si la profe fuera una rubia guapa, a lo mejor ir a clase sería más divertido. Pero, con mi mala suerte, mi tutor es un cuarentón con cara de gorila».
+1F.15|«Por ahora, mi única familia es mi madre».
+1F.18|«De mayor voy a ser jugador de béisbol, seguro».
+1F.21|«¿Una llamada? Yo no te he llamado».
+1F.24|«Dicen que, de jovencitas, a las chicas les gustan los ligones como Jay. Bueno, ya verán lo que valgo cuando crezcan».
+1F.27|«Yo no tengo pistola».
+25.00|«No sé nada».
+25.04|«Una pistola... ¿Es tuya? Déjame disparar a mí también».
+25.06|«De pistolas sé un montón. Esta es una Colt Mark IV 80, ¿a que sí?».
+25.08|«No sé nada».
+25.12|«Esto lo ha usado un yonqui».
+25.14|«No lo sé».
+25.16|«No lo sé».
+25.18|«No es mío».
+25.22|«¿Eso no será cocaína?».
+25.24|«No sé nada».
+25.28|J.B. todavía no tenía ninguna prueba.
+26.01|«No registres el local por tu cuenta. Mi tío me va a echar la bronca».
+20.00|«Ahora estoy solo».
+20.01|«¿Buscas a mi tío? Voy a llamarle».
+20.03|Ante J.B. apareció Dave Ryan.
+20.04|«Mi tío no está».

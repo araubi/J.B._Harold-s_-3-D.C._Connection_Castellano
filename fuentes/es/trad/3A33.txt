@@ -1,0 +1,59 @@
+0B.00|«Buenas».  En el mostrador de la droguería estaba sentada una anciana con gafas.
+0B.01|J.B. entró en la tienda. Allí estaba Betty Mohler.
+0C.00|J.B. salió de la droguería.
+0E.00|La anciana estaba sentada al fondo del mostrador, con aire ausente.
+0F.00|J.B. sacó la placa del bolsillo y se la enseñó. La vieja le lanzó una mirada fulminante por encima de las gafas y dijo:  «¿Qué quiere?».
+10.00|J.B. decidió escuchar a Betty.
+11.00|«¿De qué habla? Yo no sé nada».
+11.01|«¿El hombre que mataron ante la tumba de Kennedy? No sé nada».
+11.02|«Por mucho que me lo pregunte, es lo mismo. No sé nada».
+11.03|«Si no lo sé, no puedo contestarle».
+11.05|«No sé nada de ese caso».
+11.06|«Por mucho que me lo pregunte, lo que no sé, no lo sé».
+11.09|«¿El taxista que mataron en Union Station? ¿Y eso qué tiene que ver?».
+11.10|«No sé nada. Aquí no hay nadie que tenga que ver con eso».
+11.13|«¿De qué habla?».
+12.00|«No conozco a ese hombre».
+13.00|«Llevamos el negocio honradamente. Aquí no hay nadie a quien tenga que investigar la policía. ¿Qué? ¿Mi nombre?... Betty Mohler».
+13.01|«¿No ha venido a comprar? Si no quiere nada, márchese».
+13.02|«No tengo nada que contarle».
+13.03|«Márchese de una vez».
+13.04|«¿Por qué viene aquí? No hemos hecho nada malo. Márchese».
+13.05|«¿Qué se supone que hemos hecho? Márchese».
+13.06|«No quiero ni verle la cara».
+13.14|«Murady se ha ido».
+13.15|Betty Mohler lo dijo con tristeza.
+1E.00|«No conozco a ese hombre».
+1E.04|«No la conozco».
+1E.12|«¿La señorita Forrest? ¿Conoce usted a la señorita Forrest?».
+1E.16|«No le conozco».
+1E.28|«No le conozco».
+1E.32|«Es empleado de la tienda. ¿Qué se supone que ha hecho Murady? Trabaja aquí recomendado por la señorita Forrest, la del Hospital Metropolitan. Murady no ha hecho nada malo».
+1E.36|«No le conozco».
+1E.40|«No conozco a ese hombre».
+1E.44|«No le conozco».
+1E.48|«No le conozco».
+1E.52|«Es mi marido. ¿Me va a decir que ha hecho algo? Lo que faltaba».
+1F.00|«Estuve aquí todo el tiempo».
+1F.03|«Estaba aquí».
+1F.06|«Estaba aquí».
+1F.09|«Quiero vivir tranquila con Donald hasta que me muera».
+1F.12|«Mi único hijo, Jimmy, murió en Vietnam».
+1F.15|«Llevamos esta tienda entre los dos, como podemos. No le causamos problemas a nadie».
+1F.18|«No recuerdo haberle llamado».
+1F.21|«Jimmy me escribía desde Vietnam. En la última carta que me escribió el chico decía... mamá, no quiero morir... Poco después murió en un bombardeo».
+1F.24|«¿De qué habla?».
+1F.27|«No sé nada».
+25.00|«No quiero ver eso».
+25.02|«No sé nada».
+25.24|«Eso lo tenía ahí mi marido. No se lo lleve por su cuenta».
+25.26|«No sé nada».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«En la tienda solo estoy yo».
+20.01|J.B. le dijo a Betty que quería hablar con alguien más.
+20.03|«¿Qué? ¿Qué quiere de mí?».
+20.04|«No hay nadie más que yo».
+24.00|«¿Qué pasa?».
+27.00|J.B. decidió seguir registrando.
+26.00|«Registre hasta que se quede tranquilo».
+26.01|«Me niego».

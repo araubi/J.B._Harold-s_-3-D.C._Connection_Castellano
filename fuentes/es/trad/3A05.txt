@@ -1,0 +1,150 @@
+0B.00|J.B. pidió en la recepción del hospital que avisaran a Gloria Forrest. Ante J.B. apareció una mujer.
+0B.01|Ante J.B. apareció Gloria Forrest.
+0C.00|J.B. se despidió de Gloria y se fue.
+0E.00|Era una mujer de sonrisa dulce.
+0E.02|Gloria bajó la mirada con tristeza.¶
+0F.00|J.B. sacó la placa, se la enseñó y se presentó.  «Vaya, usted es el detective Harold, de Liberty Town. Encantada, soy Gloria Forrest. Dolly me ha hablado de usted. Dicen que es un detective formidable».
+10.00|J.B. decidió escuchar a Gloria.
+11.00|«Sí, todo esto me ha dejado sin palabras... No sé ni qué decirle a Dolly para consolarla».
+11.01|«Señor Harold, la verdad es que el día antes del crimen Walter vino a verme aquí de repente. Era la primera vez y me sorprendió mucho. Pero solo me preguntó cómo estaba Frederick últimamente y se fue enseguida. Parecía muy cansado».
+11.02|«Sí, mientras estuvo en Washington solo le vi el día antes del crimen. El día que pasó no vi a Walter».
+11.04|«Señor Harold, ¿por qué me pregunta tanto por el caso? Por mucho que me pregunte, no sé nada».
+11.05|«¿Qué? ¿¡Que han matado a George!? ¿Es verdad?».
+11.06|«Señor Harold, ¿por qué han matado a George?».
+11.07|«No tengo ni idea de por qué le han matado».
+11.08|«...».
+11.09|«¿Un taxista asesinado en Union Station? ¿De qué habla? Es la primera noticia que tengo».
+11.10|«Señor Harold, no sé nada».
+11.11|«De verdad que no sé nada. No tengo nada que contarle».
+11.12|«Señor Harold, ¿por qué me pregunta eso a mí?».
+11.13|«¿Los asesinatos en serie de Atlantic City de hace 15 años? Pues no, no sé nada».
+11.14|«De verdad, no sé nada».
+12.00|«Una foto de Walter. Ahora que lo pienso, casi nunca le vi reír. ¿Qué? ¿Que si le vi el día del crimen? No, ese día no le vi».
+13.00|«Señor Harold, encuentre sin falta al verdadero asesino de Walter. Así, Dolly me da mucha pena, y como amiga lo paso fatal».
+13.01|«Si puedo hacer algo, dígamelo. Colaboraré en la investigación».
+13.02|«Señor Harold, ¿es la primera vez que viene a Washington?... Ah, ¿sí? ¿Usted también estudió en la Universidad de Georgetown? Entonces es un antiguo alumno, como Frederick».
+13.03|«Señor Harold, ¿está casado? Anda, ¿todavía soltero? Yo también lo estoy desde siempre. No me he casado nunca. Ji, ji, no habrá sido mi destino».
+13.04|«Pero, incluso con un matrimonio feliz como el de Dolly, pasan cosas como esta. La vida es imprevisible».
+13.05|«Señor Harold, le pedí que no fuera a ver a George, y aun así ha ido a su oficina. Por su trabajo conoce muchas cosas que no puede contar, y tiene la obligación de guardarlas. Por eso le molesta mucho que alguien como usted ande por allí. No vuelva, por favor».
+13.06|«¿Que Richard está preocupado por mí? Se lo agradezco mucho, pero Richard le da demasiadas vueltas. No tengo ninguna preocupación».
+13.07|«Señor Harold, ¿cree que tengo algo que ver con el caso?».
+13.08|«Si es así, me ofende. No tengo nada que ver con el caso».
+13.09|«Señor Harold, no tengo nada que contarle. ¡Márchese!».
+13.14|«Señor Harold, ya se lo he contado todo».
+13.15|«No tengo nada más que contarle».
+3B.00|J.B. decidió apretar a Gloria Forrest para que le contara la verdad.
+3B.01|«Yo...».  Gloria iba a decir algo.
+1E.00|«Walter siempre estaba muy ocupado con el trabajo. Así que, cuando iba a casa de Dolly, casi nunca estaba y apenas le veía. Solo me queda la impresión de que era muy trabajador».
+1E.01|«De verdad, no sé nada de él».
+1E.04|«Dolly y yo somos íntimas desde el instituto. Siempre fue muy hogareña y se casó joven. Pensé que seguiría siendo una madre feliz para siempre, y mire lo que ha pasado. El destino es imprevisible».
+1E.05|«Desde que llegó usted a Washington, ella está algo mejor».
+1E.07|«Dolly ha vuelto a casa».
+1E.08|«Frederick es un chico muy puro. Pero quizá por ser tan puro se ha cerrado tanto. ¿Qué? ¿Que si le notaba algo raro últimamente? No, no me di cuenta de nada en especial».
+1E.09|«Frederick me lo contaba todo. Quizá a alguien de fuera se le cuenta lo que no se le puede decir a una madre».
+1E.11|«Sabía que Frederick salía con una mujer de un bar, pero era difícil de decir y me lo callé».
+1E.12|«Jay parece más entero de lo que pensaba. Creía que estaría más hundido, pero los chicos de hoy son así, supongo».
+1E.16|«¿Un amigo de Frederick? Ah, ya sé. Ese chico. Le vi una vez. Parecía un joven serio y formal. ¿Le pasa algo?».
+1E.17|«No le conozco mucho. No tengo nada especial que contarle».
+1E.20|«Creo que Frederick me dijo que trabajaba en una boutique llamada "Camelot Alley", cerca de la avenida Pennsylvania».
+1E.21|«Señor Harold, ¿la ha visto? Muy guapa, ¿verdad? Normal que le guste a Frederick. Parece que va en serio con ella».
+1E.24|«¿La fotógrafa de la revista? Ah, esa chica. Hay que tener valor para trabajar escribiendo sobre las desgracias de los demás como si fueran un chiste».
+1E.25|«No he vuelto a verla desde entonces».
+1E.28|«Pues no, no la conozco».
+1E.32|«No, no la conozco».
+1E.33|«¿Esa persona tiene algo que ver con el caso?».
+1E.36|«¿Un agente del FBI? No conozco a nadie así».
+1E.40|«¿Ha visto usted a ese hombre...?».
+1E.41|«Señor Harold, ¿cómo sabe lo de Murady...?».
+1E.43|«Él...».
+1E.44|«No, no le conozco».
+1E.48|«Era amigo de mi difunto hermano y ahora es la persona en quien más confío. Pero no quiero causarle problemas con este caso. Señor Harold, no vaya a hacerle preguntas a George, por favor».
+1E.51|«Que hayan matado a George...».
+1E.52|«Richard es un buen amigo del trabajo».
+1E.56|«No conozco a esa persona».
+1E.60|«No la conozco».
+1E.64|«El señor Mohler es el dueño de la droguería donde compro a veces. ¿Le pasa algo al abuelo?».
+1E.68|«Sí, le conozco. Hace tiempo trabajamos juntos».
+1F.00|«Esa noche cené con un conocido. ¿Qué? ¿Que con quién? Con un hombre llamado George Henderson».
+1F.01|«¿Qué? ¿Que adónde fui después de cenar con George? A casa, claro, directamente».
+1F.02|«Yo... no vi a nadie».
+1F.03|«¿Que dónde estaba cuando mataron a George? Estaba trabajando en el hospital».
+1F.04|«Estaba con Richard. Es la verdad».
+1F.05|«No me pregunte lo mismo tantas veces».
+1F.06|«Yo... no he ido a Union Station».
+1F.09|«Señor Harold, hay algo de Frederick que me preocupa desde hace tiempo. Dice que la noche del crimen no estuvo con nadie, pero yo le oí: había quedado el día 9 por la noche con una amiga llamada Jessica Elliott...».
+1F.10|«Me alegro de que ya no sospechen de Frederick».
+1F.12|«No conocía mucho a Walter, así que no sé con qué gente se trataba».
+1F.13|«De verdad, no sé nada de Walter».
+1F.15|«George es lobbista. Su trabajo es moverse por el Congreso y hacer de intermediario para los intereses de ciertos grupos e industrias. Así que debe de tratar con muchísima gente».
+1F.18|«No tengo familia. Estoy soltera».
+1F.21|«Llevo 10 años trabajando en el Hospital Metropolitan. Llevo la contabilidad en la administración».
+1F.24|«¿Qué? ¿Que si le he llamado? ¿De qué habla? No entiendo nada».
+1F.25|«Yo no le he llamado. Para empezar, ni siquiera sé en qué hotel se aloja».
+1F.27|«Me siento muy responsable de todo esto. Cuando Frederick entró en la universidad, Dolly me pidió muchísimo que cuidara de su hijo... ¿Qué pasará cuando empiece el juicio? No entiendo nada de juicios, pero estoy muy preocupada».
+1F.28|«Dolly también estará más tranquila ahora que han suspendido el juicio».
+1F.30|«Señor Harold, ya no tengo edad para enamorarme».
+1F.33|«¿Droga? Señor Harold, ¿por qué me pregunta eso a mí...?».
+1F.36|«¿De qué habla? No entiendo nada».
+1F.37|«Compre yo peluches o no, no es asunto suyo».
+1F.39|«Hubo mucha gente a la que aquella guerra le cambió la vida... Vietnam es un pasado que no quiero recordar».
+1F.40|«No quiero seguir hablando de eso».
+1F.42|«¿De qué habla?».
+1F.43|«¿Por qué me pregunta eso?».
+1F.45|«No tengo pistola».
+25.00|«Una foto de Vietnam... ¿Qué pasa con esta foto?».
+25.02|«El de la derecha es George. Pero no sé quién es el otro. Señor Harold, ¿qué pasa con esta foto?».
+25.04|«¿Qué es esto? Esta pistola... Oiga, ¿no será...?».
+25.06|«¿Qué es esto...?».
+25.08|«No sé nada».
+25.10|«Eso... no es nada. ¿Qué pasa con eso?».
+25.12|«No tengo ni idea».
+25.14|«No tengo ni idea».
+25.16|«No tengo ni idea».
+25.18|«No es mío».
+25.22|«¿Qué pasa con eso...?».
+25.24|«No tengo ni idea».
+25.26|«¿Qué pasa con esto?».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|No había nadie más a quien J.B. quisiera ver.
+20.01|J.B. dijo que quería hablar con Richard Brenner.
+20.03|«Señor Harold, ¿quería algo de mí?».
+24.00|Ante J.B. apareció Gloria Forrest.
+26.00|«De acuerdo. Si registrar esta casa le deja tranquilo, regístrela».
+26.01|«No, por favor. Lo siento, pero me niego».
+27.00|J.B. decidió seguir registrando.
+28.00|«Señor Harold, no escondo nada».
+28.01|«¿Qué se supone que he hecho?».
+28.02|«...».
+28.03|«Señor Harold, ¿de qué habla?».
+28.04|«Nadie me ha pedido nada».
+28.05|«E-eso es...».
+28.06|«¿Qué está diciendo?».
+28.07|«Yo no... encubro a nadie».
+28.08|«Yo... a él...».
+29.00|«Esto no tiene nada que ver conmigo».
+29.03|«No sé nada».
+29.06|«No sé nada».
+29.09|«No lo sé».
+29.12|«No sé nada».
+29.15|«¿Y eso qué?».
+29.16|«Yo...».
+29.17|«Me lo pidieron...».
+29.18|«No sé nada».
+29.21|«No tengo ni idea».
+29.24|«Eso...».
+29.25|«Señor Harold, seguro que George sabía lo que yo hacía y pasaba la información a alguien. Por eso le mataron».
+29.27|«No es mío».
+29.33|«No sé nada».
+29.34|«...».
+29.36|«No sé nada».
+29.39|«¿Qué pasa con esto? No tengo ni idea».
+29.40|«Eso...».
+2A.00|«Señor Harold, sabía que Frederick salía con una mujer llamada Florence. Pero me lo callé porque Frederick y Florence me pidieron que no dijera nada. Si tiene que ver con el caso, debí contarlo antes».
+2A.01|«Señor Harold, siento haberle ocultado que conozco a Murady. Es verdad que, cuando lo trajeron herido al hospital, yo le atendí. Pero nada más. No sé nada».
+2A.02|«No sé qué le habrá dicho Richard, pero no hay nada más. No sé nada».
+2A.03|«Sí, señor Harold... Murady me pedía que comprara peluches por catálogo y se los llevara. Y yo sabía para qué se usaban esos peluches...».
+2A.04|«Sabía que con lo que hacía estaba ayudando al plan terrorista de Murady y los suyos. Murady me dijo que la cocaína que vendían usando esos peluches era su fuente de dinero...».
+2A.05|«Señor Harold, ¿por qué cree que ayudé a Murady sabiendo todo eso? En 1969... mi novio se fue a Vietnam. Era el único hombre con quien he querido casarme. Pero no volvió de Vietnam...».
+2A.06|«Entonces él era todo mi mundo. Y nunca apareció nadie que pudiera ocupar su lugar. Sí, mi amor murió en Vietnam».
+2A.07|«Eso me hizo odiar la guerra, y también a este país, América, que la empezó. Porque quien mató al hombre que yo quería fue América. Por eso... yo...».
+2A.08|¶La voz de Gloria Forrest temblaba entre lágrimas.

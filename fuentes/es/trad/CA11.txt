@@ -1,0 +1,84 @@
+34.00|Cuando Norma se fue, en el Stardust solo quedaron J.B. y John.
+03.00|"Stardust, dígame. Hombre, J.B...."  Al otro lado del auricular se oía la voz de John.
+03.01|"Si alguna vez vienes por esta zona, pásate por el Stardust. Yo estoy siempre en el bar."
+03.02|"Stardust, dígame."
+03.03|"Hombre, J.B. ¿Qué haces? ¿Avanza la investigación? Si te cansas, ven a descansar a mi bar."
+03.04|"Stardust, dígame. Hombre, J.B...."
+03.05|"¿Que si ha venido Norma? No, por el bar no ha venido."
+0B.00|Al abrir J.B. la puerta del Stardust, apareció John Hamilton.
+0B.01|«Hombre, si es J.B.».
+0B.03|«J.B., buen trabajo. ¿Qué tal? ¿Avanza la investigación?».
+0B.04|«J.B., ¿te tomas un café? El café que hago sigue siendo buenísimo».  John sirvió en una taza el café solo de la cafetera y se lo puso delante a J.B.
+0C.00|J.B. salió del Stardust.
+0E.00|John Hamilton miraba a J.B. con nostalgia.
+0F.00|«J.B. ¿Qué tal Washington después de 10 años?».
+0F.01|«Nunca pensé que volverías a Washington, pero me alegro de verdad de volver a verte».
+11.00|«Ya veo... Has venido a investigar lo del hombre al que mataron en la tumba de Kennedy. Así que has vuelto a Washington por trabajo. Investigar asesinatos... qué vida tan dura la de los detectives».
+11.01|«Verás, J.B., el estudiante al que acusan del caso que investigas era cliente habitual de este bar. Frederick Edwards, se llama el sospechoso, ¿no?...».  Justo cuando John decía eso, se abrió la puerta y entró alguien.
+11.02|«Y dime, ¿avanza algo la investigación? ¿El asesino es Frederick, al final?».
+12.00|«¿Qué pasa con este hombre? No, nunca le he visto».
+13.00|«J.B., ¿qué tal el oficio de detective? Todavía me cuesta creerlo. Tú, que tanto odiabas a los detectives, convertido en uno».
+13.01|«Dime, ¿has resuelto algún caso tú solo?».
+13.02|«Por cierto, J.B., los detectives siempre sospechan de todo el mundo de entrada, ¿no? Entonces hasta un viejo amigo puede ser sospechoso. Ja, ja, ja».
+13.03|«¿Qué? ¿Que qué he hecho estos 10 años? Bueno, al acabar la universidad pensé en irme a Nueva York, y mi padre me decía que volviera al pueblo. Pero, por algún motivo, no fui capaz de irme de esta ciudad».
+13.04|«Parece que donde mejor estoy es en Georgetown. Además, si me quedo aquí, puedo volver a ver a los que vuelven a la ciudad, como tú».
+13.05|«Por cierto, J.B., investigar un caso debe de ser durísimo, ¿no?».
+3B.00|«Sigo teniendo la lengua muy suelta, pero todavía te considero un gran amigo. Oye, si puedo hacer algo por ti, dímelo».
+3B.01|«Aunque lo único que puedo hacer es dejar que descanses tranquilo en este bar cuando quieras tomarte un respiro entre pesquisa y pesquisa».  A J.B. le alegraron mucho esas palabras de John.
+1E.00|«El padre de Frederick. Qué casualidad que fuera el jefe de la comisaría donde trabajas».
+1E.04|«No, nunca he visto a la madre de Frederick. Según Frederick, es una madre que cree que lo más importante de la vida es lo que piensen los demás».
+1E.08|«Es uno de mis clientes habituales. Sí, hará como un año que empezó a dejarse caer por el bar. Cuesta un poco tratar con él, pero no es tan estirado como parece».
+1E.12|«Ah, el hermano de Frederick también vino. Ha pegado un estirón. Dijo que tenía 17 años. Este caso le habrá afectado mucho. Por cierto, J.B., tu padre también murió cuando tú tenías 17, ¿no?».
+1E.16|«Sí, la conozco. Es amiga de la madre de Frederick, ¿no? Una vez me crucé con ella y Frederick por la calle y me la presentó. Dijo que trabajaba en un hospital. Parecía muy amable».
+1E.20|«¿Daryl?... Entre nosotros le llamamos "Daryl el Estirado". Dicen que no es mala persona, pero a los estudiantes no les suele caer bien la gente así. Aun así, parece que se llevaba bastante bien con Frederick».
+1E.24|«Por aquí es toda una estrella. Guapa y con un tipazo. Además, habla con un tono un poco mimoso que tiene su gracia. Pero es de esas niñas que nunca salen con un chico que no les convenga».
+1E.28|«¿La fotógrafa que va detrás de Frederick? ¿También ha ido a verte? Sí, aquí también vino a hacer preguntas. Es una chica con mucha energía, pero no la entiendo. ¿Qué se sentirá trabajando a la caza de cotilleos?».
+1E.32|«La verdad, J.B.... ahora vivo con Norma. Nos conocemos de toda la vida y quizá me digas que a qué viene esto ahora, pero desde que murió su madre está muy sola. Bueno, es como si no pudiéramos librarnos el uno del otro».  John lo dijo algo avergonzado.
+1E.36|«No, no la conozco».
+1E.40|«Pues no, no conozco a ese hombre».
+1E.48|«Es amiga de Norma. Trabaja en el mismo sitio que ella. Esa chica no tiene suerte con los hombres. Siempre la engañan y siempre acaba llorando».
+1E.52|«¿George Henderson? Pues no, ese nombre no me suena».
+1E.56|«Es el padre de Florence. Como su padre es un vago, quizá por eso Florence nunca consigue ser feliz».
+1E.60|«Es el dueño del Miss Monroe. Un tipo tacaño. Dicen que así es como gana dinero».
+1E.64|«No lo conozco».
+1E.68|«¿Todavía no has olvidado a Jacqueline?... Claro, para ti ella será siempre tu amor. Pero al final nunca cogieron al asesino de entonces, ¿verdad?».
+1F.00|«¿La noche del crimen? Sí, yo estaba en el bar, como siempre. ¿Qué? ¿Que si vino Frederick? No, esa noche no vino».
+1F.09|«Me quedé de piedra. Que un asesino salga de entre los clientes de mi bar... Casi me da algo. Pero Frederick lo niega, ¿no?».
+1F.12|«Sí, mis padres viven tranquilos en el campo, en Illinois. Mi hermana Amy también se casó el año pasado. Aquella loca va a ser madre a finales de año».
+1F.15|«El anterior dueño de este bar me dijo que yo era el único que podía tomar el relevo. Y cuando me di cuenta, ya estaba detrás de esta barra».
+1F.18|«No, yo no te he llamado por teléfono».
+1F.21|«Eso es lo raro. ¿Por qué tenía Frederick una pistola? Me cuesta creerlo. Nunca le oí decir que tuviera una. ¿De dónde la habrá sacado?».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«Este bar lo llevo yo solo. Ahora no hay nadie más».
+20.01|«Norma, J.B. quiere hablar contigo».
+20.03|«¿Qué pasa, J.B.?».
+26.00|J.B. no creía que en el Stardust hubiera ninguna pista sobre el caso.
+17.00|«Así que no podrás volver a Liberty Town hasta que resuelvas el caso. Bueno, por mi parte, me alegraría que te quedaras aquí para siempre».
+17.01|«Dime, ¿avanza algo la investigación?».
+17.02|«Si el asesino no es Frederick, ¿quién demonios es?».
+17.04|«¿Que han matado al hombre que investigabas? J.B., ¿es verdad?».
+17.05|«Qué oficio tan peligroso el de detective. A lo mejor el que disparó a ese hombre también iba a por ti».
+17.06|«¿Qué querría decirte ese tal Henderson?».
+17.08|«¿Qué? ¿Que han matado al taxista al que le pediste que siguiera a alguien? ¿Va en serio?».
+17.09|«¿Lo matarían por ir detrás del asesino?».
+17.12|«¿Los asesinatos en serie de Atlantic City de hace 15 años? No, no sé nada».
+17.13|«¿Un caso tan antiguo tiene algo que ver con todo esto?».
+17.14|«Espera... Ahora que lo dices, creo que el difunto padre de Norma murió en un accidente de tráfico en Atlantic City. Aunque no tendrá nada que ver con ese caso...».
+17.15|«¿Qué? ¿Cómo se llamaba el padre de Norma? Pues, a ver, Bradley es el apellido de su madre, y el de su padre era... ¿Leslie? Oye, J.B., ¿qué pasa con ese caso?».
+18.00|«J.B., voy a preparar un buen café. Siéntate ahí y piénsalo con calma».
+18.01|«J.B., ¿has podido analizar un poco a la gente metida en este caso?».
+18.02|«¿Qué tal, J.B.? ¿Te has aclarado un poco las ideas?».
+18.03|«J.B., el caso se ha complicado. ¿Tienes ya idea de quién es el asesino?».
+18.04|John miraba a J.B. con tristeza en los ojos.
+18.05|J.B. dejó de pensar en las relaciones entre los implicados.
+14.00|«Oye, J.B., ¿de verdad crees que Frederick no es el asesino?».
+14.01|«Para ser sincero, esta investigación no me interesa lo más mínimo. Con mi carácter, ayudar a la policía es lo último que haría».
+14.02|«No es por el detective que eres ahora. Quiero hacer algo por el J.B. que conocí hace 10 años, aquel gran amigo al que le encantaba el bourbon».
+14.03|«Con lo que te ha zarandeado la vida, te has convertido en todo un detective. Al verte ahí, pensando en el caso mientras te tomas el café, me parece que eres otra persona».  John sonrió con algo de tristeza.
+14.04|«J.B., no sé qué decir de ese taxista, Nelson... En cualquier caso, la mejor forma de honrar su memoria es que resuelvas el caso cuanto antes».
+14.05|«J.B., me alegro de que hayas encontrado al asesino de Nelson. Por cierto, ¿tienes ya idea de quién mató al jefe Edwards?».
+14.06|«J.B., verás, tengo que hablar contigo...».
+14.07|«J.B., estás buscando a Norma, ¿verdad?... Dime, es eso, ¿no?...».
+14.08|«J.B., quiero a Norma con toda mi alma. Por eso quiero que diga la verdad. A ti seguro que te la cuenta. A mí... por mucho que lo intente... no quiere contarme lo que pasó de verdad».
+38.00|Dicho esto, John le dio a J.B. la llave de la casa donde vivían él y Norma.
+38.01|J.B. cogió la llave que le tendía John, sin decir nada.

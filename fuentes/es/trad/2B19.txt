@@ -1,0 +1,6 @@
+0B.00|J.B. fue a la oficina de Alfred Schultz, detrás de Capitol Hill.
+0B.03|J.B. llamó a la puerta de la oficina de Schultz, pero estaba cerrada con llave y no había nadie.
+0C.00|J.B. salió de la oficina de Schultz.
+21.00|J.B. registró la lujosa oficina de Schultz, pero no encontró nada relacionado con el caso.
+22.00|Los muebles y la decoración de la oficina eran todos magníficos y parecían carísimos, pero ninguno era del gusto de J.B.
+26.00|J.B. decidió registrar la oficina de Schultz.

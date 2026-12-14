@@ -1,0 +1,10 @@
+0B.00|J.B. fue a la barbería de Rosslyn que, al parecer, lleva el padre de Florence Young.
+0B.01|J.B. se detuvo ante una barbería llamada "Barbería Roosevelt".
+0B.03|La puerta de la Barbería Roosevelt estaba cerrada.
+0C.00|J.B. salió de la Barbería Roosevelt.
+21.00|J.B. registró la barbería, pero no había nada que pareciera relacionado con el caso.
+21.02|J.B. registró el local. Al fondo de una vieja estantería donde se guardaban los útiles de barbero apareció algo envuelto en papel marrón. J.B. abrió el paquete. Era una pistola.
+21.03|J.B. cogió la pistola.
+21.04|J.B. buscó una y otra vez por el local, pero no encontró nada.
+22.00|J.B. miró un retrato colgado en la pared de la vieja barbería. Era el del vigésimo sexto presidente, Theodore Roosevelt.
+26.00|J.B. decidió registrar el local.

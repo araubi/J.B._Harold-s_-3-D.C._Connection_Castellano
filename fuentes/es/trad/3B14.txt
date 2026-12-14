@@ -1,0 +1,10 @@
+0B.00|J.B. fue a la oficina de Henderson, en la calle Virginia.
+0B.03|La puerta de la oficina de Henderson estaba cerrada con llave y no había nadie.
+0B.04|Cuando J.B. llegó a la oficina de Henderson, Ruth Schmidt había salido y la puerta estaba cerrada con llave.
+0C.00|J.B. salió de la oficina de Henderson.
+21.00|J.B. registró la oficina. En el pequeño despacho se amontonaban listas de congresistas y documentos sobre la política de Washington.
+21.02|J.B. registró uno a uno los cajones de la mesa de Henderson. En el último cajón había una cartera de piel negra. Al abrirla, J.B. encontró una agenda que parecía ser la de Henderson.
+21.03|J.B. hojeó la agenda. En ella aparecían los nombres de Alfred Schultz y de Walter Edwards.
+21.04|No encontró ninguna pista del caso.
+22.00|J.B. registró la oficina, pero no vio nada raro.
+26.00|J.B. decidió registrar la oficina de Henderson.

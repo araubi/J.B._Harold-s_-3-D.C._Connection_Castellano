@@ -1,0 +1,78 @@
+0B.00|Ante J.B. apareció un anciano de sonrisa bondadosa.
+0B.01|Ante J.B. apareció Donald Mohler.
+0C.00|J.B. salió de la droguería.
+0E.00|El anciano miraba fijamente a J.B. con una sonrisa de buena persona.
+0F.00|«Soy Donald Mohler, el dueño de esta tienda. Perdone, ¿qué desea de nosotros?», preguntó Donald Mohler con cara de preocupación.
+10.00|J.B. decidió escuchar a Donald Mohler.
+11.00|«¿El hombre que mataron en la tumba de Kennedy? Pues no sé nada...».
+11.01|«No sé nada».
+11.05|«No sé nada».
+11.09|«No sé nada de ese caso».
+11.13|«No sé nada».
+12.00|«No conozco a esa persona».
+13.00|«¿Qué desea?».
+13.01|«No hemos hecho nada para tener problemas con la policía».
+13.02|«No tengo nada que contarle».
+13.03|«Mi mujer y yo nunca le hemos causado problemas a nadie».
+13.04|«Así que márchese, por favor».
+13.05|«De verdad, no tengo nada que contarle».
+13.06|«Márchese».
+13.07|«¿Qué se supone que hemos hecho? No hemos hecho nada».
+13.08|«Márchese, se lo ruego».
+13.09|«No tengo nada que contarle».
+13.12|«No tengo nada que contarle».
+13.13|«Márchese, se lo ruego».
+3B.00|J.B. decidió apretar a Donald Mohler para que le contara la verdad.
+3B.01|«...».  Mohler no dijo nada.
+1E.00|«No conozco a ese hombre».
+1E.04|«No la conozco».
+1E.28|«No le conozco».
+1E.32|«Murady es empleado de la tienda. ¿Ha hecho algo? Murady trabaja con mucha seriedad; es un buen hombre».
+1E.36|«No le conozco».
+1E.52|«Es mi mujer. ¿Le ha faltado al respeto? Con los años se ha vuelto un poco seca. No lo hace con mala intención».
+1F.00|«Estaba en casa».
+1F.03|«Estaba aquí».
+1F.06|«No he ido a Union Station».
+1F.09|«Betty y yo pronto haremos 50 años de casados».
+1F.12|«Solo somos mi mujer y yo. Teníamos un único hijo, Jimmy, pero murió en Vietnam».
+1F.15|«Hace 20 años que abrimos aquí la tienda».
+1F.18|«¿Una llamada? ¿De qué me habla?».
+1F.21|«Ya está bien de guerras...».
+1F.24|«¿De qué habla?».
+1F.27|«No sé nada».
+25.00|«Una foto de Vietnam... Mi hijo también murió en Vietnam...».  Donald Mohler se quedó un rato mirando la foto.
+25.02|«No sé nada».
+25.06|«Eso... no, no sé nada».
+25.08|«No sé nada».
+25.24|«Yo... no sé nada...».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«...».
+20.01|«¿Quiere algo de Betty?».
+20.03|«¿Qué desea?».
+24.00|J.B. llamó a Donald Mohler.
+26.00|«De acuerdo. Adelante... regístrelo».
+26.01|«Me niego».
+29.00|«No sé nada».
+29.09|«Yo... no sé nada».
+29.33|«No sé nada».
+29.36|«Eso...».
+29.38|«...».
+29.39|«No sé nada».
+28.00|«Yo no...».
+28.01|«...».
+28.02|«Eso...».
+28.03|«No tengo nada que contestar».
+28.04|«...».
+28.05|«...».
+28.06|«No sé nada...».
+28.07|«...».
+28.08|«E-eso...».
+2A.00|«Yo no...».  Donald Mohler no quiso decir nada más.
+2A.01|«...».
+2A.02|Donald Mohler siguió sin decir palabra.
+2A.03|«Detective... ¿qué ha hecho Murady?».
+2A.04|«Murady es un iraní que huyó de Teherán cuando aquello se volvió peligroso. Pero, solo por ser un inmigrante de Oriente Medio, le atacaron unos matones y la policía le investigó».
+2A.05|«Vino a América buscando libertad y salvación. Pero los americanos le defraudaron. Me dijo: aquí es igual que en Teherán, está lleno de salvajes...».
+2A.06|«Me di cuenta de que estaba metido en alguna organización. Pero nunca le pregunté nada. Nosotros no tenemos nada que ver».
+2A.07|«No sé qué ha hecho Murady ni por qué le busca la policía. Solo le guardaba, porque me lo pidió, unos documentos en un sobre...».
+2A.08|«Cuando Murady vino a dejarme estos documentos, me los entregó confiando en mí de todo corazón. Le prometí a Murady que no se lo diría a nadie... Pero usted parece saberlo todo. Detective, ¿qué va a ser de él?».¶

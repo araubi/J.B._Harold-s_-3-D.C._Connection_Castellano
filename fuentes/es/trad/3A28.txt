@@ -1,0 +1,83 @@
+0B.00|Al entrar J.B. en el local, salió un hombre. «Buenas».
+0B.01|Ante J.B. apareció Graham Young.
+0C.00|J.B. salió de la Barbería Roosevelt.
+0E.00|El hombre rezumaba cansancio por todo el cuerpo y olía a alcohol.
+0E.02|Graham Young estaba sentado con la cabeza algo gacha, ausente.
+0F.00|J.B. sacó la placa del bolsillo y se la enseñó al hombre. «Sí, yo soy Graham Young... ¿Qué quiere usted?».
+10.00|J.B. decidió escuchar a Graham Young.
+11.00|«¿El jefe de policía que mataron ante la tumba de Kennedy...? No, yo no sé nada».
+11.01|«No sé nada».
+11.02|«Por mucho que me lo pregunte, es lo mismo. No sé nada».
+12.00|«No he visto a ese hombre en mi vida».
+13.00|«¿Por qué ha venido aquí? No he hecho nada malo. No sé nada del hombre que mataron ante la tumba de Kennedy».
+13.01|«Si no quiere nada, váyase de una vez».
+13.02|«¿Qué? ¿Que es amigo de Norma?... No lo sabía. No sabía que Norma tuviera un amigo policía. Pero aunque sea amigo de Norma, odio a los cobradores y a la policía. Así que váyase».
+13.03|«¿Qué? ¿Que por qué se llama "Roosevelt" la barbería? Porque mi difunto padre creía que Roosevelt fue el mejor presidente. Cuando abrió el local, le puso el nombre del presidente Roosevelt, al que admiraba».
+13.04|«Pero, por desgracia, este local no ha sido querido por los americanos para siempre, como el presidente Roosevelt. Ahora es la "Barbería Johnson", la que todos odian».  Graham Young sonrió sin fuerzas.
+13.05|«¿Por qué viene aquí? No he hecho nada para que me investigue la policía. Váyase».
+13.06|«¿Que vivo a costa de mi hija? Bah, menuda tontería. Yo también trabajo, tengo mi local. No le causo problemas a Florence. No he hecho nada para que me señalen con el dedo».
+13.07|«Por favor, váyase».
+13.08|«Yo... no he... hecho nada...».
+13.09|«Y-yo...».|J.B. estaba convencido de que Graham Young tenía mucho que ver con el caso.
+13.14|«Detective, si lleva esa pistola a la policía, verá que digo la verdad».
+13.15|«Fui yo...».
+3B.00|J.B. decidió apretar a Graham Young para que le contara la verdad.
+3B.01|«Y-yo... no sé nada...», dijo Graham Young, nervioso.
+1E.00|«N-no conozco a ese hombre...».
+1E.04|«No conozco a esa mujer».
+1E.08|«Yo no conozco... a ese hombre».
+1E.12|«No conozco a esa persona».
+1E.16|«No le conozco».
+1E.20|«A John, el del "Stardust", sí le conozco. Es un buen tipo, muy campechano. Cuando voy a su bar, me pone de beber sin poner mala cara».
+1E.24|«Norma es buena chica. Es la única que tiene una palabra amable hasta para un borracho como yo».
+1E.28|«No conozco a ese hombre».
+1E.32|«No le conozco».
+1E.40|«Es mi hija. La gente dice lo que le da la gana de nosotros, pero ¿qué tiene de malo que una hija trabaje para su padre? Nadie tiene por qué meterse en cosas de padres e hijos».
+1E.44|«No conozco a ese hombre».
+1E.48|«Bah, ese tacaño. Con lo poco que cuesta una copa, en cuanto me ve la cara me echa».
+1F.00|«Esa noche estaba en el local. Aunque quisiera ir a beber, no tenía dinero. No salí a ninguna parte».
+1F.01|«¿Que esa noche salí a algún sitio? ¿Qué dice?... Y-yo no salí a ninguna parte, y aquí tampoco vino nadie».
+1F.02|«Y-yo... no fui a Arlington, ni he visto nunca al hombre que investiga».
+1F.03|«Estaba aquí».
+1F.09|«Mi mujer se fue hace 10 años. Mi única familia es Florence».
+1F.12|«Cuando estaba mi mujer, este local se llenaba de clientes todos los días».
+1F.15|«¿De qué habla?».
+1F.18|«¿P-por qué me pregunta eso...?».
+1F.21|«N-no lo sé... Yo no sé nada...».
+1F.24|«¿Es malo jugar?».
+1F.27|«Mi presidente favorito es Kennedy, claro. Kennedy nos hizo soñar con América. Todavía recuerdo dónde estaba y qué hacía cuando oí la noticia de su asesinato».
+25.00|«No sé qué es eso».
+25.04|«E-eso es mío... Una pistola para defenderme. Yo también tengo pistola, ¿qué pasa?».
+25.06|«No sé nada».
+25.28|J.B. todavía no tenía ninguna prueba.
+20.00|«No hay nadie más».
+24.00|J.B. llamó a Graham Young.
+26.00|«...».  Graham Young no impidió que J.B. registrara el local.
+26.01|«¿Cree que escondo algo? Aquí no hay nada de lo que busca».
+27.00|J.B. decidió seguir registrando.
+28.00|«Y-yo... no sé nada».
+28.01|«E-eso es...».
+28.02|«¡Uf...!».
+28.03|«Y-yo... nadie me ha pedido nada».
+28.04|«Yo...».
+28.05|«Fui yo...».
+28.06|«Yo...».
+28.07|«...».
+28.08|«Fui yo. Lo hice yo».
+29.00|«No sé qué es eso».
+29.06|«¿Y-y eso qué...?».
+29.07|«Eso... es mío».
+29.08|«¡Uf...!».
+29.18|«No sé qué es eso».
+29.19|«...».
+29.27|«No es mío».
+29.39|«Eso... no lo conozco».
+2A.00|«No sé nada...».
+2A.01|«De verdad que no sé nada».
+2A.02|«No entiendo nada».
+2A.03|«Detective, esa pistola la usé yo», le dijo Graham Young a J.B.
+2A.04|«Aquel día me encontré con ese tal Edwards junto al Monumento a Lincoln. Estaba solo. Yo quería beber y le pedí dinero».
+2A.05|«Pero no me lo dio... Así que me cegué y le disparé con la pistola que llevaba...».
+2A.06|«Es verdad. El que disparó a ese hombre fui yo. El asesino soy yo...».
+2A.07|Mientras escuchaba a Graham Young, J.B. se dio cuenta enseguida de que el viejo mentía. Pero Graham Young siguió diciendo:
+2A.08|«Detective, yo maté al hombre de la tumba de Kennedy. Deténgame».¶
