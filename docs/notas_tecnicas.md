@@ -38,7 +38,12 @@ Las fichas de partida («0% F. 1») usan cifras ASCII. La rutina de etiquetas co
 
 - **Pantallas de caras** («¿Quién mató a Edwards?», «¿A quién hay que investigar?»…): son imágenes de la tabla 431Eh, comprimidas con bits de control y máscaras, y luego con un delta XOR. `tools/caras.py` las descomprime y las vuelve a comprimir. `tools/caras_es.py` redibuja los rótulos con letras sacadas de las propias imágenes (`es/caras/glifos.json`). Ocupan un 10 % más, así que `build_es.py` las coloca en los huecos que deja el texto y corrige la tabla.
 - **Estado de la pesquisa** (imagen F1h): `tools/estado_es.py` redibuja el título y las cinco etiquetas con la fuente de la propia imagen. Las letras b, p, q, g, E y ó se dibujaron a mano con el mismo trazo. Comprimida ocupa menos que la original y va en su mismo sitio.
+- **Rótulos de la presentación** (disco 1, sectores 102-104, mismo formato que las caras): «I Love You… Forever…» y «But…» pasan a «Te amo… Eternamente… Pero…». Las letras se dibujaron una vez con la fuente Candara y están en `es/presenta/*.png`. Los puntos suspensivos se colocan a mano, como en el original. `tools/presenta_es.py` los comprime; ocupan menos que los originales y van en su mismo sitio. El rótulo «J.B.…» no cambia.
 - **Fichas de las personas:** nombre, edad, sexo, cargo y dirección. Van traducidas en `es/trad/fichas.txt` y se colocan en un hueco común de los discos 2 y 3.
+
+## El cargador
+
+El cargador de cada disco (disco 1, sectores 0-14 en 8000h) escribe sus mensajes con `KNJPRT` (SUBROM 01BDh), que usa la ROM de kanji. En un MSX2 sin ella, cada letra sale como un bloque. La v1.1 cambia la rutina de cada letra por `LD A,C` y `CALL GRPPRT` (BIOS 008Dh), y el color pasa de ATRBYT (F3F2h) a FORCLR (F3E9h). El bucle original lee dos bytes por letra; cada letra queda como el par 01h y su código ASCII. Los mensajes están en `es/trad/cargador.txt`.
 
 ## El desenlace
 

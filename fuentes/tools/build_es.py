@@ -262,6 +262,7 @@ def main():
     sistema(prog, reglas, palabras)
     fichas(discos, prog, huecos)
     caras(discos, prog, huecos)
+    presentacion(discos)
     estado(discos)
     discos[2][PROG_SEC * 512:PROG_SEC * 512 + PROG_LEN] = prog
     log('motor: %d bytes en 24E4h (palabras %d de %d) y %d en 52D1h' % (len(mot), len(pal), len(mot) - (sim['PALABRAS'] - 0x24E4), len(mot2)))
@@ -352,6 +353,15 @@ def estado(discos):
     assert discos[2][a:a + 0x1A] == cab and len(datos) <= FIN - a
     discos[2][a:FIN] = datos + bytes(FIN - a - len(datos))
     log('estado de la pesquisa: %d bytes (original %d) en disco 2 sector %d + %X' % (len(datos), ln, SEC, OFF))
+
+def presentacion(discos):
+    """Rótulos «I Love You... Forever...» y «But...» de la presentación (disco 1, sectores 103-104), en castellano
+    (tools/presenta_es.py, dibujos en es/presenta). Ocupan menos que los originales y van en su mismo sitio."""
+    from presenta_es import nuevos
+    for a, fin, cab, datos, ln in nuevos(bytes(discos[1])):
+        assert discos[1][a:a + 0x1A] == cab and len(datos) <= fin - a
+        discos[1][a:fin] = datos + bytes(fin - a - len(datos))
+        log('presentación: rótulo %X, %d bytes (original %d)' % (a, len(datos), ln))
 
 def etiquetas_es():
     """Traducciones de es/trad/menus.txt -> {índice: [códigos de letra]}"""
@@ -444,15 +454,26 @@ def a_jis(t):
     return out
 
 def cargador(discos):
-    """Mensajes del cargador (disco 1) y de los arranques de los discos 2 y 3, en JIS de ancho completo y en su sitio."""
+    """Mensajes del cargador (disco 1) y de los arranques de los discos 2 y 3. El original los dibujaba con KNJPRT
+    (SUBROM 01BDh, ROM de kanji): sin ella (MSX2 europeos) salían barras. Ahora la rutina de cada letra es
+    LD A,C / CALL GRPPRT (BIOS 008Dh) y cada letra va como el par 01h, ASCII (el bucle lee dos bytes y acaba en 00h)."""
+    viejo_r = bytes.fromhex('afdd21bd01cd5f01c9'); nuevo_r = bytes.fromhex('79cd8d00c900000000')
+    for d, a in ((1, 0x617), (2, 0x62F), (3, 0x29E)):
+        assert discos[d][a:a + 9] == viejo_r, (d, hex(a))
+        discos[d][a:a + 9] = nuevo_r
+        # el color iba a ATRBYT (F3F2h), que usa KNJPRT; GRPPRT usa FORCLR (F3E9h)
+        c = discos[d].find(bytes.fromhex('32f2f37c32b9fc'), a - 0x40, a)
+        assert c > 0, d
+        discos[d][c + 1] = 0xE9
     n = 0
     for l in open(os.path.join(ES, 'trad', 'cargador.txt'), encoding='utf-8').read().splitlines():
         if '|' not in l or l.startswith('#'): continue
         ide, t = l.split('|', 1); d, off = ide.split(':'); d = int(d[1]); off = int(off, 16)
         viejo = discos[d][off:discos[d].index(0, off)]
-        nuevo = a_jis(t)
+        assert all(0x20 <= ord(c) < 0x7F for c in t), ide
+        nuevo = b''.join(bytes([1, ord(c)]) for c in t)
         if len(nuevo) > len(viejo): raise SystemExit('cargador %s: «%s» no cabe (%d > %d letras)' % (ide, t, len(nuevo) // 2, len(viejo) // 2))
-        nuevo += bytes([0x21, 0x21]) * ((len(viejo) - len(nuevo)) // 2)
+        nuevo += bytes([1, 0x20]) * ((len(viejo) - len(nuevo)) // 2)
         discos[d][off:off + len(viejo)] = nuevo; n += 1
     log('cargador: %d mensajes' % n)
 

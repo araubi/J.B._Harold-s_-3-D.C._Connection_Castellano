@@ -1,4 +1,7 @@
-# Mensajes del cargador y de los arranques (se dibujan con KNJPRT: letras de ancho completo JIS, sin acentos).
+# Mensajes del cargador y de los arranques. Se dibujan con GRPPRT (BIOS 008Dh, fuente del MSX) en vez de KNJPRT,
+# para que se lean sin ROM de kanji: solo ASCII, sin acentos.
+F1:865| ## D.C. CONNECTION MSX2 ##
+F1:D53|Config: SELECT al arrancar.
 # disco:desplazamiento|castellano  (como mucho tantas letras como caracteres tenía el japonés; se rellena con espacios)
 F1:8D2|N. unidades ?
 F1:8ED|Inicializar?
